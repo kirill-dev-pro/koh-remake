@@ -1,0 +1,32 @@
+{
+ "_source": "extracted/full/Texts (RU) — prepare_hud_assets.py (Q25)",
+ "strings": {
+  "piety;title": "Набожность",
+  "top_toolbar;txt_power": "Сила державы",
+  "top_toolbar;txt_resources": "Сокровищница",
+  "ui_help;03RoyalCourt;inc_kpower": "Увеличить силу державы",
+  "ui_help;03RoyalCourt;inc_kpower_d": "Щелкните, чтобы увеличить силу державы. Чем больше <KINGHOOD:sm>, тем больше золота на это потребуется. Если вашей короне принадлежат земли, где исповедуются религии, отличные от государственной, стоимость действия также увеличивается.",
+  "ui_help;08WVInterface;view_books": "Книги.",
+  "ui_help;08WVInterface;view_books_d": "Показывает, сколько книг имеется в вашей державе. Щелкните, чтобы получить точную информацию!",
+  "ui_help;08WVInterface;view_morale_0": "Показать портрет и индикатор боевого духа.",
+  "ui_help;08WVInterface;view_morale_1": "Скрыть портрет и индикатор боевого духа.",
+  "ui_help;08WVInterface;view_morale_d": "Вы можете включить или отключить отображение портретов полководцев и индикаторов боевого духа их армий. Щелкните, чтобы переключить!",
+  "ui_help;08WVInterface;view_piety": "Набожность.",
+  "ui_help;08WVInterface;view_piety_d": "Показывает уровень набожности жителей вашей страны. Щелкните, чтобы получить точную информацию!",
+  "ui_help;08WVInterface;view_polmap": "Переключить мини-карту",
+  "ui_help;08WVInterface;view_polmap_d": "Мини-карта имеет два режима работы. Щелкните, чтобы переключить карту между политическим и нормальным режимами!",
+  "ui_help;08WVInterface;view_realmnames_0": "Показать географические названия.",
+  "ui_help;08WVInterface;view_realmnames_1": "Скрыть географические названия.",
+  "ui_help;08WVInterface;view_realmnames_d": "Вы можете включить или отключить отображение названий городов и провинций. Щелкните, чтобы переключить!",
+  "ui_help;08WVInterface;view_shorthelp_0": "Политический обзор.",
+  "ui_help;08WVInterface;view_shorthelp_1": "Стратегический обзор.",
+  "ui_help;08WVInterface;view_shorthelp_d": "Щелкните, чтобы переключиться между политическим и стратегическим режимами.",
+  "ui_help;08WVInterface;view_treasury": "Государственная казна.",
+  "ui_help;08WVInterface;view_treasury_d": "Показывает, сколько золота хранится в вашей сокровищнице. Щелкните, чтобы получить точную информацию!",
+  "ui_help;08WVInterface;view_worldicons_0": "Показать значки населения и производства.",
+  "ui_help;08WVInterface;view_worldicons_1": "Скрыть значки населения и производства.",
+  "ui_help;08WVInterface;view_worldicons_d": "Вы можете включить или отключить отображение всех значков на карте мира. Щелкните, чтобы переключить!",
+  "ui_help;08WVInterface;zoom_minimap": "Масштаб карты.",
+  "ui_help;08WVInterface;zoom_minimap_d": "Вы можете уменьшить или увеличить масштаб изображения на карте. Щелкните, чтобы изменить масштаб!"
+ }
+}
