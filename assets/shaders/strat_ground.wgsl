@@ -13,6 +13,11 @@ struct GroundParams {
     a: vec4<f32>,
     // x: код провинции под курсором (−1 — нет); y: выбранной; z: мип тайлов; w: —
     b: vec4<f32>,
+    // атмосфера (Q26), переключатели «Графики»: x — прибой, y — блик солнца, z — анимация воды,
+    // w — пасмурность 0…1 (дождь, снег, туман)
+    c: vec4<f32>,
+    // видимая часть карты в страт-px: xy — левый верхний угол, zw — размер (блик солнца — в экранных координатах)
+    d: vec4<f32>,
 }
 
 @group(2) @binding(0) var vgrid: texture_2d<f32>;       // 1793²: r — слой текстуры (250/251 — вода), g — свет
@@ -30,6 +35,10 @@ struct GroundParams {
 @group(2) @binding(12) var lut: texture_2d<f32>;          // 256×1: rgb — цвет государства, a — № государства/255
 @group(2) @binding(13) var lut_s: sampler;
 @group(2) @binding(14) var<uniform> params: GroundParams;
+@group(2) @binding(15) var foam: texture_2d<f32>;         // пена прибоя worldfoam 1600×870: 32 направления × 29 кадров
+@group(2) @binding(16) var foam_s: sampler;
+@group(2) @binding(17) var sunshine: texture_2d<f32>;     // маска блика солнца sunshine_way.msk.world 1152×1088
+@group(2) @binding(18) var sunshine_s: sampler;
 
 struct FragIn {
     @builtin(position) position: vec4<f32>,
@@ -50,6 +59,13 @@ const SHORE0: i32 = 33;
 const RIVER0: i32 = 57;
 // свет: 240 — ровная земля (prepare_assets.py, light.dt)
 const LIGHT_NORM: f32 = 240.0;
+// пена прибоя (worldwaves.img): кадр 50×30, точка привязки 24,14, 29 кадров по 100 мс
+const FOAM_SIZE: vec2<f32> = vec2<f32>(1600.0, 870.0);
+const FOAM_FRAME: vec2<f32> = vec2<f32>(50.0, 30.0);
+const FOAM_ORIGIN: vec2<f32> = vec2<f32>(24.0, 14.0);
+const FOAM_ROWS: f32 = 29.0;
+const FOAM_FPS: f32 = 10.0;
+const PI: f32 = 3.14159265;
 
 fn to_linear(c: vec3<f32>) -> vec3<f32> {
     let lo = c / 12.92;
@@ -72,7 +88,8 @@ fn cell(i: vec2<i32>) -> vec4<f32> {
 // цвет текстуры слоя в точке s (страт-px); вода — анимированный кадр
 fn ground(layer: i32, s: vec2<f32>, lod: f32) -> vec3<f32> {
     if layer >= 250 {
-        let frame = i32(floor(params.a.x * WATER_FPS)) % 30;
+        // «Анимация воды» выключена — стоит первый кадр
+        let frame = select(0, i32(floor(params.a.x * WATER_FPS)) % 30, params.c.z > 0.5);
         let wl = (layer - 250) * 30 + frame;
         return textureSampleLevel(water, water_s, s / WATER_SIZE, wl, min(lod, 2.0)).rgb;
     }
@@ -125,6 +142,22 @@ fn fragment(in: FragIn) -> @location(0) vec4<f32> {
     let light = dot(w, vec4<f32>(c00.g, c10.g, c01.g, c11.g)) * 255.0 / LIGHT_NORM;
     color = color * light;
 
+    // --- вода под пикселем (доля вершин глубокой/мелкой воды) — для блика
+    let wet = dot(w, vec4<f32>(select(0.0, 1.0, l.x >= 250), select(0.0, 1.0, l.y >= 250),
+        select(0.0, 1.0, l.z >= 250), select(0.0, 1.0, l.w >= 250)));
+
+    // --- блик солнца (Q26, «Блики воды»): маска sunshine_way в экранных координатах — отражение солнца
+    // стоит на месте, когда карта едет; рябь — две копии маски со сдвигом во времени
+    if params.c.y > 0.5 && wet > 0.0 {
+        let su = (s - params.d.xy) / max(params.d.zw, vec2<f32>(1.0));
+        let base = su * vec2<f32>(1024.0 / 1152.0, 768.0 / 1088.0);
+        let t = params.a.x;
+        let m1 = textureSampleLevel(sunshine, sunshine_s, base + vec2<f32>(t * 0.004, 0.0), 0.0).r;
+        let m2 = textureSampleLevel(sunshine, sunshine_s, base + vec2<f32>(-t * 0.003, t * 0.002), 0.0).r;
+        let glint = max(m1 * m2 * 2.2 - 0.04, 0.0) * (1.0 - params.c.w * 0.85);
+        color = color + vec3<f32>(0.95, 0.9, 0.75) * glint * wet;
+    }
+
     // --- тайлы: берега (клетка 64), дороги (16), реки (64)
     let si = vec2<i32>(floor(s / TILE));
     let sg = textureLoad(sgrid, clamp(si, vec2<i32>(0), vec2<i32>(447)), 0);
@@ -133,6 +166,34 @@ fn fragment(in: FragIn) -> @location(0) vec4<f32> {
     if shore > 0 {
         color = over(color, tile(SHORE0 + shore - 1, local64));
     }
+
+    // --- прибой (Q26, «Морские волны»): у берега — кадр пены worldfoam, столбец = направление к суше.
+    // Волна — у середины клетки 64 px, сдвинута на 14×8 страт-px к суше (к пляжу); кадр 50×30 выходит за
+    // клетку, поэтому смотрим 2×2 клетки вокруг ближайшего угла. На мелком зуме пена гаснет.
+    if params.c.x > 0.5 && lod < 2.5 {
+        let fade = 1.0 - smoothstep(1.5, 2.5, lod);
+        let corner = vec2<i32>(floor(s / TILE - vec2<f32>(0.5)));
+        for (var k = 0; k < 4; k++) {
+            let ci = corner + vec2<i32>(k % 2, k / 2);
+            let cg = textureLoad(sgrid, clamp(ci, vec2<i32>(0), vec2<i32>(447)), 0);
+            let wave = byte(cg.b);
+            if wave == 0 {
+                continue;
+            }
+            let dir = f32(wave - 1);
+            let ang = dir * 2.0 * PI / 32.0;
+            let toward = vec2<f32>(-sin(ang), cos(ang));
+            let center = (vec2<f32>(ci) + vec2<f32>(0.5)) * TILE + toward * vec2<f32>(14.0, 8.0);
+            let p = s - center + FOAM_ORIGIN;
+            if all(p >= vec2<f32>(0.0)) && all(p < FOAM_FRAME) {
+                let row = floor(params.a.x * FOAM_FPS + cg.a * FOAM_ROWS) % FOAM_ROWS;
+                let uv = (vec2<f32>(dir, row) * FOAM_FRAME + p) / FOAM_SIZE;
+                let f = textureSampleLevel(foam, foam_s, uv, 0.0);
+                color = over(color, vec4<f32>(f.rgb, f.a * fade * 0.9));
+            }
+        }
+    }
+
     let road = byte(cell(i).g);
     if road > 0 {
         color = over(color, tile(ROAD0 + road - 1, s - vec2<f32>(i) * CELL));
@@ -141,6 +202,11 @@ fn fragment(in: FragIn) -> @location(0) vec4<f32> {
     if river > 0 {
         color = over(color, tile(RIVER0 + river - 1, local64));
     }
+
+    // --- пасмурно (Q26): дождь/снег/туман приглушают солнце — темнее и серее
+    let oc = params.c.w;
+    let grey = dot(color, vec3<f32>(0.299, 0.587, 0.114));
+    color = mix(color, vec3<f32>(grey), oc * 0.22) * (1.0 - oc * 0.16);
 
     // --- границы: поле принадлежности по центрам 4 ближайших клеток (сглаженные границы клеток)
     let p = s / CELL - vec2<f32>(0.5);

@@ -8,9 +8,9 @@
        фичи wasm — те, что rustc включает для wasm32-unknown-unknown по умолчанию -->
   
 <script type="module">
-import init, * as bindings from '/koh-8f78019377db06f1.js';
+import init, * as bindings from '/koh-db8c2f064d751a19.js';
 
-const wasm = await init({ module_or_path: '/koh-4337c34bf8cc37c7_bg.wasm' });
+const wasm = await init({ module_or_path: '/koh-539f06f81c7381d6_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -24,19 +24,87 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   <style>
     html, body { margin: 0; height: 100%; overflow: hidden; background: #1c1d1a; }
     #koh-canvas { display: block; width: 100%; height: 100%; outline: none; }
-    #koh-loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
-      color: #efcf92; font: 16px Georgia, serif; pointer-events: none; }
+    /* заставка оригинала (Images/Screens/main preview.bmp) — пока игра грузится; снимает её сама игра (Q26) */
+    #koh-title { position: fixed; inset: 0; z-index: 5; background: #000 url(assets/ui/front/title.jpg) center / contain no-repeat;
+      display: flex; align-items: flex-end; justify-content: center; pointer-events: none; transition: opacity .6s; }
+    #koh-title span { margin-bottom: 2.5vh; color: #efcf92; font: 16px Georgia, serif; text-shadow: 0 0 6px #000, 0 0 2px #000; }
+    #koh-title.gone { opacity: 0; }
+    /* ролики: логотипы и интро (.bik → .webm, Q26) */
+    #koh-movie { position: fixed; inset: 0; z-index: 10; background: #000; display: none; cursor: pointer; }
+    #koh-movie video { width: 100%; height: 100%; object-fit: contain; }
+    #koh-movie div { position: absolute; left: 0; right: 0; bottom: 1.2vh; text-align: center; color: #8d8068;
+      font: 13px Georgia, serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="/koh-8f78019377db06f1.js" crossorigin="anonymous" integrity="sha384-upJfd3KgEvuRPhJG/2/19ZLEN2tOIeNCUni7XRhmqERdnSGsJXgMxsb1eUuuQWDj"><link rel="preload" href="/koh-4337c34bf8cc37c7_bg.wasm" crossorigin="anonymous" integrity="sha384-4dgUWrjF44K+umCdhBU8jhdGtO1nupKyeHYA5yoSu5AEaA0c0UKMu5VLyndY99jq" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/koh-db8c2f064d751a19.js" crossorigin="anonymous" integrity="sha384-X1/jXIihkfsWVlYY5kCrtztf/NGmH6pQ11cRXkXN2v19ObrYQuXDibvDpKPRysEU"><link rel="preload" href="/koh-539f06f81c7381d6_bg.wasm" crossorigin="anonymous" integrity="sha384-j0h76nm/m4MYudY6HT4I1d3KT9bZ7VQ/FFJeZgmfL2WPIIYQzZ8fENFWvGwNDAPk" as="fetch" type="application/wasm"></head>
 <body>
-  <div id="koh-loading">Knights of Honor — загрузка…</div>
+  <div id="koh-title"><span>Knights of Honor — загрузка…</span></div>
+  <div id="koh-movie"><video playsinline preload="auto"></video>
+    <div>щелчок, пробел — следующий ролик · Esc — пропустить все</div></div>
   <canvas id="koh-canvas" tabindex="0"></canvas>
   <script>
-    // убрать надпись, как только Bevy начнёт рисовать в канвас (он получит размер от winit)
-    new ResizeObserver(() => document.getElementById('koh-loading')?.remove())
-      .observe(document.getElementById('koh-canvas'));
-    // клавиатура: фокус на канвас, чтобы стрелки шли в игру
-    window.addEventListener('load', () => document.getElementById('koh-canvas').focus());
+    (() => {
+      // ролики при старте, как у оригинала: Sunflowers → EA → интро → Black Sea Studios (docs/ATMOSPHERE.md).
+      // Без роликов: `?play` (быстрый старт), `?nomovies`, а также автоматизация (navigator.webdriver —
+      // smoke-скрипты), если нет `?movies`.
+      const q = new URLSearchParams(location.search);
+      let movieOn = q.has('movies') || !(q.has('play') || q.has('nomovies') || navigator.webdriver);
+      const canvas = document.getElementById('koh-canvas');
+      const title = document.getElementById('koh-title');
+      // заставку снимает игра: атрибут data-koh-ready у <html> (game::atmosphere::signal_ready)
+      const ready = () => document.documentElement.hasAttribute('data-koh-ready');
+      const dropTitle = () => {
+        if (!title.isConnected || title.classList.contains('gone')) return;
+        title.classList.add('gone');
+        setTimeout(() => title.remove(), 700);
+      };
+      new MutationObserver(() => ready() && !movieOn && dropTitle())
+        .observe(document.documentElement, { attributes: true, attributeFilter: ['data-koh-ready'] });
+
+      const box = document.getElementById('koh-movie');
+      const video = box.querySelector('video');
+      let list = [], at = -1, gesture = false;
+      const finish = () => {
+        movieOn = false;
+        video.pause();
+        video.removeAttribute('src');
+        video.load();
+        box.remove();
+        console.log('q26: ролики закончились');
+        if (ready()) dropTitle();
+        canvas.focus();
+      };
+      const next = () => {
+        at += 1;
+        if (at >= list.length) return finish();
+        const m = list[at];
+        video.src = 'assets/' + m.file;
+        video.muted = !gesture && m.audio; // звук без жеста пользователя браузер не даёт
+        console.log('q26: ролик ' + m.name);
+        video.play().catch(() => { video.muted = true; video.play().catch(next); });
+      };
+      if (movieOn) {
+        box.style.display = 'block';
+        video.addEventListener('ended', next);
+        video.addEventListener('error', next);
+        const skip = (all) => { gesture = true; all ? finish() : next(); };
+        box.addEventListener('click', () => skip(false));
+        // клавиши — ролику, а не игре под ним
+        window.addEventListener('keydown', (e) => {
+          if (!movieOn) return;
+          e.stopImmediatePropagation();
+          e.preventDefault();
+          if (e.code === 'Escape') skip(true);
+          else if (['Space', 'Enter', 'NumpadEnter'].includes(e.code)) skip(false);
+        }, true);
+        fetch('assets/data/movies.json').then((r) => r.json())
+          .then((j) => { list = j.movies; next(); })
+          .catch(finish);
+      } else {
+        box.remove();
+      }
+      // клавиатура: фокус на канвас, чтобы стрелки шли в игру
+      window.addEventListener('load', () => canvas.focus());
+    })();
   </script>
 </body>
 </html>

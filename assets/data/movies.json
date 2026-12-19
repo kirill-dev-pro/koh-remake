@@ -1,0 +1,57 @@
+{
+ "title": "ui/front/title.jpg",
+ "title_size": [
+  1024,
+  768
+ ],
+ "movies": [
+  {
+   "name": "sf",
+   "source": "movies/logos/sf.bik",
+   "file": "movies/sf.webm",
+   "size": [
+    1024,
+    768
+   ],
+   "secs": 9.04,
+   "audio": false,
+   "bytes": 116210
+  },
+  {
+   "name": "ea",
+   "source": "movies/logos/ea.bik",
+   "file": "movies/ea.webm",
+   "size": [
+    1024,
+    768
+   ],
+   "secs": 9.04,
+   "audio": false,
+   "bytes": 88308
+  },
+  {
+   "name": "intro",
+   "source": "movies/cuts/intro.bik",
+   "file": "movies/intro.webm",
+   "size": [
+    1024,
+    576
+   ],
+   "secs": 144.68,
+   "audio": true,
+   "bytes": 11736579
+  },
+  {
+   "name": "bss",
+   "source": "movies/logos/bss.bik",
+   "file": "movies/bss.webm",
+   "size": [
+    1024,
+    576
+   ],
+   "secs": 14.0,
+   "audio": true,
+   "bytes": 1890801
+  }
+ ]
+}

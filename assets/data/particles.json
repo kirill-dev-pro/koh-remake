@@ -1,0 +1,250 @@
+{
+ "source": "Defs/Misc/particles.in2",
+ "images": [
+  {
+   "img": "images/air/rain_big.img",
+   "bmp": "wdrops_big.bmp",
+   "file": "atmo/rain_big.png",
+   "size": [
+    45,
+    56
+   ],
+   "cols": 5,
+   "rows": 4,
+   "frame": [
+    9,
+    14
+   ],
+   "opacity_pct": 33,
+   "layer": 50,
+   "slot": 0,
+   "name": "rain_big",
+   "kind": "rain"
+  },
+  {
+   "img": "images/air/rain_med.img",
+   "bmp": "wdrops_medium.bmp",
+   "file": "atmo/rain_med.png",
+   "size": [
+    35,
+    36
+   ],
+   "cols": 5,
+   "rows": 4,
+   "frame": [
+    7,
+    9
+   ],
+   "opacity_pct": 33,
+   "layer": 50,
+   "slot": 1,
+   "name": "rain_med",
+   "kind": "rain"
+  },
+  {
+   "img": "images/air/rain_sma.img",
+   "bmp": "wdrops_small.bmp",
+   "file": "atmo/rain_sma.png",
+   "size": [
+    25,
+    24
+   ],
+   "cols": 5,
+   "rows": 4,
+   "frame": [
+    5,
+    6
+   ],
+   "opacity_pct": 33,
+   "layer": 50,
+   "slot": 2,
+   "name": "rain_sma",
+   "kind": "rain"
+  },
+  {
+   "img": "images/air/snow1.img",
+   "bmp": "snow1.bmp",
+   "file": "atmo/snow1.png",
+   "size": [
+    2,
+    2
+   ],
+   "cols": 1,
+   "rows": 1,
+   "frame": [
+    2,
+    2
+   ],
+   "opacity_pct": 100,
+   "layer": 50,
+   "slot": 3,
+   "name": "snow1",
+   "kind": "snow"
+  },
+  {
+   "img": "images/air/snow2.img",
+   "bmp": "snow2.bmp",
+   "file": "atmo/snow2.png",
+   "size": [
+    3,
+    3
+   ],
+   "cols": 1,
+   "rows": 1,
+   "frame": [
+    3,
+    3
+   ],
+   "opacity_pct": 100,
+   "layer": 50,
+   "slot": 4,
+   "name": "snow2",
+   "kind": "snow"
+  },
+  {
+   "img": "images/air/snow2.img",
+   "bmp": "snow2.bmp",
+   "file": "atmo/snow2.png",
+   "size": [
+    3,
+    3
+   ],
+   "cols": 1,
+   "rows": 1,
+   "frame": [
+    3,
+    3
+   ],
+   "opacity_pct": 100,
+   "layer": 50,
+   "slot": 5,
+   "name": "snow2",
+   "kind": "snow"
+  }
+ ],
+ "drop_images": [
+  {
+   "img": "images/air/rain1.img",
+   "bmp": "plok_z_big.bmp",
+   "file": "atmo/rain1.png",
+   "size": [
+    12,
+    40
+   ],
+   "cols": 1,
+   "rows": 5,
+   "frame": [
+    12,
+    8
+   ],
+   "opacity_pct": 33,
+   "layer": 50,
+   "slot": 0,
+   "name": "rain1",
+   "on_water": false
+  },
+  {
+   "img": "images/air/rain2.img",
+   "bmp": "plok_z_small.bmp",
+   "file": "atmo/rain2.png",
+   "size": [
+    10,
+    30
+   ],
+   "cols": 1,
+   "rows": 5,
+   "frame": [
+    10,
+    6
+   ],
+   "opacity_pct": 33,
+   "layer": 50,
+   "slot": 1,
+   "name": "rain2",
+   "on_water": false
+  },
+  {
+   "img": "images/air/rain1_water.img",
+   "bmp": "plok_w_big.bmp",
+   "file": "atmo/rain1_water.png",
+   "size": [
+    16,
+    50
+   ],
+   "cols": 1,
+   "rows": 5,
+   "frame": [
+    16,
+    10
+   ],
+   "opacity_pct": 50,
+   "layer": 50,
+   "slot": 2,
+   "name": "rain1_water",
+   "on_water": true
+  },
+  {
+   "img": "images/air/rain2_water.img",
+   "bmp": "plok_w_small.bmp",
+   "file": "atmo/rain2_water.png",
+   "size": [
+    11,
+    35
+   ],
+   "cols": 1,
+   "rows": 5,
+   "frame": [
+    11,
+    7
+   ],
+   "opacity_pct": 33,
+   "layer": 50,
+   "slot": 3,
+   "name": "rain2_water",
+   "on_water": true
+  }
+ ],
+ "fog": {
+  "source": "images/wv_fog.rle",
+  "file": "atmo/wv_fog.png",
+  "size": [
+   1024,
+   219
+  ]
+ },
+ "foam": {
+  "source": "images/ground/waves/worldwaves.img",
+  "file": "atmo/worldfoam.png",
+  "size": [
+   1600,
+   870
+  ],
+  "cols": 32,
+  "rows": 29,
+  "frame": [
+   50,
+   30
+  ],
+  "origin": [
+   24,
+   14
+  ],
+  "animtime_ms": 100
+ },
+ "sunshine": {
+  "source": "images/sunshine_way.msk.world.bmp",
+  "file": "atmo/sunshine.png",
+  "size": [
+   1152,
+   1088
+  ]
+ },
+ "prefs": [
+  "distant_fog",
+  "clouds_rain",
+  "sea_waves",
+  "water_anim",
+  "water_light",
+  "cl_shades"
+ ]
+}
