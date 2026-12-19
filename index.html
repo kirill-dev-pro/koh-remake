@@ -8,9 +8,9 @@
        фичи wasm — те, что rustc включает для wasm32-unknown-unknown по умолчанию -->
   
 <script type="module">
-import init, * as bindings from '/koh-70e4a2c7088c0c98.js';
+import init, * as bindings from '/koh-8f78019377db06f1.js';
 
-const wasm = await init({ module_or_path: '/koh-b90dca5035fa10f3_bg.wasm' });
+const wasm = await init({ module_or_path: '/koh-4337c34bf8cc37c7_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -27,7 +27,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #koh-loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
       color: #efcf92; font: 16px Georgia, serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="/koh-70e4a2c7088c0c98.js" crossorigin="anonymous" integrity="sha384-io4PODLrHCS1MhetRCK5xF/XAqcHbQzC16/yTMBcrtNgd4w77EPvUDPKKkKjru4c"><link rel="preload" href="/koh-b90dca5035fa10f3_bg.wasm" crossorigin="anonymous" integrity="sha384-8KV8K21h6pjtaZvm0mwvmJcPKmhJB/WJWKRmxBnzJ2OXJAmtXJLxB9+Cqk2+xO9Y" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/koh-8f78019377db06f1.js" crossorigin="anonymous" integrity="sha384-upJfd3KgEvuRPhJG/2/19ZLEN2tOIeNCUni7XRhmqERdnSGsJXgMxsb1eUuuQWDj"><link rel="preload" href="/koh-4337c34bf8cc37c7_bg.wasm" crossorigin="anonymous" integrity="sha384-4dgUWrjF44K+umCdhBU8jhdGtO1nupKyeHYA5yoSu5AEaA0c0UKMu5VLyndY99jq" as="fetch" type="application/wasm"></head>
 <body>
   <div id="koh-loading">Knights of Honor — загрузка…</div>
   <canvas id="koh-canvas" tabindex="0"></canvas>
