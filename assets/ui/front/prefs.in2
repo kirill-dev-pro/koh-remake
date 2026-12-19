@@ -1,0 +1,510 @@
+[window]
+class = CPrefsWnd
+wndrectwh = 173,149,403,505
+style = WL_TRANSPARENT
+backimage = images/screens/playwnd/prefs/back.rle
+font = tooltips
+
+outgame_pos = 173,149
+ingame_pos = 299,99
+
+[title]
+class = CBButton
+wndrectwh = 95,17,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 245,227,168,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+font = mon_cor_16
+text = prefs;pr_title
+[/title]
+
+[sound_text]
+class = CBButton
+wndrectwh = 44,52,300,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 27,0,0,255
+shadowcolor = 255,238,157,85
+shadowoffset = 1,1
+font = mon_cor_16
+text = prefs;pr_sound
+[/sound_text]
+
+[music]
+class = CBButton
+wndrectwh = 46,92,150,23
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+textoffset = 25,0
+text = prefs;pr_music
+id = 1000
+helpid = pref_music
+[/music]
+
+[music_volume]
+class = CBScrollBar
+id = 1002
+wndrectwh = 204,89,162,20
+style = 2097168
+textcolor = 0,0,0,0
+backcolor = 0,0,0,0
+btns_stateorder = NRS
+thumb_stateorder = NRS
+backimage = images/screens/playwnd/prefs/scroll_back.rle
+prev_image = images/screens/playwnd/prefs/slider_arrow_left.rle
+prev_imagesize = 3,1
+next_image = images/screens/playwnd/prefs/slider_arrow_right.rle
+next_imagesize = 3,1
+thumb_image = images/screens/playwnd/prefs/slider_butt.rle
+thumb_imagesize = 3,1
+helpid = pref_music_volume
+[/music_volume]
+
+[sound_efx]
+class = CBButton
+wndrectwh = 46,115,150,23
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+textoffset = 25,0
+text = prefs;pr_sound_eff
+id = 1001
+helpid = pref_sound_efx
+[/sound_efx]
+
+[sound_efx_volume]
+class = CBScrollBar
+id = 1003
+wndrectwh = 204,113,162,20
+style = 2097168
+textcolor = 0,0,0,0
+backcolor = 0,0,0,0
+btns_stateorder = NRS
+thumb_stateorder = NRS
+backimage = images/screens/playwnd/prefs/scroll_back.rle
+prev_image = images/screens/playwnd/prefs/slider_arrow_left.rle
+prev_imagesize = 3,1
+next_image = images/screens/playwnd/prefs/slider_arrow_right.rle
+next_imagesize = 3,1
+thumb_image = images/screens/playwnd/prefs/slider_butt.rle
+thumb_imagesize = 3,1
+helpid = pref_sound_efx_volume
+[/sound_efx_volume]
+
+[rev_spkrs]
+class = CBButton
+wndrectwh = 46,138,150,23
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+textoffset = 25,0
+text = prefs;pr_reverse
+id = 1004
+helpid = pref_reverce_spkrs
+[/rev_spkrs]
+
+[autosave_text]
+class = CBButton
+wndrectwh = 44,168,300,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 27,0,0,255
+shadowcolor = 255,238,157,85
+shadowoffset = 1,1
+font = mon_cor_16
+text = prefs;pr_autosave
+[/autosave_text]
+
+[autosave_none]
+class = CBButton
+wndrectwh = 46,211,100,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_asintreval_none
+wndparam = 0
+id = 1014
+helpid = pref_autosave_disable
+
+[index_0]
+[index_0_0]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_0]
+[index_0_1]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_1]
+[index_0_2]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_2]
+[index_0_3]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_3]
+[/index_0]
+
+[index_1]
+[index_1_0]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_0]
+[index_1_1]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_1]
+[index_1_2]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_2]
+[index_1_3]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_3]
+[/index_1]
+
+[/autosave_none]
+
+[autosave_int_1]
+class = CBButton
+wndrectwh = 131,211,100,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_asintreval_1
+wndparam = 15
+id = 1015
+helpid = pref_autosave_interval_1
+[index_0]
+[index_0_0]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_0]
+[index_0_1]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_1]
+[index_0_2]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_2]
+[index_0_3]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_3]
+[/index_0]
+
+[index_1]
+[index_1_0]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_0]
+[index_1_1]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_1]
+[index_1_2]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_2]
+[index_1_3]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_3]
+[/index_1]
+
+[/autosave_int_1]
+
+[autosave_int_2]
+class = CBButton
+wndrectwh = 210,211,100,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+wndparam = 30
+id = 1016
+text = prefs;pr_asintreval_2
+helpid = pref_autosave_interval_2
+[index_0]
+[index_0_0]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_0]
+[index_0_1]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_1]
+[index_0_2]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_2]
+[index_0_3]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_3]
+[/index_0]
+
+[index_1]
+[index_1_0]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_0]
+[index_1_1]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_1]
+[index_1_2]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_2]
+[index_1_3]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_3]
+[/index_1]
+
+[/autosave_int_2]
+
+[autosave_int_3]
+class = CBButton
+wndrectwh = 288,211,100,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+wndparam = 60
+id = 1017
+text = prefs;pr_asintreval_3
+helpid = pref_autosave_interval_3
+[index_0]
+[index_0_0]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_0]
+[index_0_1]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_1]
+[index_0_2]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_2]
+[index_0_3]
+textcolor = 200,200,200,255
+textoffset = 25,0
+imageidx = 1,0
+[/index_0_3]
+[/index_0]
+
+[index_1]
+[index_1_0]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_0]
+[index_1_1]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_1]
+[index_1_2]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_2]
+[index_1_3]
+textcolor = 235,207,148,255
+textoffset = 25,0
+imageidx = 1,1
+[/index_1_3]
+[/index_1]
+
+[/autosave_int_3]
+
+[graphic_tx_text]
+class = CBButton
+wndrectwh = 44,240,300,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 27,0,0,255
+shadowcolor = 255,238,157,85
+shadowoffset = 1,1
+font = mon_cor_16
+text = prefs;pr_grapic_fx
+[/graphic_tx_text]
+
+[distant_fog]
+class = CBButton
+wndrectwh = 46,286,200,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textoffset = 25,0
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_dist_fog
+id = 1006
+helpid = pref_distant_fog
+[/distant_fog]
+
+[clouds_rain]
+class = CBButton
+wndrectwh = 46,308,200,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textoffset = 25,0
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_clo_rain
+id = 1007
+helpid = pref_clouds_rain
+[/clouds_rain]
+
+[sea_waves]
+class = CBButton
+wndrectwh = 46,330,200,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textoffset = 25,0
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_sea_wave
+id = 1008
+helpid = pref_sea_waves
+[/sea_waves]
+
+[water_anim]
+class = CBButton
+wndrectwh = 46,352,200,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textoffset = 25,0
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_water_anim
+id = 1009
+helpid = pref_water_anim
+[/water_anim]
+
+[water_light]
+class = CBButton
+wndrectwh = 46,374,200,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textoffset = 25,0
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_water_light
+id = 1010
+helpid = pref_water_light
+[/water_light]
+
+;[particles]
+;class = CBButton
+;wndrectwh = 46,396,200,23
+;style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+;image = Images/Screens/PlayWnd/prefs/small_radio.rle
+;imagesize = 1,2
+;textoffset = 25,0
+;textcolor = 235,207,148,255
+;textpushed = 237,209,161,255
+;texthigh = 240,230,200,255
+;font = arial_10
+;text = prefs;pr_obj_icons
+;id = 1011
+;helpid = pref_particles
+;[/particles]
+
+[cl_shades]
+class = CBButton
+wndrectwh = 46,396,200,23
+;wndrectwh = 46,418,200,23
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+image = Images/Screens/PlayWnd/prefs/small_radio.rle
+imagesize = 1,2
+textoffset = 25,0
+textcolor = 235,207,148,255
+textpushed = 237,209,161,255
+texthigh = 240,230,200,255
+font = arial_10
+text = prefs;pr_clouds_shades
+id = 1012
+helpid = pref_clouds_shades
+[/cl_shades]
+
+[back]
+class = CBButton
+wndrectwh = 338,468,35,34
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+imagesize = 2,1
+image = Images/Screens/PlayWnd/prefs/but_close.rle
+id = 9999
+helpid = pref_back
+[/back]
+
+
+[/window]

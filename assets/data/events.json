@@ -1,0 +1,2081 @@
+{
+ "_source": "Defs/Quests/questinfo.ini, Defs/Quests/unite_*.ini, Texts/quests, Texts/newsf/event_unite*.ini, Texts/_DEV_/quest_*.ini, Texts/map/kingdoms.tsv, Maps/Europe/map/kingdoms_*.ini (RUS 1.05); web/prepare_events_assets.py",
+ "art": {
+  "back": "ui/events/msg_back.png",
+  "icon_rects": {
+   "_message": [
+    0,
+    70,
+    82,
+    35
+   ],
+   "battle": [
+    0,
+    140,
+    82,
+    35
+   ],
+   "frame": [
+    0,
+    175,
+    82,
+    70
+   ],
+   "quest_init": [
+    0,
+    0,
+    82,
+    35
+   ],
+   "quest_run": [
+    0,
+    35,
+    82,
+    35
+   ],
+   "spy": [
+    0,
+    105,
+    82,
+    35
+   ]
+  },
+  "icons": "ui/events/icons.png",
+  "illustrations": {
+   "dowry": "ui/events/ill_king_marries.png",
+   "exiledknight": "ui/events/ill_advisor_bad.png",
+   "famine": "ui/events/ill_hunger.png",
+   "getrealm": "ui/events/ill_lost_castle.png",
+   "grail": "ui/events/ill_advisor_good.png",
+   "killking": "ui/events/ill_successful_spy.png",
+   "losingwar": "ui/events/ill_declare_war.png",
+   "marriage": "ui/events/ill_king_marries.png",
+   "minoritypay": "ui/events/ill_trader.png",
+   "plague": "ui/events/ill_misery.png",
+   "religionwar": "ui/events/ill_declare_war.png",
+   "revolt": "ui/events/ill_rebel_want.png",
+   "stoptrade": "ui/events/ill_trader.png",
+   "unite": "ui/events/ill_biggest_kingom.png"
+  },
+  "msg_icon_rects": {
+   "army": [
+    0,
+    104,
+    76,
+    104
+   ],
+   "catholic": [
+    0,
+    208,
+    76,
+    104
+   ],
+   "dinasty": [
+    0,
+    312,
+    76,
+    104
+   ],
+   "diplomacy": [
+    0,
+    416,
+    76,
+    104
+   ],
+   "message": [
+    0,
+    0,
+    76,
+    104
+   ],
+   "muslim": [
+    0,
+    520,
+    76,
+    104
+   ],
+   "pagan": [
+    0,
+    624,
+    76,
+    104
+   ],
+   "pravoslavie": [
+    0,
+    728,
+    76,
+    104
+   ],
+   "rebels_appear": [
+    0,
+    832,
+    76,
+    104
+   ],
+   "rebels_withdrew": [
+    0,
+    936,
+    76,
+    104
+   ],
+   "spy": [
+    0,
+    1040,
+    76,
+    104
+   ]
+  },
+  "msg_icons": "ui/events/msg_icons.png",
+  "seal": "ui/events/seal.png"
+ },
+ "kingdom_titles": {
+  "1000": {
+   "Almohads": "Caliphate",
+   "Antioch": "Principality",
+   "Athens": "Duchy",
+   "Bagdad": "Caliphate",
+   "Berbers": "Tribe",
+   "Bohemia": "Duchy",
+   "Brittany": "Duchy",
+   "Bulgaria": "Tzardom",
+   "Cumans": "Tribe",
+   "Epir": "Despotate",
+   "Fatimids": "Caliphate",
+   "Genoa": "Kingdom",
+   "Germany": "Empire",
+   "Golden Horde": "Tribe",
+   "Kazan": "Khanate",
+   "Kiev": "Principality",
+   "Latins": "Empire",
+   "Lithuania": "Grand Duchy",
+   "Muscovy": "Principality",
+   "Nicaea": "Empire",
+   "Novgorod": "Principality",
+   "Papacy": "Duchy",
+   "Pomerania": "Duchy",
+   "Ryazan": "Principality",
+   "Saloniki": "Principality",
+   "Seljuks": "Sultanate",
+   "Syria": "Emirate",
+   "Tunisia": "Emirate",
+   "Venice": "Kingdom"
+  },
+  "1200": {
+   "Athens": "Duchy",
+   "Bdin": "Principality",
+   "Brandenburg": "County",
+   "Brittany": "Duchy",
+   "Burgundy": "Duchy",
+   "Byzantia": "Empire",
+   "Dobrudzha": "Principality",
+   "Fez": "Emirate",
+   "Genoa": "Kingdom",
+   "Germany": "Empire",
+   "Golden Horde": "Tribe",
+   "Hannover": "County",
+   "Ilkhanids": "Empire",
+   "Leinster": "Earldom",
+   "Lithuania": "Grand Duchy",
+   "Lombardy": "Duchy",
+   "Mameluks": "Sultanate",
+   "Moldavia": "Principality",
+   "Munster": "Earldom",
+   "Muscovy": "Grand Duchy",
+   "Novgorod": "Principality",
+   "Ottomans": "Sultanate",
+   "Papacy": "Duchy",
+   "Seljuks": "Sultanate",
+   "Serbia": "Tzardom",
+   "Trebizond": "Empire",
+   "Turnovo": "Tzardom",
+   "Ulster": "Earldom",
+   "Venice": "Kingdom",
+   "Wallachia": "Principality"
+  },
+  "800": {
+   "Abassids": "Caliphate",
+   "Anglia": "Earldom",
+   "Berbers": "Tribe",
+   "Bohemia": "Duchy",
+   "Bosnia": "Principality",
+   "Brittany": "Duchy",
+   "Bulgaria": "Tzardom",
+   "Burgundy": "Duchy",
+   "Byzantia": "Empire",
+   "Cordoba": "Caliphate",
+   "Fatimids": "Caliphate",
+   "Germany": "Empire",
+   "Highlands": "Earldom",
+   "Kazan": "Khanate",
+   "Khazars": "Kaganat",
+   "Kiev": "Principality",
+   "Leinster": "Earldom",
+   "Lithuania": "Grand Duchy",
+   "Lotharingia": "Principality",
+   "Lothian": "Earldom",
+   "Munster": "Principality",
+   "Muscovy": "Principality",
+   "Normandy": "Duchy",
+   "Novgorod": "Principality",
+   "Papacy": "Duchy",
+   "Pechenegs": "Tribe",
+   "Poland": "Duchy",
+   "Sicily": "Emirate",
+   "Spain": "Duchy",
+   "Suzdal": "Principality",
+   "Ulster": "Earldom",
+   "Wessex": "Earldom",
+   "York": "Earldom",
+   "Zeta": "Principality"
+  }
+ },
+ "kinghood": {
+  "Caliphate": {
+   "acc": "халифат",
+   "base": "Халифат",
+   "dat": "халифату",
+   "gen": "халифата",
+   "inst": "халифатом",
+   "prep": "халифате",
+   "sm": "халифат"
+  },
+  "City": {
+   "acc": "город",
+   "base": "Город",
+   "dat": "городу",
+   "gen": "города",
+   "inst": "городом",
+   "prep": "городе",
+   "sm": "город"
+  },
+  "County": {
+   "acc": "графство",
+   "base": "Графство",
+   "dat": "графству",
+   "gen": "графства",
+   "inst": "графством",
+   "prep": "графстве",
+   "sm": "графство"
+  },
+  "Despotate": {
+   "acc": "деспотию",
+   "base": "Деспотия",
+   "dat": "деспотии",
+   "gen": "деспотии",
+   "inst": "деспотией",
+   "prep": "деспотии",
+   "sm": "деспотия"
+  },
+  "Duchy": {
+   "acc": "герцогство",
+   "base": "Герцогство",
+   "dat": "герцогству",
+   "gen": "герцогства",
+   "inst": "герцогством",
+   "prep": "герцогстве",
+   "sm": "герцогство"
+  },
+  "Earldom": {
+   "acc": "графство",
+   "base": "Графство",
+   "dat": "графству",
+   "gen": "графства",
+   "inst": "графством",
+   "prep": "графстве",
+   "sm": "графство"
+  },
+  "Emirate": {
+   "acc": "эмират",
+   "base": "Эмират",
+   "dat": "эмирату",
+   "gen": "эмирата",
+   "inst": "эмиратом",
+   "prep": "эмирате",
+   "sm": "эмират"
+  },
+  "Empire": {
+   "acc": "империю",
+   "base": "Империя",
+   "dat": "империи",
+   "gen": "империи",
+   "inst": "империей",
+   "prep": "империи",
+   "sm": "империя"
+  },
+  "Grand Duchy": {
+   "acc": "великое княжество",
+   "base": "Великое княжество",
+   "dat": "великому княжеству",
+   "gen": "великого княжества",
+   "inst": "великим княжеством",
+   "prep": "великом княжестве",
+   "sm": "великое княжество"
+  },
+  "Grand principality": {
+   "acc": "великое княжество",
+   "base": "Великое княжество",
+   "dat": "великому княжеству",
+   "gen": "великого княжества",
+   "inst": "великим княжеством",
+   "prep": "великом княжестве",
+   "sm": "великое княжество"
+  },
+  "Kaganat": {
+   "acc": "каганат",
+   "base": "Каганат",
+   "dat": "каганату",
+   "gen": "каганата",
+   "inst": "каганатом",
+   "prep": "каганате",
+   "sm": "каганат"
+  },
+  "Khanate": {
+   "acc": "ханство",
+   "base": "Ханство",
+   "dat": "ханству",
+   "gen": "ханства",
+   "inst": "ханством",
+   "prep": "ханстве",
+   "sm": "ханство"
+  },
+  "Kingdom": {
+   "acc": "королевство",
+   "base": "Королевство",
+   "dat": "королевству",
+   "gen": "королевства",
+   "inst": "королевством",
+   "prep": "королевстве",
+   "sm": "королевство"
+  },
+  "Order": {
+   "acc": "орден",
+   "base": "Орден",
+   "dat": "ордену",
+   "gen": "ордена",
+   "inst": "орденом",
+   "prep": "ордене",
+   "sm": "орден"
+  },
+  "Principality": {
+   "acc": "княжество",
+   "base": "Княжество",
+   "dat": "княжеству",
+   "gen": "княжества",
+   "inst": "княжеством",
+   "prep": "княжестве",
+   "sm": "княжество"
+  },
+  "Rebels": {
+   "acc": "восставших",
+   "base": "Мятежники",
+   "gen": "Мятежниках",
+   "inst": "Мятежникам",
+   "prep": "Мятежниками",
+   "sm": "Мятежников"
+  },
+  "Republic": {
+   "acc": "республику",
+   "base": "Республика",
+   "dat": "республике",
+   "gen": "республики",
+   "inst": "республикой",
+   "prep": "республике",
+   "sm": "республика"
+  },
+  "Sultanate": {
+   "acc": "султанат",
+   "base": "Султанат",
+   "dat": "султанату",
+   "gen": "султаната",
+   "inst": "султанатом",
+   "prep": "султанате",
+   "sm": "султанат"
+  },
+  "Town": {
+   "acc": "город",
+   "base": "Город",
+   "dat": "городу",
+   "gen": "города",
+   "inst": "городом",
+   "prep": "городе",
+   "sm": "город"
+  },
+  "Tribe": {
+   "acc": "племя",
+   "base": "Племя",
+   "dat": "племени",
+   "gen": "племени",
+   "inst": "племенем",
+   "prep": "племени",
+   "sm": "племя"
+  },
+  "Tzardom": {
+   "acc": "царство",
+   "base": "Царство",
+   "dat": "царству",
+   "gen": "царства",
+   "inst": "царством",
+   "prep": "царстве",
+   "sm": "царство"
+  },
+  "rebels": {
+   "acc": "восставших",
+   "base": "Мятежники",
+   "gen": "Мятежниках",
+   "inst": "Мятежникам",
+   "prep": "Мятежниками",
+   "sm": "Мятежников"
+  }
+ },
+ "layouts": {
+  "message_pic_dlg": {
+   "btns_line": [
+    190,
+    350,
+    304,
+    1
+   ],
+   "dlg_title": [
+    33,
+    37,
+    450,
+    45
+   ],
+   "goto": [
+    246,
+    350,
+    50,
+    20
+   ],
+   "illustration": [
+    40,
+    79,
+    212,
+    299
+   ],
+   "message_txt": [
+    247,
+    169,
+    230,
+    190
+   ],
+   "seal": [
+    30,
+    333,
+    121,
+    129
+   ],
+   "sender_name": [
+    304,
+    96,
+    200,
+    36
+   ],
+   "sender_pic": [
+    244,
+    87,
+    68,
+    75
+   ],
+   "sender_title": [
+    314,
+    115,
+    200,
+    36
+   ],
+   "window": [
+    -1,
+    150,
+    514,
+    500
+   ]
+  },
+  "questevent_dlg": {
+   "btn_description": [
+    58,
+    260,
+    400,
+    50
+   ],
+   "btns_line": [
+    190,
+    350,
+    280,
+    1
+   ],
+   "dlg_title": [
+    33,
+    47,
+    450,
+    40
+   ],
+   "message_txt": [
+    58,
+    95,
+    400,
+    160
+   ],
+   "window": [
+    -1,
+    150,
+    514,
+    500
+   ]
+  }
+ },
+ "quests": [
+  {
+   "check_time": 1,
+   "class": "CQEPlague",
+   "first_time": 8,
+   "gold_base": 100,
+   "gold_percent": 10,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 1,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 8,
+   "type": 0
+  },
+  {
+   "check_time": 1,
+   "class": "CQEMarriage",
+   "first_time": 60,
+   "gold_base": 100,
+   "gold_percent": 20,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 1,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 8,
+   "type": 1
+  },
+  {
+   "check_time": 1,
+   "class": "CQELosingWar",
+   "first_time": 45,
+   "gold_base": 1000,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 45,
+   "type": 2
+  },
+  {
+   "check_time": 1,
+   "class": "CQGetRealm",
+   "first_time": 30,
+   "gold_base": 500,
+   "gold_percent": 20,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": true,
+   "running_time": 15,
+   "spawn_time": 30,
+   "type": 3
+  },
+  {
+   "check_time": 1,
+   "class": "CQExiledKnight",
+   "first_time": 30,
+   "gold_base": 1000,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": true,
+   "running_time": 10,
+   "spawn_time": 30,
+   "type": 4
+  },
+  {
+   "check_time": 1,
+   "class": "CQEDowry",
+   "first_time": 20,
+   "gold_base": 200,
+   "gold_percent": 20,
+   "init_time": 3,
+   "piety_base": 100,
+   "piety_percent": 20,
+   "probability": 20,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 20,
+   "type": 5
+  },
+  {
+   "check_time": 1,
+   "class": "CQKillKing",
+   "first_time": 30,
+   "gold_base": 300,
+   "gold_percent": 20,
+   "init_time": 1,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": true,
+   "running_time": 7,
+   "spawn_time": 30,
+   "type": 6
+  },
+  {
+   "check_time": 1,
+   "class": "CQEMinorityPay",
+   "first_time": 10,
+   "gold_base": 100,
+   "gold_percent": 40,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 10,
+   "type": 7
+  },
+  {
+   "check_time": 1,
+   "class": "CQERevolt",
+   "first_time": 10,
+   "gold_base": 200,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 100,
+   "piety_percent": 10,
+   "probability": 20,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 10,
+   "type": 8
+  },
+  {
+   "check_time": 1,
+   "class": "CQGrail",
+   "first_time": 45,
+   "gold_base": 1000,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 200,
+   "piety_percent": 30,
+   "probability": 20,
+   "quest": true,
+   "running_time": 15,
+   "spawn_time": 45,
+   "type": 9
+  },
+  {
+   "check_time": 1,
+   "class": "CQReligionWar",
+   "first_time": 40,
+   "gold_base": 800,
+   "gold_percent": 20,
+   "init_time": 2,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": true,
+   "running_time": 12,
+   "spawn_time": 40,
+   "type": 10
+  },
+  {
+   "check_time": 1,
+   "class": "CQFamine",
+   "first_time": 30,
+   "gold_base": 8000,
+   "gold_percent": 0,
+   "init_time": 1,
+   "piety_base": 500,
+   "piety_percent": 20,
+   "probability": 20,
+   "quest": true,
+   "running_time": 10,
+   "spawn_time": 30,
+   "type": 11
+  },
+  {
+   "check_time": 1,
+   "class": "CQEStopTrade",
+   "first_time": 15,
+   "gold_base": 1000,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 20,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 15,
+   "type": 12
+  },
+  {
+   "check_time": 1,
+   "class": "CQEUniteRegion",
+   "first_time": 0,
+   "gold_base": 1000,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 1000,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 0,
+   "type": 13
+  },
+  {
+   "check_time": 1,
+   "class": "CQEDiplomacyShift",
+   "first_time": 0,
+   "gold_base": 1000,
+   "gold_percent": 50,
+   "init_time": 3,
+   "piety_base": 1000,
+   "piety_percent": 80,
+   "probability": 1000,
+   "quest": false,
+   "running_time": 15,
+   "spawn_time": 0,
+   "type": 14
+  }
+ ],
+ "texts": {
+  "event_dowry": {
+   "buttons": [
+    {
+     "desc": "Заключить предложенный брак, получить провинции (<REALMS>), улучшить отношения с <KINGDOM:inst> на +<REL>, ввязаться в войну (<ENEMIES>)",
+     "text": "Дать согласие на брак и помочь <KINGDOM:dat>"
+    },
+    {
+     "desc": "Требуется <GOLD> золота и <PIETY> набожности. Получить провинции (<REALMS>), улучшить отношения на +<REL>, заключить мир с 2/3 врагов <KINGDOM:gen>, объявить войну остальным.",
+     "text": "Дать согласие на свадьбу и помочь дипломатическим путем."
+    },
+    {
+     "desc": "Ухудшить отношения с <KINGDOM:inst> на -<REL>, вступить с ними в войну.",
+     "text": "Отвергнуть предложение, предоставив <KINGDOM:dat> разбираться со своими врагами самостоятельно."
+    }
+   ],
+   "msg": "Дипломат, представляющий %5<KINGHOOD> <KINGDOM>%, просит Вашего внимания, господин. Он прибыл, предлагая заключить %5брачный союз%: %5<YOURSPOUSE>% и %5<THEIRSPOUSE>%. Предложенное ими приданое воистину достойно королевской семьи: они предлагают треть своей страны! В обмен они покорнейше просят вашей помощи в борьбе со своими многочисленными врагами.",
+   "title": "<KINGDOM> предлагает заключить брачный союз"
+  },
+  "event_losingwar": {
+   "buttons": [
+    {
+     "desc": "Получить провинцию <REALM>, улучшить отношения с <KINGDOM:inst> на +<REL>, объявить войну <ENEMY:dat>",
+     "text": "Принять провинцию %5<REALM>% и объявить войну %5<ENEMY:dat>%."
+    },
+    {
+     "desc": "Ухудшить отношения с <KINGDOM:inst> на -<REL>",
+     "text": "Послать дурака на все четыре стороны."
+    }
+   ],
+   "msg": "Посреди ночи к вашему замку прискакал измученный гонец из %5<KINGDOM:gen>%. %5<KINGHOOD> <KINGDOM>% просит вас защитить их от их смертельного врага, %5<ENEMY:gen>%. За вашу помощь они сулят щедрую дань и стратегически важную провинцию, %5<REALM>%, в качестве базы для ваших армий.",
+   "title": "<KINGDOM> просит нас о помощи"
+  },
+  "event_marriage_f2m": {
+   "buttons": [
+    {
+     "desc": "Получить +<G> золотых монет, ухудшить отношения с <KINGDOM:inst> на -<REL1>",
+     "text": "Затребовать с <KINGDOM:gen> <G> золотых монет в качестве компенсации за этот инцидент."
+    },
+    {
+     "desc": "Организовать свадьбу (<OURSPOUSE> и <THEIRSPOUSE>)",
+     "text": "Настоять на том, чтобы любовники сочетались священным браком."
+    }
+   ],
+   "msg": "%5<OURSPOUSE>% и %5<THEIRSPOUSE>% уже давно вызывали самые пикантные слухи при дворе. Прошлой ночью их неожиданно застали в совершенно недвусмысленной ситуации! Это несомненно приведет к общественному и дипломатическому скандалу, если мы как-то не решим этот вопрос в самое ближайшее время!",
+   "title": "Любовная интрига при дворе"
+  },
+  "event_marriage_m2f": {
+   "buttons": [
+    {
+     "desc": "Отдать <G> золотых монет, улучшить отношения с <KINGDOM:inst> на +<REL2>",
+     "text": "Предложить щедрую компенсацию <KINGDOM:dat>."
+    },
+    {
+     "desc": "Организовать свадьбу (<OURSPOUSE> и <THEIRSPOUSE>)",
+     "text": "Настоять на том, чтобы любовники сочетались священным браком."
+    },
+    {
+     "desc": "Ухудшить отношения с <KINGDOM:inst> на -<REL3>",
+     "text": "Мы считаем, что принцессе следовало бы вести себя осмотрительнее."
+    }
+   ],
+   "msg": "%5<OURSPOUSE>% и %5<THEIRSPOUSE>% уже давно вызывали самые пикантные слухи при дворе. Прошлой ночью их неожиданно застали в совершенно недвусмысленной ситуации! Это несомненно приведет к общественному и дипломатическому скандалу, если мы как-то не решим этот вопрос в самое ближайшее время!",
+   "title": "Любовная интрига при дворе"
+  },
+  "event_minoritypay": {
+   "buttons": [
+    {
+     "desc": "Принять <GOLD> монет, развязать войну против <KINGHOOD:gen> <KINGDOM>",
+     "text": "Мы не можем оставить нашу провинцию <KINGDOM:dat>!"
+    },
+    {
+     "desc": "Сила державы упадет на 1, половина населения ранее принадлежавших нам провинций перестанет нас поддерживать",
+     "text": "Нам некогда разбираться со столь незначительными проблемами"
+    }
+   ],
+   "msg": "К Вашему двору прибыл гонец от богатейших купцов провинции %5<REALM>%. Он принес их послание, гласящее, что правление %5<KINGHOOD:gen> <KINGDOM>% ввергло эту землю, бывшую когда-то нашей провинцией, в глубокий упадок. Купцы собрали %5<GOLD>% золотых монет, чтобы помочь нам собрать армию и освободить провинцию.",
+   "title": "<REALM> невыносимо страдает под властью чужеземцев"
+  },
+  "event_plague": {
+   "buttons": [
+    {
+     "desc": "Отдать <G> золотых монет, улучшить отношения с <KINGDOM:inst> на +<REL>.",
+     "text": "Помочь <KINGHOOD:dat> <KINGDOM> справиться с эпидемией."
+    },
+    {
+     "desc": "Разорвать торговое соглашение с <KINGDOM:inst>.",
+     "text": "Перекрыть все торговые пути с <KINGDOM:inst>."
+    }
+   ],
+   "msg": "Из %5<KINGHOOD:gen> <KINGDOM>% до нас доходят страшные слухи о том, что там вовсю свирепствует %5Черная смерть%. В народе зреет беспокойство, люди требуют срочного принятия мер, чтобы чума не пришла и к нам вместе с идущими из <KINGDOM:gen> торговыми караванами.",
+   "title": "Чума в <KINGDOM:prep>"
+  },
+  "event_revolt": {
+   "buttons": [
+    {
+     "desc": "Дать <GOLD> золотых монет. Когда бунтовщики-лоялисты в <REALM:prep> начнут действовать, провинция погрузится в беспорядки.",
+     "text": "Поддержать бунтовщиков деньгами, чтобы они могли купить оружие."
+    },
+    {
+     "desc": "Потратить <PIETY> Набожности. Провинция <REALM> провозгласит о своей независимости и будет числить себя среди наших друзей.",
+     "text": "Послать в <REALM:acc> святых людей, чтобы они склонили наместника на нашу сторону."
+    },
+    {
+     "desc": "Сила державы уменьшится на 1, все верные нам люди в провинции <REALM> отвернутся от нас и будут искать покровительства в <KINGDOM:prep>.",
+     "text": "Отказать заговорщикам в помощи."
+    }
+   ],
+   "msg": "Гонец из %5<REALM:gen>% утверждает, что народ этой страны находит правление %5<KINGHOOD:gen> <KINGDOM>% невыносимым и они готовы в любой момент поднять %5восстание%. Он смиренно просит нас вмешаться и поддержать их в освободительной борьбе.",
+   "title": "<REALM> на грани восстания"
+  },
+  "event_stoptrade": {
+   "buttons": [
+    {
+     "desc": "Расторгнуть торговые соглашения с врагами <KINGDOM:gen>, заключить торговое соглашение с <KINGDOM:inst>, удвоив наши доходы.",
+     "text": "Согласиться на выгодную торговлю с <KINGHOOD:inst> <KINGDOM>."
+    },
+    {
+     "desc": "Все торговые соглашения остаются в силе, шпионы <KINGDOM:gen> попытаются убить нашего правителя.",
+     "text": "Не расторгать уже имеющихся торговых соглашений."
+    }
+   ],
+   "msg": "<KINGDOM:ish> посол предъявил нам ультиматум своего сюзерена. Они требуют, чтобы мы незамедлительно %5прекратили% всякую торговлю с врагами %4<KINGHOOD:gen> <KINGDOM>%. Если мы выполним это требование, <KINGDOM> обещает %5удвоить прибыль% от торговли между нашими державами. В случае же, если мы не подчинимся, они грозят %5прислать убийц%, чтобы погубить нашего правителя.",
+   "title": "Ультиматум о прекращении торговли."
+  },
+  "event_unite": {
+   "buttons": [
+    {
+     "desc": "Получить +<ADDGOLD1> золотых монет. <KINGDOM> примет название и регалии <NEWNAME1:gen>.",
+     "text": "Пускай отныне <KINGDOM> будет носить название <NEWNAME1>!"
+    },
+    {
+     "desc": "Никаких денег, все остается, как было.",
+     "text": "Оставить название державы прежним."
+    }
+   ],
+   "msg": "Вы собрали под своим правлением все территории, необходимые для фактического восстановления %5<NEWNAME1:gen>%. Счастливые аристократы из этих земель собрали %5<ADDGOLD1> золотых монет% в дар венценосному монарху. Они просят вас объявить всему миру о том, что отныне %5<KINGDOM> будет именоваться не иначе, как <NEWNAME1>%!",
+   "msg_info": "%5<KINGDOM:dat> удалось собрать воедино% все провинции %5<NEWNAME1:gen>%. Чтобы отметить осуществление давних стремлений и надежд своих народов, а также в ознаменование выдающихся успехов правящей династии %5<KINGDOM> отныне будет носить название <NEWNAME1>%.",
+   "title": "Воссоединение <NEWNAME1:gen>",
+   "title_info": "Воссоединение <NEWNAME1:gen> состоялось."
+  },
+  "event_unite_bg": {
+   "buttons": [
+    {
+     "desc": "Получить +<ADDGOLD1> золотых монет. <KINGDOM> примет название и регалии <NEWNAME1:gen>.",
+     "text": "Пускай отныне <KINGDOM> будет носить название <NEWNAME1>!"
+    },
+    {
+     "desc": "Никаких денег, все остается, как было.",
+     "text": "Оставить название державы прежним."
+    }
+   ],
+   "msg": "Вы собрали под своим правлением все территории, необходимые для фактического восстановления %5<NEWNAME1:gen>%. Счастливые аристократы из эих земель собрали %5<ADDGOLD1> золотых монет% в дар венценосному монарху. Они просят Вас объявить всему миру о том, что отныне %5<KINGDOM> будет именоваться не иначе, как <NEWNAME1>%!",
+   "msg_info": "%5<KINGDOM:dat> удалось собрать воедино% все провинции %5<NEWNAME1:gen>%. Чтобы отметить осуществление давних стремлений и надежд своих народов, а также в ознаменование выдающихся успехов правящей династии %5<KINGDOM> отныне будет носить название <NEWNAME1>%.",
+   "title": "Воссоединение <NEWNAME1:gen>",
+   "title_info": "Воссоединение <NEWNAME1:gen> состоялось."
+  },
+  "event_unite_fr": {
+   "buttons": [
+    {
+     "desc": "Получить +<ADDGOLD1> золотых монет и восстановить великую державу.",
+     "text": "Восстановить былую славу %5<KINGDOM:gen>!%"
+    },
+    {
+     "desc": "Вы не получаете денег, все остается по-прежнему.",
+     "text": "Отказаться!"
+    }
+   ],
+   "msg": "Вы собрали под своим правлением все территории, необходимые для фактического восстановления %5<NEWNAME1:gen>%. Счастливые аристократы из этих земель собрали %5<ADDGOLD1> золотых монет% в дар венценосному монарху. Они просят вас объявить всему миру о том, что отныне %5<KINGDOM> будет именоваться не иначе, как <NEWNAME1>%!",
+   "msg_info": "Восстановление %5<KINGDOM:gen> состоялось!%",
+   "title": "Воссоединение <NEWNAME1:gen>",
+   "title_info": "<KINGDOM> снова является великой державой."
+  },
+  "quest_exiledknight_cancel": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "<ENEMYKINGDOM> благодарит вас за оказанную помощь. Но ваши подданные возмущены вашим коварством. Сила вашей державы падает.",
+   "title": "Освободить <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_exiledknight_expire": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "<KNIGHTTITLE> <KNIGHTNAME> огорчен тем, что вам не удалось вовремя освободить его родину, провинцию <REALM>. В гневе он поклялся покарать вас за это клятвопреступление.",
+   "title": "Освободить <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_exiledknight_fail": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "<KNIGHTTITLE> <KNIGHTNAME> умер, не дожив до освобождения своей родины, провинции <REALM>.",
+   "title": "Освободить <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_exiledknight_init": {
+   "buttons": [
+    {
+     "desc": "Если при вашем дворе есть место для полководца, <KNIGHTTITLE> <KNIGHTNAME> принесет вам клятву верности, а провинция <REALM> войдет в состав вашей державы.",
+     "text": "Помочь рыцарю освободить провинцию <REALM>"
+    },
+    {
+     "desc": "Отношения с <ENEMYKINGDOM:inst> улучшатся на +<R>, но ваши подданные будут возмущены подобной низостью, сила державы уменьшится на 1.",
+     "text": "Казнить рыцаря и послать его голову правителю <ENEMYKINGDOM:gen>"
+    },
+    {
+     "desc": "Вы можете не спешить, у вас будет возможность дать ответ позже.",
+     "text": "Повременить с ответом."
+    }
+   ],
+   "msg": "Прославленный рыцарь, <KNIGHTTITLE> <KNIGHTNAME>, просит вас об аудиенции. Он был изгнан со своих наследственных земель в провинции <REALM> и просит вас о помощи в освобождении владений отца из-под гнета <ENEMYKINGDOM:gen>. Если вы поклянетесь включить провинцию <REALM> в состав своей державы, он принесет вам присягу.",
+   "title": "Освободить <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_exiledknight_nottaken": {
+   "buttons": [
+    {
+     "desc": "Это задание более недоступно.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "<KNIGHTTITLE> <KNIGHTNAME> забрал свое предложение принести вам клятву верности в обмен на обещание освободить его родину, провинцию <REALM>.",
+   "title": "Освободить <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_exiledknight_run": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение. Вы можете открыть его позже, щелкнув значок задания в правой части игрового экрана.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы согласились помочь <KNIGHTTITLE:dat> <KNIGHTNAME:dat> освободить его родину, <REALM:acc>, и править ей мудро и справедливо. Взамен <KNIGHTTITLE> <KNIGHTNAME> принес вам клятву верности.",
+   "title": "Освободить <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_exiledknight_success": {
+   "buttons": [
+    {
+     "desc": "+1 к силе державы, <REALM> и <KNIGHTTITLE> <KNIGHTNAME> в вашем распоряжении.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы успешно освободили <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> счастлив видеть, как его народ процветает под вашим мудрым правлением. Он клянется вам в своей вечной преданности.",
+   "title": "Освободите <REALM:acc>. <KNIGHTTITLE> <KNIGHTNAME> просит вас о помощи!"
+  },
+  "quest_famine_expire": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Голод закончился. Производство провизии налажено, и ваши подданные понемногу успокаиваются.",
+   "title": "Голод в наших землях"
+  },
+  "quest_famine_run": {
+   "buttons": [
+    {
+     "desc": "Потратить -<GOLD> золота, остановить голод, +1 к силе державы если вы сделаете это достаточно быстро.",
+     "text": "Закупить провизию (потребуется примерно <GOLD> золота)"
+    },
+    {
+     "desc": "Потратить -<PIETY> Набожности, риск голодного бунта исчезнет.",
+     "text": "Пусть священнослужители успокоят народ"
+    },
+    {
+     "desc": "Закрыть сообщение. Вы сможете открыть его позже, щелкнув значок в правой части игрового экрана.",
+     "text": "Увы, в настоящий момент мы бессильны."
+    }
+   ],
+   "msg": "<REASON> свирепствует в наших землях, ваши подданные страдают от голода. Производство провизии практически прекратилось. Что нам делать?",
+   "title": "Голод в наших землях"
+  },
+  "quest_getrealm_expire": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вам не удалось вовремя покорить <REALM:acc> и отдать <KINGDOM:dat>. Ваши отношения с <KINGDOM:inst> сильно пострадали.",
+   "title": "Завоевать <REALM:acc> для <KINGDOM:gen>"
+  },
+  "quest_getrealm_fail": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вам не удалось вовремя захватить <REALM:acc> и отдать <KINGDOM:dat>. Ваши отношения с <KINGDOM:inst> сильно пострадали.",
+   "title": "Завоевать <REALM:acc> для <KINGDOM:gen>"
+  },
+  "quest_getrealm_init": {
+   "buttons": [
+    {
+     "desc": "Включить <REALM:acc> в состав вашей державы и передать <KINGDOM:dat> в обмен на сумму в <GOLD> золотых монет.",
+     "text": "Согласиться завоевать <REALM:acc> для <KINGDOM:gen>"
+    },
+    {
+     "desc": "Вы можете не спешить, у вас будет возможность дать ответ позже.",
+     "text": "Повременить с ответом."
+    }
+   ],
+   "msg": "Вы получили тайное письмо от <KINGNAME:gen>, <TITLE:gen> <KINGDOM:gen>. Во имя вашей дружбы он просит вас помочь ему в нынешней войне. Он не может захватить <REALM:acc> своими силами и просит об этом вас. Вы должны отнять эти земли у <ENEMYKINGDOM:gen> и передать <KINGDOM:dat>. За это он готов выплатить вам <GOLD> золотых монет.",
+   "title": "Завоевать <REALM:acc> для <KINGDOM:gen>"
+  },
+  "quest_getrealm_nottaken": {
+   "buttons": [
+    {
+     "desc": "Это задание более недоступно.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Предложение завоевать <REALM:acc> для <KINGDOM:gen> было отозвано.",
+   "title": "Завоевать <REALM:acc> для <KINGDOM:gen>"
+  },
+  "quest_getrealm_run": {
+   "buttons": [
+    {
+     "desc": "Если вы контролируете <REALM:acc>, вы можете отдать эту провинцию <KINGDOM:dat>, чтобы получить обещанное вознаграждение.",
+     "text": "Передать <REALM:acc> <KINGDOM:dat>"
+    },
+    {
+     "desc": "Закрыть это сообщение. Вы можете открыть его позже, щелкнув значок задания в правой части игрового экрана.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы согласились захватить <REALM:acc> и отдать <KINGDOM:dat>. Если вам удастся сделать это вовремя, вы получите дань в <GOLD> золотых монет.",
+   "title": "Завоевать <REALM:acc> для <KINGDOM:gen>"
+  },
+  "quest_getrealm_success": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы захватили <REALM:acc> и передали <KINGDOM:dat>, выполнив свою часть соглашения. Взамен вы получаете дань в <GOLD> золотых монет.",
+   "title": "Завоевать <REALM:acc> для <KINGDOM:gen>"
+  },
+  "quest_grail_expire": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы не смогли вовремя довести священную войну против <KINGDOM:gen> до успешного конца. <MONK> покинул ваш двор, без него у вас нет никакой надежды отыскать священную реликвию.",
+   "title": "Поиски священной реликвии"
+  },
+  "quest_grail_fail": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы не смогли вовремя довести священную войну против <KINGDOM:gen> до успешного конца. <MONK> покинул ваш двор, без него у вас нет никакой надежды отыскать священную реликвию.",
+   "title": "Поиски священной реликвии"
+  },
+  "quest_grail_init": {
+   "buttons": [
+    {
+     "desc": "Объявить войну <KINGDOM:dat>. Чтобы принять это задание, у вас при дворе должно быть место для еще одного рыцаря.",
+     "text": "Принять монаха ко двору и начать войну"
+    },
+    {
+     "desc": "Вы можете не спешить, у вас будет возможность дать ответ позже.",
+     "text": "Повременить с ответом."
+    }
+   ],
+   "msg": "Перед вашим двором предстал загадочный монах. Он утверждает, что он знает, где находится %5священная реликвия%. Этот святой человек готов служить вам, если вы согласитесь начать священную войну против язычников %5<KINGDOM:gen>%, в землях которых он надеется найти бесценное сокровище.",
+   "title": "Поиски священной реликвии"
+  },
+  "quest_grail_nottaken": {
+   "buttons": [
+    {
+     "desc": "Это задание более недоступно.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Монах, предложивший вам помощь в поисках священной реликвии, в последнее время проявлял все большее нетерпение. Наконец он покинул наш двор, чтобы искать поддержки в другой стране. Без него наши поиски безнадежны.",
+   "title": "Поиски священной реликвии"
+  },
+  "quest_grail_run": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение. Вы можете открыть его позже, щелкнув значок задания в правой части игрового экрана.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы начали священную войну против <KINGDOM:gen>. Если вы вовремя захватите все их земли и <MONK> по-прежнему будет у вас на службе, он сумеет найти священную реликвию на отвоеванной территории. Эта находка перевернет весь христианский мир.",
+   "title": "Поиски священной реликвии"
+  },
+  "quest_grail_success": {
+   "buttons": [
+    {
+     "desc": "+<PIETY> набожности, +<REL1> к отношениям со всеми христианскими странами",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Святая война закончилась вашей полной победой! Над всеми городами <KINGDOM:gen> поднялись ваши знамена, а <MONK> приступил к поискам священной реликвии. Вскоре он вернулся ко двору и трепетно возложил перед вами свое сокровище - <RELIC>. Все христианские державы мира поздравляют вас с успехом, и скоро бесчисленные пилигримы устремятся в ваши церкви.",
+   "title": "Поиски священной реликвии"
+  },
+  "quest_killking_expire": {
+   "buttons": [
+    {
+     "desc": "Война с <SPYKINGDOM:inst>",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вам не удалось вовремя выполнить просьбу <SPYSPOUSE:gen>, <SPYTITLE:gen> <SPYKINGDOM:gen>, убить <KINGTITLE:acc> <KINGKINGDOM:gen> <KINGNAME:acc>. Предоставленный вам шпион оставил вашу службу, и армии <SPYKINGDOM:gen> уже приближаются к вашим границам. Готовьтесь к войне!",
+   "title": "Убийство <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>"
+  },
+  "quest_killking_fail": {
+   "buttons": [
+    {
+     "desc": "-<REL> к отношениям с <SPYKINGDOM:inst>",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вам не удалось вовремя выполнить просьбу <SPYSPOUSE:gen>, <SPYTITLE:gen> <SPYKINGDOM:gen>, убить <KINGTITLE:acc> <KINGKINGDOM:gen> <KINGNAME:acc>. Ваши партнеры по заговору крайне разочарованы. Они отзывают предоставленного в ваше распоряжение шпиона.",
+   "title": "Убийство <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>"
+  },
+  "quest_killking_init": {
+   "buttons": [
+    {
+     "desc": "Получить <GOLD> золотых монет и опытного шпиона в услужение, если при вашем дворе для него найдется место",
+     "text": "Согласиться убить <KINGNAME:acc>, <KINGTITLE:acc> <KINGKINGDOM:gen>"
+    },
+    {
+     "desc": "Получить <MOREGOLD> золотых, если <SPYSPOUSE> согласится на ваши условия",
+     "text": "Потребовать <MOREGOLD> золотых"
+    },
+    {
+     "desc": "Вы можете не спешить, у вас будет возможность дать ответ позже.",
+     "text": "Повременить с ответом."
+    }
+   ],
+   "msg": "В ваше присутствие допущен <SPYTITLE> <SPYSPOUSE>, посланник из <SPYKINGDOM:gen>. Он рассказал, что его господин женат на <DAUGHTERTITLE:prep> <DAUGHTERNAME:prep>, дочери <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>. В случае смерти венценосного тестя <SPYKINGDOM> сможет претендовать на несколько богатых провинций. Убейте его - за это вам предоставят <GOLD> золотых, шпиона, который выполнит грязную работу, и, в случае успеха, одну провинцию.",
+   "title": "Убийство <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>"
+  },
+  "quest_killking_nottaken": {
+   "buttons": [
+    {
+     "desc": "Это задание более недоступно.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "<SPYSPOUSE>, <SPYTITLE> <SPYKINGDOM:gen>, отозвал свое предложение убить своего тестя <KINGNAME:acc>, <KINGTITLE:acc> <KINGKINGDOM:gen>.",
+   "title": "Убийство <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>"
+  },
+  "quest_killking_run": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение. Вы можете открыть его позже, щелкнув значок задания в правой части игрового экрана.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы согласились убить <KINGNAME:acc>, <KINGTITLE:acc> <KINGKINGDOM:gen>. Для выполнения этого задания вам предоставили опытного шпиона, но распланировать убийство вы должны сами. В случае успеха к вам отойдет одна из провинций <KINGKINGDOM:gen>.",
+   "title": "Убийство <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>"
+  },
+  "quest_killking_success": {
+   "buttons": [
+    {
+     "desc": "+<REL> к отношениям с <SPYKINGDOM:inst>",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Ваш шпион совершил удачное покушение на жизнь <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>. Его страна развалилась, и часть земель перешла под власть почтительного зятя. Одна из отторгнутых провинций, <REALM>, теперь принадлежит вам. <SPYKINGDOM> благодарит вас за оказанную услугу.",
+   "title": "Убийство <KINGNAME:gen>, <KINGTITLE:gen> <KINGKINGDOM:gen>"
+  },
+  "quest_misc": {
+   "reason0": "засуха",
+   "reason1": "наводнение",
+   "reason2": "суровая зима",
+   "reason3": "саранча",
+   "religion0": "Ислам",
+   "religion1": "Христианство"
+  },
+  "quest_religionwar_expire": {
+   "buttons": [
+    {
+     "desc": "-<REL1> к отношениям со всеми исповедующими <THEIRRELIGION> державами.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вам не удалось вовремя уничтожить <ENEMYKINGDOM:acc>. Ваш договор с <KINGDOM:inst> теряет силу. Все исповедующие <THEIRRELIGION> державы разочарованы вашей неспособностью сдержать свое слово.",
+   "title": "<OURRELIGION>: война против <KINGDOM:gen>"
+  },
+  "quest_religionwar_fail": {
+   "buttons": [
+    {
+     "desc": "-<REL1> к отношениям со всеми исповедующими <THEIRRELIGION> державами.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вам не удалось вовремя уничтожить <ENEMYKINGDOM:acc>. Ваш договор с <KINGDOM:inst> теряет силу. Все исповедующие <THEIRRELIGION> державы разочарованы вашей неспособностью сдержать свое слово.",
+   "title": "<OURRELIGION>: война против <KINGDOM:gen>"
+  },
+  "quest_religionwar_init": {
+   "buttons": [
+    {
+     "desc": "Получить <FRONTGOLD> золотых монет, объявить войну <ENEMYKINGDOM:dat>. В случае полной победы вы получите еще <DONEGOLD> золотых монет.",
+     "text": "Война с исповедующей <OURRELIGION> державой, <ENEMYKINGDOM:inst>"
+    },
+    {
+     "desc": "Закрыть это сообщение. Вы можете открыть его позже, щелкнув значок задания в правой части игрового экрана.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Исповедующая <THEIRRELIGION> держава, <KINGDOM>, предлагает нам сделку. Они ведут войну сразу с несколькими державами, исповедующими <OURRELIGION>, и дела их явно плохи. <KINGDOM> заплатит нам <FRONTGOLD> золотых, если мы объявим войну <ENEMYKINGDOM:dat>. Если же нам удастся полностью уничтожить <ENEMYKINGDOM:acc>, <KINGDOM> заплатит нам еще <DONEGOLD> и будет поддерживать нас в переговорах с другими исповедущими <THEIRRELIGION> монархами.",
+   "title": "<OURRELIGION>: война против <KINGDOM:gen>"
+  },
+  "quest_religionwar_nottaken": {
+   "buttons": [
+    {
+     "desc": "Закрыть окно с сообщением",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "<KINGDOM> отзывает свое предложение атаковать исповедующую <OURRELIGION> державу <ENEMYKINGDOM>.",
+   "title": "<OURRELIGION>: война против <KINGDOM:gen>"
+  },
+  "quest_religionwar_run": {
+   "buttons": [
+    {
+     "desc": "Закрыть это сообщение. Вы можете открыть его позже, щелкнув значок задания в правой части игрового экрана.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы согласились атаковать <ENEMYKINGDOM:acc>. Население этой державы исповедует <OURRELIGION>. За это вы получили <FRONTGOLD> золотых; если вам удастся полностью уничтожить <ENEMYKINGDOM:acc>, <KINGDOM> заплатит вам еще <DONEGOLD>, и ваши отношения с исповедующими <THEIRRELIGION> державами улучшатся.",
+   "title": "<OURRELIGION>: война против <KINGDOM:gen>"
+  },
+  "quest_religionwar_success": {
+   "buttons": [
+    {
+     "desc": "+<DONEGOLD> золота, +<REL1> к отношениям с исповедующими <THEIRRELIGION> державами, -<REL2> к отношениям с нашими единоверцами.",
+     "text": "Закрыть"
+    }
+   ],
+   "msg": "Вы полностью уничтожили <ENEMYKINGDOM:acc>. Верный своему слову правитель <KINGDOM:gen> шлет вам <DONEGOLD> золотых и всячески превозносит вас перед другими исповедующими <THEIRRELIGION> монархами. Что хуже, наши единоверцы возмущены вашим предательством.",
+   "title": "<OURRELIGION>: война против <KINGDOM:gen>"
+  },
+  "relics": [
+   "щепку истинного креста",
+   "терновый венец Христа",
+   "волос святой Девы Марии",
+   "голову Иоанна Крестителя",
+   "деревянную чашу, являющуюся по его словам самим Священным Граалем"
+  ]
+ },
+ "unite": [
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Zenata",
+    "Zirid",
+    "Cordoba"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_almohads.ini",
+   "flag": 985859,
+   "has_realms": [
+    "Fez",
+    "Oran",
+    "Al Djazair",
+    "Tunisia",
+    "Tangiers",
+    "Granada",
+    "Andalucia"
+   ],
+   "join_realms": [
+    "Marakesh",
+    "Toledo",
+    "Valencia"
+   ],
+   "key": "almohads",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "800"
+   ],
+   "politcolor": 119,
+   "relations": [],
+   "religion": [
+    "muslim"
+   ],
+   "religion_in_info": false,
+   "rename": "Almohads",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Spain"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_aragon.ini",
+   "flag": 854286,
+   "has_realms": [
+    "Sardenia",
+    "Valencia"
+   ],
+   "join_realms": [
+    "Sicily"
+   ],
+   "key": "aragon",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "800"
+   ],
+   "politcolor": 198,
+   "relations": [
+    {
+     "delta": -500,
+     "stance": 1,
+     "with": "Cordoba"
+    }
+   ],
+   "religion": [
+    "catholic"
+   ],
+   "religion_in_info": false,
+   "rename": "Aragon",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 10000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Bdin",
+    "Dobrudzha",
+    "Turnovo"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_bulgaria.ini",
+   "flag": 917770,
+   "has_realms": [
+    "Bdin",
+    "Moesia",
+    "Karvuna"
+   ],
+   "join_realms": [
+    "Macedonia"
+   ],
+   "key": "bulgaria",
+   "kingdoms_not_exist": [
+    "Bulgaria",
+    "Dobrudzha",
+    "Turnovo",
+    "Bdin",
+    "Moesia",
+    "Karvuna"
+   ],
+   "periods": [
+    "1200",
+    "1000",
+    "800"
+   ],
+   "politcolor": 153,
+   "relations": [
+    {
+     "delta": -200,
+     "stance": -1,
+     "with": "Serbia"
+    }
+   ],
+   "religion": [
+    "Ortodox",
+    "Catholic"
+   ],
+   "religion_in_info": false,
+   "rename": "Bulgaria",
+   "rename_king": null,
+   "rename_king_title": "Tzar",
+   "rename_queen_title": "Tzarina",
+   "rename_type": "Empire"
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Burgundy"
+   ],
+   "event_id": "event_unite_fr",
+   "file": "Defs/Quests/unite_burgundy.ini",
+   "flag": null,
+   "has_realms": [
+    "Auvergne",
+    "Alsace"
+   ],
+   "join_realms": [
+    "Flanders",
+    "Lorraine"
+   ],
+   "key": "burgundy",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "800"
+   ],
+   "politcolor": null,
+   "relations": [],
+   "religion": [],
+   "religion_in_info": false,
+   "rename": null,
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 500,
+   "add_gold": 20000,
+   "add_piety": 1000,
+   "add_power": 3,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Epir",
+    "Nicaea",
+    "Trebizond"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_byzantia.ini",
+   "flag": 984337,
+   "has_realms": [
+    "Epirus",
+    "Hellas",
+    "Solun",
+    "Thrace",
+    "Nicaea",
+    "Anatolia",
+    "Antalya",
+    "Trebizond"
+   ],
+   "join_realms": [
+    "Cyprus",
+    "Cappadocia",
+    "Rum",
+    "Kilikia",
+    "Crete"
+   ],
+   "key": "byzantia",
+   "kingdoms_not_exist": [
+    "Saloniki",
+    "Athens",
+    "Latins"
+   ],
+   "periods": [
+    "1000"
+   ],
+   "politcolor": 48,
+   "relations": [],
+   "religion": [
+    "othodox"
+   ],
+   "religion_in_info": true,
+   "rename": "Byzantia",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 10000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Normandy"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_england.ini",
+   "flag": 984074,
+   "has_realms": [
+    "Kent",
+    "Cornwall",
+    "Anglia",
+    "Mercia"
+   ],
+   "join_realms": [
+    "Kent",
+    "Cornwall",
+    "Anglia",
+    "Mercia",
+    "York"
+   ],
+   "key": "england",
+   "kingdoms_not_exist": [
+    "Wessex",
+    "Anglia"
+   ],
+   "periods": [
+    "800"
+   ],
+   "politcolor": 1,
+   "relations": [
+    {
+     "delta": -500,
+     "stance": 1,
+     "with": "France"
+    }
+   ],
+   "religion": [
+    "Catholic"
+   ],
+   "religion_in_info": false,
+   "rename": "England",
+   "rename_king": "William",
+   "rename_king_title": "King",
+   "rename_queen_title": "Queen",
+   "rename_type": "Kingdom"
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 1,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "France"
+   ],
+   "event_id": "event_unite_fr",
+   "file": "Defs/Quests/unite_france.ini",
+   "flag": null,
+   "has_realms": [
+    "Acquitaine",
+    "Burgundy",
+    "Flanders"
+   ],
+   "join_realms": [
+    "Bretagne",
+    "Provence"
+   ],
+   "key": "france",
+   "kingdoms_not_exist": [
+    "Burgundy"
+   ],
+   "periods": [
+    "1200"
+   ],
+   "politcolor": null,
+   "relations": [],
+   "religion": [
+    "catholic"
+   ],
+   "religion_in_info": true,
+   "rename": null,
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 2,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Germany"
+   ],
+   "event_id": "event_unite_fr",
+   "file": "Defs/Quests/unite_germany.ini",
+   "flag": null,
+   "has_realms": [
+    "Frieseland",
+    "Tyrolia",
+    "Franconia"
+   ],
+   "join_realms": [
+    "Hannover",
+    "Brandenburg",
+    "Pfalz"
+   ],
+   "key": "germany",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "1200"
+   ],
+   "politcolor": null,
+   "relations": [],
+   "religion": [
+    "catholic"
+   ],
+   "religion_in_info": true,
+   "rename": null,
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Khazars"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_golden horde.ini",
+   "flag": 920585,
+   "has_realms": [
+    "Perjaslavl",
+    "Voronezh",
+    "Yedisan",
+    "Crimea"
+   ],
+   "join_realms": [],
+   "key": "golden horde",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "800"
+   ],
+   "politcolor": 255,
+   "relations": [],
+   "religion": [],
+   "religion_in_info": false,
+   "rename": "Golden Horde",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 7500,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Ulster",
+    "Leinster",
+    "Munster"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_ireland.ini",
+   "flag": 131340,
+   "has_realms": [
+    "Ulster",
+    "Leinster",
+    "Munster"
+   ],
+   "join_realms": [],
+   "key": "ireland",
+   "kingdoms_not_exist": [
+    "Ulster",
+    "Leinster",
+    "Munster"
+   ],
+   "periods": [
+    "800",
+    "1200"
+   ],
+   "politcolor": 161,
+   "relations": [],
+   "religion": [],
+   "religion_in_info": false,
+   "rename": "Ireland",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 1,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Tuscany",
+    "Savoy",
+    "Lombardy"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_italy.ini",
+   "flag": 590091,
+   "has_realms": [
+    "Tuscany",
+    "Savoy",
+    "Lombardy"
+   ],
+   "join_realms": [
+    "Corsica"
+   ],
+   "key": "italy",
+   "kingdoms_not_exist": [
+    "Tuscany",
+    "Savoy",
+    "Lombardy"
+   ],
+   "periods": [
+    "1200"
+   ],
+   "politcolor": 141,
+   "relations": [
+    {
+     "delta": -300,
+     "stance": 1,
+     "with": "Genoa"
+    }
+   ],
+   "religion": [
+    "catholic"
+   ],
+   "religion_in_info": true,
+   "rename": "Italy",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 1,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Seljuks"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_ottomans.ini",
+   "flag": 986391,
+   "has_realms": [
+    "Kilikia",
+    "Trebizond",
+    "Antioch"
+   ],
+   "join_realms": [
+    "Sinope",
+    "Anatolia",
+    "Antalya"
+   ],
+   "key": "ottomans",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "1000"
+   ],
+   "politcolor": 255,
+   "relations": [],
+   "religion": [
+    "muslim"
+   ],
+   "religion_in_info": true,
+   "rename": "Ottomans",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 500,
+   "add_gold": 20000,
+   "add_piety": 100,
+   "add_power": 2,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Novgorod",
+    "Suzdal",
+    "Kazan",
+    "Muscovy",
+    "Kiev",
+    "Ryazan",
+    "Ukraine"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_russia.ini",
+   "flag": null,
+   "has_realms": [
+    "Novgorod",
+    "Tver",
+    "Vladimir",
+    "Kazan",
+    "Muscovy",
+    "Ryazan",
+    "Chernigov",
+    "Kiev",
+    "Voronezh",
+    "Saratov",
+    "Smolensk"
+   ],
+   "join_realms": [
+    "Nyland",
+    "Olonets",
+    "Karelia",
+    "Vladimir",
+    "Polotsk",
+    "Volgograd",
+    "Lugansk",
+    "Perjaslavl",
+    "Yedisan",
+    "Lviv",
+    "Turov"
+   ],
+   "key": "russia",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "1200",
+    "1000",
+    "800"
+   ],
+   "politcolor": null,
+   "relations": [
+    {
+     "delta": -500,
+     "stance": 1,
+     "with": "Khazars"
+    }
+   ],
+   "religion": [
+    "Ortodox"
+   ],
+   "religion_in_info": false,
+   "rename": "Russia",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 0,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Highlands",
+    "Lothian"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_scotland.ini",
+   "flag": 984584,
+   "has_realms": [
+    "Highlands",
+    "Strathclyde"
+   ],
+   "join_realms": [],
+   "key": "scotland",
+   "kingdoms_not_exist": [
+    "Highlands",
+    "Lothian"
+   ],
+   "periods": [
+    "800"
+   ],
+   "politcolor": 67,
+   "relations": [],
+   "religion": [],
+   "religion_in_info": false,
+   "rename": "Scotland",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 5000,
+   "add_piety": 500,
+   "add_power": 0,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Zeta"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_serbia.ini",
+   "flag": 986385,
+   "has_realms": [
+    "Raska",
+    "Macedonia"
+   ],
+   "join_realms": [
+    "Epirus"
+   ],
+   "key": "serbia",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "800"
+   ],
+   "politcolor": 9,
+   "relations": [
+    {
+     "delta": -500,
+     "stance": 1,
+     "with": "Bulgaria"
+    }
+   ],
+   "religion": [
+    "orthodox"
+   ],
+   "religion_in_info": false,
+   "rename": "Serbia",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  },
+  {
+   "add_books": 0,
+   "add_gold": 10000,
+   "add_piety": 1000,
+   "add_power": 1,
+   "affect": [
+    "AI",
+    "player"
+   ],
+   "calc_for": [
+    "Castilia",
+    "Navarra",
+    "Leon",
+    "Aragon"
+   ],
+   "event_id": "event_unite",
+   "file": "Defs/Quests/unite_spain.ini",
+   "flag": 264453,
+   "has_realms": [
+    "Leon",
+    "Castilia",
+    "Navarra",
+    "Catalonia",
+    "Saragossa",
+    "Toledo",
+    "Valencia"
+   ],
+   "join_realms": [
+    "Andalucia"
+   ],
+   "key": "spain",
+   "kingdoms_not_exist": [],
+   "periods": [
+    "1000",
+    "1200"
+   ],
+   "politcolor": 193,
+   "relations": [
+    {
+     "delta": -500,
+     "stance": 1,
+     "with": "Almohads"
+    }
+   ],
+   "religion": [
+    "Catholic"
+   ],
+   "religion_in_info": false,
+   "rename": "Spain",
+   "rename_king": null,
+   "rename_king_title": null,
+   "rename_queen_title": null,
+   "rename_type": null
+  }
+ ]
+}

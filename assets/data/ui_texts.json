@@ -1,0 +1,972 @@
+{
+"_source": "extracted/full/Texts (RU, cp1251/UTF-16) + extracted/demo/Texts (EN); ключ — «таблица;ключ»",
+"strings": {
+"advantages_dlg;advantages_caption": {
+"ru": "Преимущества державы",
+"en": "Kingdom Advantages"
+},
+"advantages_dlg;close": {
+"ru": "&Закрыть",
+"en": "&Close"
+},
+"buildingsui;build": {
+"ru": "&Построить",
+"en": "&Build"
+},
+"buildingsui;building event icon": {
+"ru": "Идет строительство: <BUILDING_NAME>",
+"en": "Building <BUILDING_NAME>"
+},
+"buildingsui;building event icon realm": {
+"ru": "<gold>(<REALM>)",
+"en": "<gold>(<REALM>)"
+},
+"buildingsui;building txt": {
+"ru": "Строим:",
+"en": "Building:"
+},
+"buildingsui;empty_description": {
+"ru": "Щелкните, чтобы увидеть список доступных зданий!",
+"en": "Click to view available constructions!"
+},
+"buildingsui;empty_title": {
+"ru": "Свободная ячейка",
+"en": "Empty building slot"
+},
+"buildingsui;help_build_description": {
+"ru": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+"en": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>"
+},
+"buildingsui;help_build_title": {
+"ru": "<BUILDING_NAME> <BUILDING_COST>",
+"en": "<BUILDING_NAME> <BUILDING_COST>"
+},
+"buildingsui;help_cancelupgrade_description": {
+"ru": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+"en": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>"
+},
+"buildingsui;help_cancelupgrade_title": {
+"ru": "Отменить улучшение: <BUILDING_NAME>",
+"en": "Cancel the Upgrade to <BUILDING_NAME>"
+},
+"buildingsui;help_delete_description": {
+"ru": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+"en": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>"
+},
+"buildingsui;help_delete_title": {
+"ru": "Убрать: <BUILDING_NAME>",
+"en": "Remove <BUILDING_NAME>"
+},
+"buildingsui;help_fb_description": {
+"ru": "<BUILDING_DESCRIPTION>",
+"en": "When you click on this button the building will be built instantly. The longer you wait the cheaper it gets."
+},
+"buildingsui;help_fb_title": {
+"ru": "Форсировать строительство: <BUILDING_NAME> <BUILDING_COST>",
+"en": "Force to build <BUILDING_NAME> <BUILDING_COST>"
+},
+"buildingsui;help_normal_description": {
+"ru": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+"en": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>"
+},
+"buildingsui;help_normal_title": {
+"ru": "<BUILDING_NAME>",
+"en": "<BUILDING_NAME>"
+},
+"buildingsui;help_upgrade_description": {
+"ru": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+"en": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>"
+},
+"buildingsui;help_upgrade_title": {
+"ru": "Улучшить до: <BUILDING_NAME> <BUILDING_COST>",
+"en": "Upgrade to <BUILDING_NAME> <BUILDING_COST>"
+},
+"buildingsui;percentage": {
+"ru": "%d%%%%",
+"en": "%d%%%%"
+},
+"buildingsui;surfs txt": {
+"ru": "%d/%d",
+"en": "%d/%d"
+},
+"buildingsui;upgrading event icon": {
+"ru": "Идет улучшение: <BUILDING_NAME>",
+"en": "Upgrading <BUILDING_NAME>"
+},
+"buildingsui;upgrading event icon relm": {
+"ru": "<gold>(<REALM>)",
+"en": "<gold>(<REALM>)"
+},
+"buildingsui;upgrading txt": {
+"ru": "Строим:",
+"en": "Upgrading:"
+},
+"buildingsui;wndavailtxt": {
+"ru": "Доступные улучшения",
+"en": "Available Improvements"
+},
+"buildingsui;wndtxt": {
+"ru": "Улучшения города",
+"en": "Town Improvements"
+},
+"castle_world_view;buy_army_caption": {
+"ru": "Нанять армию",
+"en": "Buy Army"
+},
+"castle_world_view;buy_army_local_realm": {
+"ru": "<REALM:ish> отряды",
+"en": "Local Units"
+},
+"castle_world_view;buy_army_special_kingdom": {
+"ru": "<KINGDOM:ish> отряды",
+"en": "Kingdom Special Units"
+},
+"castle_world_view;buy_army_special_realm": {
+"ru": "Элитные отряды провинции",
+"en": "Local Special Units"
+},
+"castle_world_view;buy_siege_caption": {
+"ru": "Осадные машины",
+"en": "Equip Siege Weaponry"
+},
+"castle_world_view;buy_siege_kingdom": {
+"ru": "Осадные машины <KINGDOM:gen>",
+"en": "Siege Weaponry of <KINGDOM>"
+},
+"castle_world_view;food_army_txt": {
+"ru": "%d/%d",
+"en": "%d/%d"
+},
+"castle_world_view;food_realm_txt": {
+"ru": "%d/%d",
+"en": "%d/%d"
+},
+"castle_world_view;icons_qneg": {
+"ru": "%d",
+"en": "%d"
+},
+"castle_world_view;icons_qpos": {
+"ru": "%d",
+"en": "%d"
+},
+"castle_world_view;icons_qzero": {
+"ru": "-",
+"en": "-"
+},
+"castle_world_view;no marshal": {
+"ru": "В этом городе нет полководца.",
+"en": "No Marshal is currently deployed in this town."
+},
+"castle_world_view;realm_name": {
+"ru": "<PROVINCE>",
+"en": "<PROVINCE>"
+},
+"castle_world_view;realm_province": {
+"ru": "(<REALM>)",
+"en": "(<REALM>)"
+},
+"castle_world_view;rr_txt": {
+"ru": "%d%%%%",
+"en": "%d%%%%"
+},
+"kingdominfodlg;title": {
+"ru": "Экономика",
+"en": "Economy"
+},
+"main_game_toolbar;advantages": {
+"ru": "Преимущества державы",
+"en": "Kingdom Advantages"
+},
+"main_game_toolbar;dynasty": {
+"ru": "Правящая династия",
+"en": "Royal Dynasty"
+},
+"main_game_toolbar;economy": {
+"ru": "Казна державы",
+"en": "Kingdom Wealth"
+},
+"main_game_toolbar;help": {
+"ru": "Королевская библиотека",
+"en": "Royal Library"
+},
+"main_game_toolbar;menu": {
+"ru": "Меню",
+"en": "Menu"
+},
+"main_game_toolbar;pol_map": {
+"ru": "Политический обзор",
+"en": "Political View"
+},
+"main_game_toolbar;ranking": {
+"ru": "Ранжировка держав",
+"en": "Kingdom Rankings"
+},
+"main_game_toolbar;realms": {
+"ru": "Обзор провинций",
+"en": "Province Overview"
+},
+"main_game_toolbar;religion": {
+"ru": "Религия",
+"en": "Religion"
+},
+"menu_dlg;game_load": {
+"ru": "&Восстановить &игру",
+"en": "&Load &Saved Game"
+},
+"menu_dlg;game_quit_menu": {
+"ru": "&Выход в &главное меню",
+"en": "&Quit To &Main Menu"
+},
+"menu_dlg;game_quit_windows": {
+"ru": "&Выход в &Windows",
+"en": "&Quit To &Windows"
+},
+"menu_dlg;game_restart": {
+"ru": "&Начать сначала",
+"en": "&Restart Game"
+},
+"menu_dlg;game_retire": {
+"ru": "&Отставка",
+"en": "&Retire"
+},
+"menu_dlg;game_save": {
+"ru": "&Сохранить игру",
+"en": "&Save Game"
+},
+"menu_dlg;me_back": {
+"ru": "&Назад",
+"en": "&Back"
+},
+"menu_dlg;menu_prefs": {
+"ru": "&Настройки",
+"en": "&Preferences"
+},
+"menu_dlg;reinforce": {
+"ru": "&Подкрепления",
+"en": "&Reinforce"
+},
+"menu_dlg;resume_battle": {
+"ru": "&Продолжить битву",
+"en": "&Resume battle"
+},
+"menu_dlg;retreat": {
+"ru": "&Отступить",
+"en": "&Retreat"
+},
+"menu_dlg;zoom_out": {
+"ru": "&Стратегический обзор",
+"en": "&Zoom out"
+},
+"menu_dlg_new;game_load": {
+"ru": "Восстановить игру",
+"en": "Load saved game"
+},
+"menu_dlg_new;game_retire": {
+"ru": "Сложить корону",
+"en": "Retire"
+},
+"menu_dlg_new;game_save": {
+"ru": "Сохранить игру",
+"en": "Save game"
+},
+"menu_dlg_new;me_back": {
+"ru": "Назад",
+"en": "Back"
+},
+"menu_dlg_new;menu_prefs": {
+"ru": "Настройки",
+"en": "Preferences"
+},
+"message_dlg;goto": {
+"ru": "&Где?",
+"en": "&Go to"
+},
+"onlinehelpwnd;title": {
+"ru": "Королевская библиотека",
+"en": "Royal Library"
+},
+"politicallegend;assets_assets": {
+"ru": "В провинции есть полезные ресурсы",
+"en": "Province feature is present"
+},
+"politicallegend;assets_exo": {
+"ru": "Здесь производится ввоз редкого товара",
+"en": "Exotic good is imported"
+},
+"politicallegend;assets_title": {
+"ru": "Товары",
+"en": "Goods"
+},
+"politicallegend;assets_val": {
+"ru": "Здесь производят ходовой товар",
+"en": "Trade good is produced"
+},
+"politicallegend;assets_val_stripe": {
+"ru": "Здесь можно производить ходовой товар",
+"en": "Trade good can be produced"
+},
+"politicallegend;buildings_avail": {
+"ru": "Здание построено",
+"en": "Building is present"
+},
+"politicallegend;buildings_can": {
+"ru": "Здание может быть построено",
+"en": "Building can be achieved"
+},
+"politicallegend;buildings_enemy_avail": {
+"ru": "Здание построено",
+"en": "Building is present"
+},
+"politicallegend;buildings_enemy_can": {
+"ru": "Здание может быть построено",
+"en": "Building can be achieved"
+},
+"politicallegend;buildings_progress": {
+"ru": "Здание строится",
+"en": "Construction in progress"
+},
+"politicallegend;buildings_title": {
+"ru": "Здания",
+"en": "Buildings"
+},
+"politicallegend;rebellion_high": {
+"ru": "Высокий",
+"en": "High"
+},
+"politicallegend;rebellion_levels": {
+"ru": "Уровень риска мятежа в городе",
+"en": "Town Levels"
+},
+"politicallegend;rebellion_low": {
+"ru": "Низкий",
+"en": "Low"
+},
+"politicallegend;rebellion_risk": {
+"ru": "Риск мятежа",
+"en": "Rebellion Risk"
+},
+"politicallegend;rebellion_title": {
+"ru": "Риск мятежа",
+"en": "Rebellion Risk"
+},
+"politicallegend;relations_alliance": {
+"ru": "Альянс",
+"en": "Alliance Pact"
+},
+"politicallegend;relations_bad": {
+"ru": "Напряженные",
+"en": "Bad"
+},
+"politicallegend;relations_good": {
+"ru": "Хорошие",
+"en": "Good"
+},
+"politicallegend;relations_marriage": {
+"ru": "Династический брак",
+"en": "Royal Marriage"
+},
+"politicallegend;relations_na": {
+"ru": "Пакт о ненападении",
+"en": "Pact of Non-Agression"
+},
+"politicallegend;relations_prince": {
+"ru": "Принц, за которого можно просватать принцессу",
+"en": "Prince available for Marriage"
+},
+"politicallegend;relations_princess": {
+"ru": "Принцесса, к которой может посвататься принц",
+"en": "Princess available for Marriage"
+},
+"politicallegend;relations_rel": {
+"ru": "Отношения",
+"en": "Relationship"
+},
+"politicallegend;relations_title": {
+"ru": "Дипломатические отношения",
+"en": "Relations"
+},
+"politicallegend;relations_trade": {
+"ru": "Торговый договор",
+"en": "Trade Agreement"
+},
+"politicallegend;relations_war": {
+"ru": "Война",
+"en": "War"
+},
+"politicallegend;religion_cat": {
+"ru": "Католическое государство",
+"en": "Catholic"
+},
+"politicallegend;religion_cat_ex": {
+"ru": "Католическое государство, отлученное от церкви",
+"en": "Catholic Excommunicated"
+},
+"politicallegend;religion_conversion": {
+"ru": "Идет обращение в новую веру",
+"en": "Ongoing Conversion"
+},
+"politicallegend;religion_muslim": {
+"ru": "Исламское государство",
+"en": "Muslim"
+},
+"politicallegend;religion_ort": {
+"ru": "Православное государство",
+"en": "Orthodox"
+},
+"politicallegend;religion_ort_ind": {
+"ru": "Независимое православное государство",
+"en": "Independent Orthodox"
+},
+"politicallegend;religion_pagan": {
+"ru": "Языческое государство",
+"en": "Pagan"
+},
+"politicallegend;religion_realm": {
+"ru": "Религия провинции отлична от государственной религии",
+"en": "Realm Religion different from Kingdom Religion"
+},
+"politicallegend;religion_title": {
+"ru": "Религии",
+"en": "Religions"
+},
+"politicallegend;stance_alliance": {
+"ru": "Альянс",
+"en": "Alliance Pact"
+},
+"politicallegend;stance_na": {
+"ru": "Пакт о ненападении",
+"en": "Pact of Non-Agression"
+},
+"politicallegend;stance_peace": {
+"ru": "Мир",
+"en": "Peace"
+},
+"politicallegend;stance_title": {
+"ru": "Дип. отношения",
+"en": "Stances"
+},
+"politicallegend;stance_trade": {
+"ru": "Торговый договор",
+"en": "Trade Agreement"
+},
+"politicallegend;stance_war": {
+"ru": "Война",
+"en": "War"
+},
+"politicallegend;units_avail": {
+"ru": "Здесь можно вербовать эти отряды",
+"en": "Unit is available"
+},
+"politicallegend;units_can": {
+"ru": "Теоретически здесь можно вербовать эти отряды",
+"en": "Unit can be achieved"
+},
+"politicallegend;units_enemy_avail": {
+"ru": "Здесь можно вербовать эти отряды. Требуется покорить провинцию.",
+"en": "Unit will be available if you conquer this realm"
+},
+"politicallegend;units_enemy_can": {
+"ru": "Теоретически здесь можно вербовать эти отряды. Требуется покорить провинцию.",
+"en": "Unit can be achieved if you conquer this realm"
+},
+"politicallegend;units_title": {
+"ru": "Отряды",
+"en": "Units"
+},
+"politicallegend;units_unavail": {
+"ru": "Здесь нельзя вербовать эти отряды",
+"en": "Unit cannot be achieved"
+},
+"politicallegend;vassals_battle": {
+"ru": "Грабежи",
+"en": "Battle or plunder"
+},
+"politicallegend;vassals_king": {
+"ru": "Монарх-полководец",
+"en": "A marshal who is a King"
+},
+"politicallegend;vassals_marshal": {
+"ru": "Полководец",
+"en": "A marshal"
+},
+"politicallegend;vassals_prince": {
+"ru": "Принц-полководец",
+"en": "A marshal who is a Prince"
+},
+"politicallegend;vassals_rebel": {
+"ru": "Мятежник",
+"en": "A rebel"
+},
+"politicallegend;vassals_rebellion": {
+"ru": "Провинция, охваченная мятежом",
+"en": "A realm with a rebellion"
+},
+"politicallegend;vassals_title": {
+"ru": "Государства",
+"en": "Kingdoms"
+},
+"politicallegend;vassals_vassal": {
+"ru": "Цвет лент обозначает вассальную зависимость от того или иного государства.",
+"en": "The colour of the stripes indicates vassality to a certain Kingdom"
+},
+"rankingdlg;happiness": {
+"ru": "Самое счастливое население",
+"en": "Happiest Population"
+},
+"rankingdlg;hated": {
+"ru": "Самые ненавидимые державы",
+"en": "Most Hated Kingdoms"
+},
+"rankingdlg;military_strenght": {
+"ru": "Самые сильные армии",
+"en": "Highest Military Strength"
+},
+"rankingdlg;respected": {
+"ru": "Самые уважаемые державы",
+"en": "Most Respected Kingdoms"
+},
+"rankingdlg;territory": {
+"ru": "Самые большие державы",
+"en": "Largest Kingdoms"
+},
+"rankingdlg;title": {
+"ru": "Ранжир держав",
+"en": "Kingdom Rankings"
+},
+"rankingdlg;total_power": {
+"ru": "Самые могущественные державы",
+"en": "Most Powerful Kingdoms"
+},
+"rankingdlg;trade_potential": {
+"ru": "Наибольшие доходы от торговли",
+"en": "Highest Trade Income"
+},
+"rankingdlg;wealth": {
+"ru": "Самые богатые страны",
+"en": "Wealthiest Kingdoms"
+},
+"relig;catholic": {
+"ru": "Католичество",
+"en": "Catholic"
+},
+"relig;catholic_excommunicated": {
+"ru": "Отлученные католики",
+"en": "Excommunicated Catholic"
+},
+"relig;default": {
+"ru": "",
+"en": ""
+},
+"relig;muslim": {
+"ru": "Ислам",
+"en": "Muslim"
+},
+"relig;orthodox": {
+"ru": "Православие",
+"en": "Orthodox"
+},
+"relig;orthodox_dependent": {
+"ru": "Подчиненная митрополия",
+"en": "Dependent Orthodox"
+},
+"relig;orthodox_independent": {
+"ru": "Независимая патриархия",
+"en": "Indipendent Orthodox"
+},
+"relig;pagan": {
+"ru": "Язычество",
+"en": "Pagan"
+},
+"royalfamilywnd;baby": {
+"ru": "Ребенок",
+"en": "Baby"
+},
+"royalfamilywnd;claim": {
+"ru": "Заявить о своих правах",
+"en": "Claim your title"
+},
+"royalfamilywnd;close": {
+"ru": "&Закрыть",
+"en": "&Close"
+},
+"royalfamilywnd;daughters": {
+"ru": "Принцессы",
+"en": "Princesses"
+},
+"royalfamilywnd;king_age": {
+"ru": "Возраст:",
+"en": "Age:"
+},
+"royalfamilywnd;married2": {
+"ru": "Супруг/Супруга:",
+"en": "married to"
+},
+"royalfamilywnd;name_of_kingdom": {
+"ru": "из <KINGDOM:gen>",
+"en": "of <KINGDOM>"
+},
+"royalfamilywnd;name_of_kingdom_full": {
+"ru": "<KINGHOOD> <KINGDOM>",
+"en": "of <KINGHOOD> of <KINGDOM>"
+},
+"royalfamilywnd;noble_woman": {
+"ru": "Аристократка",
+"en": "Noblewoman"
+},
+"royalfamilywnd;sons": {
+"ru": "Принцы",
+"en": "Princes"
+},
+"royalfamilywnd;wnd_title": {
+"ru": "Правящая династия",
+"en": "The Royal Family"
+},
+"start_europe;btn_back": {
+"ru": "Назад",
+"en": "Back"
+},
+"start_europe;btn_play": {
+"ru": "Начать игру",
+"en": "Play"
+},
+"start_europe;difficuly": {
+"ru": "Сложность",
+"en": "Difficulty"
+},
+"start_europe;early": {
+"ru": "Темные века",
+"en": "Early"
+},
+"start_europe;high": {
+"ru": "Средневековье",
+"en": "High"
+},
+"start_europe;late": {
+"ru": "Возрождение",
+"en": "Late"
+},
+"start_europe;map_title_0": {
+"ru": "(X-XI века)",
+"en": "(around 1000 AD)"
+},
+"start_europe;map_title_1": {
+"ru": "(XII-XIII века)",
+"en": "(around 1200 AD)"
+},
+"start_europe;map_title_2": {
+"ru": "(XIV век)",
+"en": "(around 1350 AD)"
+},
+"start_europe;pause": {
+"ru": "Боевая пауза",
+"en": "Pause during battles"
+},
+"start_europe;tab_easy": {
+"ru": "Низкая",
+"en": "easy"
+},
+"start_europe;tab_hard": {
+"ru": "Высокая",
+"en": "hard"
+},
+"start_europe;tab_normal": {
+"ru": "Средняя",
+"en": "normal"
+},
+"start_europe;wnd_title": {
+"ru": "Средневековая Европа",
+"en": "Medieval Europe"
+},
+"titles;ban": {
+"ru": "бан",
+"en": "ban"
+},
+"titles;baron": {
+"ru": "барон",
+"en": "baron"
+},
+"titles;baronet": {
+"ru": "баронет",
+"en": "baronet"
+},
+"titles;builder": {
+"ru": "зодчий",
+"en": "builder"
+},
+"titles;calif": {
+"ru": "халиф",
+"en": "calif"
+},
+"titles;chief": {
+"ru": "хан",
+"en": "chief"
+},
+"titles;conde": {
+"ru": "маркиз",
+"en": "conde"
+},
+"titles;conte": {
+"ru": "дон",
+"en": "conte"
+},
+"titles;count": {
+"ru": "граф",
+"en": "count"
+},
+"titles;countess": {
+"ru": "графиня",
+"en": "countess"
+},
+"titles;crusader": {
+"ru": "крестоносец",
+"en": "crusader"
+},
+"titles;default": {
+"ru": "",
+"en": ""
+},
+"titles;despot": {
+"ru": "боярин",
+"en": "despot"
+},
+"titles;doge": {
+"ru": "дож",
+"en": "doge"
+},
+"titles;doux": {
+"ru": "дукс",
+"en": "doux"
+},
+"titles;duchess": {
+"ru": "герцогиня",
+"en": "duchess"
+},
+"titles;duke": {
+"ru": "герцог",
+"en": "duke"
+},
+"titles;earl": {
+"ru": "ярл",
+"en": "earl"
+},
+"titles;emir": {
+"ru": "эмир",
+"en": "emir"
+},
+"titles;emperor": {
+"ru": "император",
+"en": "emperor"
+},
+"titles;empress": {
+"ru": "императрица",
+"en": "empress"
+},
+"titles;farmer": {
+"ru": "мажордом",
+"en": "landlord"
+},
+"titles;general": {
+"ru": "генерал",
+"en": "general"
+},
+"titles;governor": {
+"ru": "наместник",
+"en": "governor"
+},
+"titles;graf": {
+"ru": "граф",
+"en": "graf"
+},
+"titles;grand duke": {
+"ru": "великий князь",
+"en": "grand duke"
+},
+"titles;grand master": {
+"ru": "гроссмейстер",
+"en": "grand master"
+},
+"titles;grand prince": {
+"ru": "великий князь",
+"en": "grand prince"
+},
+"titles;groef": {
+"ru": "граф",
+"en": "groef"
+},
+"titles;jarl": {
+"ru": "эрл",
+"en": "jarl"
+},
+"titles;kagan": {
+"ru": "каган",
+"en": "kagan"
+},
+"titles;khan": {
+"ru": "хан",
+"en": "khan"
+},
+"titles;king": {
+"ru": "король",
+"en": "king"
+},
+"titles;kniaz": {
+"ru": "князь",
+"en": "kniaz"
+},
+"titles;knight": {
+"ru": "рыцарь",
+"en": "knight"
+},
+"titles;loyalist": {
+"ru": "лоялист",
+"en": "loyalist"
+},
+"titles;marshal": {
+"ru": "полководец",
+"en": "marshal"
+},
+"titles;missionary": {
+"ru": "миссионер",
+"en": "cleric"
+},
+"titles;pan": {
+"ru": "пан",
+"en": "pan"
+},
+"titles;pasha": {
+"ru": "паша",
+"en": "pasha"
+},
+"titles;patriarch": {
+"ru": "патриарх",
+"en": "patriarch"
+},
+"titles;pope": {
+"ru": "папа",
+"en": "pope"
+},
+"titles;priest": {
+"ru": "священник",
+"en": "priest"
+},
+"titles;prince": {
+"ru": "принц",
+"en": "prince"
+},
+"titles;princess": {
+"ru": "принцесса",
+"en": "princess"
+},
+"titles;prisoner": {
+"ru": "узник",
+"en": "prisoner"
+},
+"titles;queen": {
+"ru": "королева",
+"en": "queen"
+},
+"titles;rebel": {
+"ru": "мятежник",
+"en": "rebel"
+},
+"titles;rebels": {
+"ru": "мятежники"
+},
+"titles;spy": {
+"ru": "шпион",
+"en": "spy"
+},
+"titles;sultan": {
+"ru": "султан",
+"en": "sultan"
+},
+"titles;tarkan": {
+"ru": "воевода",
+"en": "tarkan"
+},
+"titles;trader": {
+"ru": "торговец",
+"en": "merchant"
+},
+"titles;tzar": {
+"ru": "царь",
+"en": "tzar"
+},
+"titles;tzarina": {
+"ru": "царица",
+"en": "tzarina"
+},
+"titles;universal patriarch": {
+"ru": "вселенский патриарх",
+"en": "ecumenical patriarch"
+},
+"top_toolbar;attacker": {
+"ru": "Атакующий",
+"en": "Attacker"
+},
+"top_toolbar;battle_state_1": {
+"ru": "(разгром)",
+"en": "(losing badly)"
+},
+"top_toolbar;battle_state_2": {
+"ru": "(поражение)",
+"en": "(losing)"
+},
+"top_toolbar;battle_state_3": {
+"ru": "(шаткое положение)",
+"en": "(losing slightly)"
+},
+"top_toolbar;battle_state_4": {
+"ru": "(равные силы)",
+"en": "(balanced)"
+},
+"top_toolbar;battle_state_5": {
+"ru": "(легкое преимущество)",
+"en": "(winning slightly)"
+},
+"top_toolbar;battle_state_6": {
+"ru": "(преимущество)",
+"en": "(winning)"
+},
+"top_toolbar;battle_state_7": {
+"ru": "(победа)",
+"en": "(winning decisively)"
+},
+"top_toolbar;defender": {
+"ru": "Защищающийся",
+"en": "Defender"
+},
+"top_toolbar;spy_gain": {
+"ru": "Рост влиятельности",
+"en": "Gaining Influence"
+},
+"top_toolbar;txt_power": {
+"ru": "Сила державы",
+"en": "Kingdom Power"
+},
+"top_toolbar;txt_resources": {
+"ru": "Сокровищница",
+"en": "Kingdom Treasury"
+},
+"top_toolbar;view_knights": {
+"ru": "Придворные рыцари <KINGDOM:gen>",
+"en": "Royal Court of <KINGDOM>"
+},
+"zone_village;farm": {
+"ru": "Крестьянское хозяйство",
+"en": "Farm"
+},
+"zone_village;harbor": {
+"ru": "Прибрежная деревушка",
+"en": "Coastal Village"
+},
+"zone_village;monastery": {
+"ru": "Монастырь",
+"en": "Monastery"
+},
+"zone_village;village": {
+"ru": "Деревня",
+"en": "Village"
+}
+}
+}

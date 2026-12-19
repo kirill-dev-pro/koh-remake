@@ -1,0 +1,2696 @@
+{
+ "_source": "extracted/full/Maps/Europe/map/realms.ini + names_en_ru.json provinces.en (web/prepare_assets.py)",
+ "_coords": "bounds и castle_pt — в сетке 1792×1792 (16 px мира на клетку; мир 28672 px, map.ini sizepels). Политкарта 1400×1400: px = grid × 1400/1792.",
+ "grid_size": 1792,
+ "world_size_pels": 28672,
+ "provinces": [
+  {
+   "id": 1,
+   "name": "Granada",
+   "display_name": "Granada",
+   "bounds": [
+    191,
+    1389,
+    358,
+    1477
+   ],
+   "castle_pt": [
+    223,
+    1444
+   ],
+   "surface": 8115
+  },
+  {
+   "id": 2,
+   "name": "Navarra",
+   "display_name": "Navarre",
+   "bounds": [
+    292,
+    1149,
+    453,
+    1217
+   ],
+   "castle_pt": [
+    364,
+    1172
+   ],
+   "surface": 6947
+  },
+  {
+   "id": 3,
+   "name": "Norrland",
+   "display_name": "Norrland",
+   "bounds": [
+    858,
+    1,
+    1069,
+    206
+   ],
+   "castle_pt": [
+    989,
+    69
+   ],
+   "surface": 24722
+  },
+  {
+   "id": 4,
+   "name": "Salzburg",
+   "display_name": "Tyrolia",
+   "bounds": [
+    820,
+    903,
+    903,
+    1015
+   ],
+   "castle_pt": [
+    861,
+    957
+   ],
+   "surface": 5863
+  },
+  {
+   "id": 5,
+   "name": "Moesia",
+   "display_name": "Moesia",
+   "bounds": [
+    1212,
+    1133,
+    1350,
+    1247
+   ],
+   "castle_pt": [
+    1268,
+    1177
+   ],
+   "surface": 10166
+  },
+  {
+   "id": 6,
+   "name": "Polotsk",
+   "display_name": "Polotsk",
+   "bounds": [
+    1387,
+    357,
+    1528,
+    593
+   ],
+   "castle_pt": [
+    1493,
+    410
+   ],
+   "surface": 21451
+  },
+  {
+   "id": 7,
+   "name": "Podole",
+   "display_name": "Podole",
+   "bounds": [
+    1276,
+    845,
+    1376,
+    940
+   ],
+   "castle_pt": [
+    1314,
+    882
+   ],
+   "surface": 6289
+  },
+  {
+   "id": 8,
+   "name": "Pomerania",
+   "display_name": "Pomerania",
+   "bounds": [
+    869,
+    562,
+    1069,
+    703
+   ],
+   "castle_pt": [
+    983,
+    613
+   ],
+   "surface": 16847
+  },
+  {
+   "id": 9,
+   "name": "Oslo",
+   "display_name": "Oslo",
+   "bounds": [
+    664,
+    90,
+    808,
+    341
+   ],
+   "castle_pt": [
+    736,
+    276
+   ],
+   "surface": 22531
+  },
+  {
+   "id": 10,
+   "name": "Champagne",
+   "display_name": "Champagne",
+   "bounds": [
+    512,
+    798,
+    622,
+    957
+   ],
+   "castle_pt": [
+    575,
+    886
+   ],
+   "surface": 9795
+  },
+  {
+   "id": 11,
+   "name": "Brandenburg",
+   "display_name": "Brandenburg",
+   "bounds": [
+    854,
+    667,
+    991,
+    792
+   ],
+   "castle_pt": [
+    928,
+    731
+   ],
+   "surface": 11248
+  },
+  {
+   "id": 12,
+   "name": "Genoa",
+   "display_name": "Genoa",
+   "bounds": [
+    646,
+    1062,
+    732,
+    1146
+   ],
+   "castle_pt": [
+    686,
+    1115
+   ],
+   "surface": 4264
+  },
+  {
+   "id": 13,
+   "name": "Solun",
+   "display_name": "Solun",
+   "bounds": [
+    1142,
+    1235,
+    1280,
+    1341
+   ],
+   "castle_pt": [
+    1226,
+    1278
+   ],
+   "surface": 6822
+  },
+  {
+   "id": 14,
+   "name": "Trondelag",
+   "display_name": "Trøndelag",
+   "bounds": [
+    587,
+    1,
+    861,
+    233
+   ],
+   "castle_pt": [
+    636,
+    128
+   ],
+   "surface": 31139
+  },
+  {
+   "id": 15,
+   "name": "Tyrolia",
+   "display_name": "Salzburg",
+   "bounds": [
+    784,
+    830,
+    884,
+    968
+   ],
+   "castle_pt": [
+    830,
+    902
+   ],
+   "surface": 8595
+  },
+  {
+   "id": 16,
+   "name": "Castilia",
+   "display_name": "Castilia",
+   "bounds": [
+    190,
+    1146,
+    303,
+    1241
+   ],
+   "castle_pt": [
+    238,
+    1177
+   ],
+   "surface": 8041
+  },
+  {
+   "id": 17,
+   "name": "Dalmatia",
+   "display_name": "Dalmatia",
+   "bounds": [
+    939,
+    1087,
+    1038,
+    1166
+   ],
+   "castle_pt": [
+    991,
+    1125
+   ],
+   "surface": 4532
+  },
+  {
+   "id": 18,
+   "name": "Buda",
+   "display_name": "Buda",
+   "bounds": [
+    1029,
+    847,
+    1118,
+    1018
+   ],
+   "castle_pt": [
+    1051,
+    933
+   ],
+   "surface": 10969
+  },
+  {
+   "id": 19,
+   "name": "Krakow",
+   "display_name": "Krakow",
+   "bounds": [
+    1100,
+    780,
+    1224,
+    910
+   ],
+   "castle_pt": [
+    1172,
+    847
+   ],
+   "surface": 9204
+  },
+  {
+   "id": 20,
+   "name": "Prussia",
+   "display_name": "Prussia",
+   "bounds": [
+    1042,
+    516,
+    1213,
+    665
+   ],
+   "castle_pt": [
+    1154,
+    572
+   ],
+   "surface": 12888
+  },
+  {
+   "id": 21,
+   "name": "Anatolia",
+   "display_name": "Anatolia",
+   "bounds": [
+    1436,
+    1288,
+    1570,
+    1404
+   ],
+   "castle_pt": [
+    1509,
+    1348
+   ],
+   "surface": 11890
+  },
+  {
+   "id": 22,
+   "name": "Samogita",
+   "display_name": "Samogita",
+   "bounds": [
+    1189,
+    455,
+    1393,
+    605
+   ],
+   "castle_pt": [
+    1269,
+    521
+   ],
+   "surface": 17462
+  },
+  {
+   "id": 23,
+   "name": "Carpatia",
+   "display_name": "Carpatia",
+   "bounds": [
+    1213,
+    895,
+    1378,
+    1027
+   ],
+   "castle_pt": [
+    1279,
+    962
+   ],
+   "surface": 11156
+  },
+  {
+   "id": 24,
+   "name": "Istria",
+   "display_name": "Istria",
+   "bounds": [
+    916,
+    989,
+    1006,
+    1109
+   ],
+   "castle_pt": [
+    948,
+    1050
+   ],
+   "surface": 7567
+  },
+  {
+   "id": 25,
+   "name": "Raska",
+   "display_name": "Raska",
+   "bounds": [
+    1057,
+    1067,
+    1178,
+    1199
+   ],
+   "castle_pt": [
+    1124,
+    1113
+   ],
+   "surface": 9312
+  },
+  {
+   "id": 26,
+   "name": "Kiev",
+   "display_name": "Kiev",
+   "bounds": [
+    1372,
+    739,
+    1509,
+    959
+   ],
+   "castle_pt": [
+    1432,
+    875
+   ],
+   "surface": 15444
+  },
+  {
+   "id": 27,
+   "name": "Flanders",
+   "display_name": "Flanders",
+   "bounds": [
+    488,
+    678,
+    622,
+    821
+   ],
+   "castle_pt": [
+    575,
+    771
+   ],
+   "surface": 8191
+  },
+  {
+   "id": 28,
+   "name": "Napoli",
+   "display_name": "Napoli",
+   "bounds": [
+    872,
+    1161,
+    977,
+    1297
+   ],
+   "castle_pt": [
+    920,
+    1255
+   ],
+   "surface": 6034
+  },
+  {
+   "id": 29,
+   "name": "Provence",
+   "display_name": "Provence",
+   "bounds": [
+    553,
+    1078,
+    661,
+    1169
+   ],
+   "castle_pt": [
+    610,
+    1145
+   ],
+   "surface": 6077
+  },
+  {
+   "id": 30,
+   "name": "Bavaria",
+   "display_name": "Bavaria",
+   "bounds": [
+    686,
+    835,
+    793,
+    936
+   ],
+   "castle_pt": [
+    744,
+    880
+   ],
+   "surface": 7084
+  },
+  {
+   "id": 31,
+   "name": "Leinster",
+   "display_name": "Leinster",
+   "bounds": [
+    19,
+    593,
+    177,
+    716
+   ],
+   "castle_pt": [
+    152,
+    657
+   ],
+   "surface": 12074
+  },
+  {
+   "id": 32,
+   "name": "Epirus",
+   "display_name": "Epirus",
+   "bounds": [
+    1091,
+    1216,
+    1146,
+    1331
+   ],
+   "castle_pt": [
+    1105,
+    1276
+   ],
+   "surface": 3792
+  },
+  {
+   "id": 33,
+   "name": "Bohemia",
+   "display_name": "Bohemia",
+   "bounds": [
+    874,
+    774,
+    1025,
+    867
+   ],
+   "castle_pt": [
+    963,
+    830
+   ],
+   "surface": 9268
+  },
+  {
+   "id": 34,
+   "name": "Acquitaine",
+   "display_name": "Aquitaine",
+   "bounds": [
+    363,
+    1007,
+    466,
+    1158
+   ],
+   "castle_pt": [
+    410,
+    1061
+   ],
+   "surface": 9904
+  },
+  {
+   "id": 35,
+   "name": "Strathclyde",
+   "display_name": "Strathclyde",
+   "bounds": [
+    179,
+    414,
+    337,
+    529
+   ],
+   "castle_pt": [
+    295,
+    455
+   ],
+   "surface": 9036
+  },
+  {
+   "id": 36,
+   "name": "Toledo",
+   "display_name": "Toledo",
+   "bounds": [
+    156,
+    1225,
+    347,
+    1354
+   ],
+   "castle_pt": [
+    239,
+    1285
+   ],
+   "surface": 16669
+  },
+  {
+   "id": 37,
+   "name": "Helvetia",
+   "display_name": "Helvetia",
+   "bounds": [
+    678,
+    909,
+    821,
+    1014
+   ],
+   "castle_pt": [
+    732,
+    962
+   ],
+   "surface": 9331
+  },
+  {
+   "id": 38,
+   "name": "Mazovia",
+   "display_name": "Mazovia",
+   "bounds": [
+    1095,
+    601,
+    1214,
+    804
+   ],
+   "castle_pt": [
+    1134,
+    690
+   ],
+   "surface": 13179
+  },
+  {
+   "id": 39,
+   "name": "Karvuna",
+   "display_name": "Karvuna",
+   "bounds": [
+    1336,
+    1062,
+    1453,
+    1206
+   ],
+   "castle_pt": [
+    1376,
+    1157
+   ],
+   "surface": 6952
+  },
+  {
+   "id": 40,
+   "name": "Banat",
+   "display_name": "Banat",
+   "bounds": [
+    1063,
+    998,
+    1203,
+    1106
+   ],
+   "castle_pt": [
+    1112,
+    1035
+   ],
+   "surface": 8719
+  },
+  {
+   "id": 41,
+   "name": "Corsica",
+   "display_name": "Corsica",
+   "bounds": [
+    703,
+    1170,
+    749,
+    1245
+   ],
+   "castle_pt": [
+    728,
+    1205
+   ],
+   "surface": 2255
+  },
+  {
+   "id": 42,
+   "name": "Saxony",
+   "display_name": "Saxony",
+   "bounds": [
+    687,
+    614,
+    802,
+    752
+   ],
+   "castle_pt": [
+    736,
+    666
+   ],
+   "surface": 9759
+  },
+  {
+   "id": 43,
+   "name": "Sinope",
+   "display_name": "Sinope",
+   "bounds": [
+    1475,
+    1229,
+    1575,
+    1296
+   ],
+   "castle_pt": [
+    1519,
+    1272
+   ],
+   "surface": 3977
+  },
+  {
+   "id": 44,
+   "name": "Thrace",
+   "display_name": "Thrace",
+   "bounds": [
+    1274,
+    1197,
+    1433,
+    1301
+   ],
+   "castle_pt": [
+    1384,
+    1246
+   ],
+   "surface": 7329
+  },
+  {
+   "id": 45,
+   "name": "Saragosa",
+   "display_name": "Saragosa",
+   "bounds": [
+    290,
+    1188,
+    423,
+    1306
+   ],
+   "castle_pt": [
+    354,
+    1259
+   ],
+   "surface": 8611
+  },
+  {
+   "id": 46,
+   "name": "Nyland",
+   "display_name": "Nyland",
+   "bounds": [
+    1261,
+    1,
+    1557,
+    233
+   ],
+   "castle_pt": [
+    1353,
+    183
+   ],
+   "surface": 45122
+  },
+  {
+   "id": 47,
+   "name": "Chernigov",
+   "display_name": "Chernigov",
+   "bounds": [
+    1452,
+    585,
+    1599,
+    861
+   ],
+   "castle_pt": [
+    1514,
+    734
+   ],
+   "surface": 24087
+  },
+  {
+   "id": 48,
+   "name": "Volhynia",
+   "display_name": "Volhynia",
+   "bounds": [
+    1155,
+    681,
+    1253,
+    828
+   ],
+   "castle_pt": [
+    1205,
+    776
+   ],
+   "surface": 9429
+  },
+  {
+   "id": 49,
+   "name": "Austria",
+   "display_name": "Austria",
+   "bounds": [
+    872,
+    834,
+    1031,
+    947
+   ],
+   "castle_pt": [
+    941,
+    914
+   ],
+   "surface": 10638
+  },
+  {
+   "id": 50,
+   "name": "Mercia",
+   "display_name": "Mercia",
+   "bounds": [
+    287,
+    582,
+    417,
+    711
+   ],
+   "castle_pt": [
+    336,
+    643
+   ],
+   "surface": 8967
+  },
+  {
+   "id": 51,
+   "name": "Turov",
+   "display_name": "Turov",
+   "bounds": [
+    1223,
+    650,
+    1409,
+    797
+   ],
+   "castle_pt": [
+    1319,
+    736
+   ],
+   "surface": 15613
+  },
+  {
+   "id": 52,
+   "name": "Zealand",
+   "display_name": "Zealand",
+   "bounds": [
+    795,
+    490,
+    845,
+    573
+   ],
+   "castle_pt": [
+    825,
+    521
+   ],
+   "surface": 2404
+  },
+  {
+   "id": 53,
+   "name": "Crete",
+   "display_name": "Crete",
+   "bounds": [
+    1235,
+    1482,
+    1341,
+    1529
+   ],
+   "castle_pt": [
+    1297,
+    1509
+   ],
+   "surface": 3190
+  },
+  {
+   "id": 54,
+   "name": "Jutland",
+   "display_name": "Jutland",
+   "bounds": [
+    691,
+    390,
+    789,
+    587
+   ],
+   "castle_pt": [
+    740,
+    495
+   ],
+   "surface": 9678
+  },
+  {
+   "id": 55,
+   "name": "Moldavia",
+   "display_name": "Moldavia",
+   "bounds": [
+    1348,
+    893,
+    1484,
+    1070
+   ],
+   "castle_pt": [
+    1427,
+    1036
+   ],
+   "surface": 13842
+  },
+  {
+   "id": 56,
+   "name": "Tago",
+   "display_name": "Tago",
+   "bounds": [
+    83,
+    1286,
+    168,
+    1441
+   ],
+   "castle_pt": [
+    115,
+    1323
+   ],
+   "surface": 7608
+  },
+  {
+   "id": 57,
+   "name": "Sicily",
+   "display_name": "Sicily",
+   "bounds": [
+    855,
+    1378,
+    949,
+    1445
+   ],
+   "castle_pt": [
+    896,
+    1404
+   ],
+   "surface": 3991
+  },
+  {
+   "id": 58,
+   "name": "Orlean",
+   "display_name": "Orléans",
+   "bounds": [
+    454,
+    881,
+    575,
+    991
+   ],
+   "castle_pt": [
+    515,
+    918
+   ],
+   "surface": 6347
+  },
+  {
+   "id": 59,
+   "name": "Livonia",
+   "display_name": "Livonia",
+   "bounds": [
+    1245,
+    334,
+    1403,
+    482
+   ],
+   "castle_pt": [
+    1294,
+    422
+   ],
+   "surface": 14585
+  },
+  {
+   "id": 60,
+   "name": "Yedisan",
+   "display_name": "Yedisan",
+   "bounds": [
+    1455,
+    855,
+    1618,
+    1017
+   ],
+   "castle_pt": [
+    1517,
+    974
+   ],
+   "surface": 14171
+  },
+  {
+   "id": 61,
+   "name": "Moravia",
+   "display_name": "Moravia",
+   "bounds": [
+    996,
+    774,
+    1106,
+    904
+   ],
+   "castle_pt": [
+    1039,
+    849
+   ],
+   "surface": 8107
+  },
+  {
+   "id": 62,
+   "name": "Lorraine",
+   "display_name": "Lorraine",
+   "bounds": [
+    584,
+    769,
+    669,
+    870
+   ],
+   "castle_pt": [
+    619,
+    810
+   ],
+   "surface": 5101
+  },
+  {
+   "id": 63,
+   "name": "Valencia",
+   "display_name": "Valencia",
+   "bounds": [
+    304,
+    1269,
+    432,
+    1421
+   ],
+   "castle_pt": [
+    383,
+    1341
+   ],
+   "surface": 10584
+  },
+  {
+   "id": 64,
+   "name": "Tuscany",
+   "display_name": "Tuscany",
+   "bounds": [
+    722,
+    1063,
+    825,
+    1197
+   ],
+   "castle_pt": [
+    780,
+    1132
+   ],
+   "surface": 7285
+  },
+  {
+   "id": 65,
+   "name": "Novgorod",
+   "display_name": "Novgorod",
+   "bounds": [
+    1378,
+    159,
+    1551,
+    372
+   ],
+   "castle_pt": [
+    1480,
+    284
+   ],
+   "surface": 24656
+  },
+  {
+   "id": 66,
+   "name": "Savoy",
+   "display_name": "Savoy",
+   "bounds": [
+    637,
+    987,
+    734,
+    1095
+   ],
+   "castle_pt": [
+    659,
+    1025
+   ],
+   "surface": 6917
+  },
+  {
+   "id": 67,
+   "name": "Panonia",
+   "display_name": "Panonia",
+   "bounds": [
+    935,
+    927,
+    1050,
+    1030
+   ],
+   "castle_pt": [
+    1016,
+    977
+   ],
+   "surface": 6981
+  },
+  {
+   "id": 68,
+   "name": "Catalonia",
+   "display_name": "Catalonia",
+   "bounds": [
+    406,
+    1178,
+    525,
+    1280
+   ],
+   "castle_pt": [
+    467,
+    1229
+   ],
+   "surface": 7058
+  },
+  {
+   "id": 69,
+   "name": "Sylezia",
+   "display_name": "Silesia",
+   "bounds": [
+    958,
+    664,
+    1107,
+    796
+   ],
+   "castle_pt": [
+    1051,
+    736
+   ],
+   "surface": 13015
+  },
+  {
+   "id": 70,
+   "name": "Normandy",
+   "display_name": "Normandy",
+   "bounds": [
+    347,
+    778,
+    539,
+    918
+   ],
+   "castle_pt": [
+    436,
+    867
+   ],
+   "surface": 11823
+  },
+  {
+   "id": 71,
+   "name": "Cambria",
+   "display_name": "Cambria",
+   "bounds": [
+    211,
+    650,
+    323,
+    753
+   ],
+   "castle_pt": [
+    270,
+    717
+   ],
+   "surface": 6728
+  },
+  {
+   "id": 72,
+   "name": "Arabia",
+   "display_name": "Arabia",
+   "bounds": [
+    1651,
+    1691,
+    1791,
+    1791
+   ],
+   "castle_pt": [
+    1717,
+    1766
+   ],
+   "surface": 11620
+  },
+  {
+   "id": 73,
+   "name": "Transylvania",
+   "display_name": "Transylvania",
+   "bounds": [
+    1177,
+    969,
+    1349,
+    1088
+   ],
+   "castle_pt": [
+    1214,
+    1036
+   ],
+   "surface": 11712
+  },
+  {
+   "id": 74,
+   "name": "Appulia",
+   "display_name": "Appulia",
+   "bounds": [
+    943,
+    1231,
+    1057,
+    1393
+   ],
+   "castle_pt": [
+    994,
+    1273
+   ],
+   "surface": 6647
+  },
+  {
+   "id": 75,
+   "name": "Dacia",
+   "display_name": "Dacia",
+   "bounds": [
+    1202,
+    995,
+    1394,
+    1154
+   ],
+   "castle_pt": [
+    1320,
+    1107
+   ],
+   "surface": 14957
+  },
+  {
+   "id": 76,
+   "name": "Venice",
+   "display_name": "Venice",
+   "bounds": [
+    806,
+    993,
+    891,
+    1097
+   ],
+   "castle_pt": [
+    846,
+    1042
+   ],
+   "surface": 5171
+  },
+  {
+   "id": 77,
+   "name": "Sardenia",
+   "display_name": "Sardenia",
+   "bounds": [
+    695,
+    1246,
+    753,
+    1361
+   ],
+   "castle_pt": [
+    725,
+    1324
+   ],
+   "surface": 4692
+  },
+  {
+   "id": 78,
+   "name": "Rome",
+   "display_name": "Rome",
+   "bounds": [
+    798,
+    1095,
+    893,
+    1249
+   ],
+   "castle_pt": [
+    851,
+    1211
+   ],
+   "surface": 7905
+  },
+  {
+   "id": 79,
+   "name": "Antalya",
+   "display_name": "Antalya",
+   "bounds": [
+    1376,
+    1384,
+    1545,
+    1469
+   ],
+   "castle_pt": [
+    1466,
+    1444
+   ],
+   "surface": 7806
+  },
+  {
+   "id": 80,
+   "name": "Bosnia",
+   "display_name": "Bosnia",
+   "bounds": [
+    1003,
+    1009,
+    1096,
+    1117
+   ],
+   "castle_pt": [
+    1041,
+    1050
+   ],
+   "surface": 5934
+  },
+  {
+   "id": 81,
+   "name": "Anglia",
+   "display_name": "East Anglia",
+   "bounds": [
+    365,
+    650,
+    469,
+    749
+   ],
+   "castle_pt": [
+    417,
+    709
+   ],
+   "surface": 6452
+  },
+  {
+   "id": 82,
+   "name": "Languedoc",
+   "display_name": "Languedoc",
+   "bounds": [
+    418,
+    1074,
+    559,
+    1188
+   ],
+   "castle_pt": [
+    489,
+    1141
+   ],
+   "surface": 10364
+  },
+  {
+   "id": 83,
+   "name": "Frieseland",
+   "display_name": "Frieseland",
+   "bounds": [
+    599,
+    626,
+    693,
+    786
+   ],
+   "castle_pt": [
+    636,
+    687
+   ],
+   "surface": 9048
+  },
+  {
+   "id": 84,
+   "name": "Nicaea",
+   "display_name": "Nicaea",
+   "bounds": [
+    1319,
+    1254,
+    1491,
+    1420
+   ],
+   "castle_pt": [
+    1370,
+    1347
+   ],
+   "surface": 12635
+  },
+  {
+   "id": 85,
+   "name": "Gotland",
+   "display_name": "Götaland",
+   "bounds": [
+    779,
+    73,
+    952,
+    449
+   ],
+   "castle_pt": [
+    826,
+    329
+   ],
+   "surface": 38891
+  },
+  {
+   "id": 86,
+   "name": "Franconia",
+   "display_name": "Hesse",
+   "bounds": [
+    765,
+    710,
+    892,
+    863
+   ],
+   "castle_pt": [
+    815,
+    785
+   ],
+   "surface": 10912
+  },
+  {
+   "id": 87,
+   "name": "York",
+   "display_name": "York",
+   "bounds": [
+    203,
+    502,
+    363,
+    611
+   ],
+   "castle_pt": [
+    325,
+    552
+   ],
+   "surface": 10823
+  },
+  {
+   "id": 88,
+   "name": "Smolensk",
+   "display_name": "Smolensk",
+   "bounds": [
+    1315,
+    526,
+    1491,
+    780
+   ],
+   "castle_pt": [
+    1411,
+    620
+   ],
+   "surface": 25380
+  },
+  {
+   "id": 89,
+   "name": "Andalucia",
+   "display_name": "Andalucia",
+   "bounds": [
+    138,
+    1316,
+    313,
+    1440
+   ],
+   "castle_pt": [
+    210,
+    1372
+   ],
+   "surface": 11538
+  },
+  {
+   "id": 90,
+   "name": "Bdin",
+   "display_name": "Bdin",
+   "bounds": [
+    1165,
+    1102,
+    1242,
+    1199
+   ],
+   "castle_pt": [
+    1201,
+    1152
+   ],
+   "surface": 5619
+  },
+  {
+   "id": 91,
+   "name": "Ulster",
+   "display_name": "Ulster",
+   "bounds": [
+    79,
+    546,
+    193,
+    621
+   ],
+   "castle_pt": [
+    155,
+    578
+   ],
+   "surface": 5629
+  },
+  {
+   "id": 92,
+   "name": "Burgundy",
+   "display_name": "Burgundy",
+   "bounds": [
+    512,
+    951,
+    643,
+    1121
+   ],
+   "castle_pt": [
+    602,
+    1038
+   ],
+   "surface": 13590
+  },
+  {
+   "id": 93,
+   "name": "Leon",
+   "display_name": "Leon",
+   "bounds": [
+    91,
+    1138,
+    198,
+    1216
+   ],
+   "castle_pt": [
+    142,
+    1172
+   ],
+   "surface": 5575
+  },
+  {
+   "id": 94,
+   "name": "Macedonia",
+   "display_name": "Macedonia",
+   "bounds": [
+    1119,
+    1192,
+    1226,
+    1289
+   ],
+   "castle_pt": [
+    1157,
+    1252
+   ],
+   "surface": 6834
+  },
+  {
+   "id": 95,
+   "name": "Cornwall",
+   "display_name": "Cornwall",
+   "bounds": [
+    191,
+    754,
+    332,
+    829
+   ],
+   "castle_pt": [
+    257,
+    791
+   ],
+   "surface": 4048
+  },
+  {
+   "id": 96,
+   "name": "Highlands",
+   "display_name": "Highlands",
+   "bounds": [
+    175,
+    362,
+    285,
+    481
+   ],
+   "castle_pt": [
+    210,
+    427
+   ],
+   "surface": 6187
+  },
+  {
+   "id": 97,
+   "name": "Kent",
+   "display_name": "Kent",
+   "bounds": [
+    297,
+    697,
+    465,
+    797
+   ],
+   "castle_pt": [
+    367,
+    757
+   ],
+   "surface": 9314
+  },
+  {
+   "id": 98,
+   "name": "Anjou",
+   "display_name": "Anjou",
+   "bounds": [
+    343,
+    911,
+    500,
+    1041
+   ],
+   "castle_pt": [
+    460,
+    971
+   ],
+   "surface": 10785
+  },
+  {
+   "id": 99,
+   "name": "Munster",
+   "display_name": "Munster",
+   "bounds": [
+    11,
+    688,
+    132,
+    749
+   ],
+   "castle_pt": [
+    60,
+    724
+   ],
+   "surface": 4780
+  },
+  {
+   "id": 100,
+   "name": "Alsace",
+   "display_name": "Alsace",
+   "bounds": [
+    595,
+    892,
+    689,
+    1004
+   ],
+   "castle_pt": [
+    648,
+    947
+   ],
+   "surface": 6745
+  },
+  {
+   "id": 101,
+   "name": "Hellas",
+   "display_name": "Hellas",
+   "bounds": [
+    1127,
+    1321,
+    1257,
+    1461
+   ],
+   "castle_pt": [
+    1191,
+    1401
+   ],
+   "surface": 8561
+  },
+  {
+   "id": 102,
+   "name": "Lombardy",
+   "display_name": "Lombardy",
+   "bounds": [
+    730,
+    968,
+    835,
+    1073
+   ],
+   "castle_pt": [
+    792,
+    1012
+   ],
+   "surface": 7038
+  },
+  {
+   "id": 103,
+   "name": "Muscovy",
+   "display_name": "Muscovy",
+   "bounds": [
+    1498,
+    357,
+    1650,
+    590
+   ],
+   "castle_pt": [
+    1586,
+    415
+   ],
+   "surface": 17795
+  },
+  {
+   "id": 104,
+   "name": "Bretagne",
+   "display_name": "Bretagne",
+   "bounds": [
+    243,
+    894,
+    417,
+    990
+   ],
+   "castle_pt": [
+    317,
+    928
+   ],
+   "surface": 9477
+  },
+  {
+   "id": 105,
+   "name": "Arkhangelsk",
+   "display_name": "Arkhangelsk",
+   "bounds": [
+    1648,
+    1,
+    1791,
+    189
+   ],
+   "castle_pt": [
+    1754,
+    87
+   ],
+   "surface": 16189
+  },
+  {
+   "id": 106,
+   "name": "Olonets",
+   "display_name": "Olonets",
+   "bounds": [
+    1549,
+    114,
+    1791,
+    287
+   ],
+   "castle_pt": [
+    1633,
+    220
+   ],
+   "surface": 24422
+  },
+  {
+   "id": 107,
+   "name": "Vladimir",
+   "display_name": "Vladimir",
+   "bounds": [
+    1697,
+    223,
+    1791,
+    410
+   ],
+   "castle_pt": [
+    1747,
+    301
+   ],
+   "surface": 11401
+  },
+  {
+   "id": 108,
+   "name": "Tver",
+   "display_name": "Tver",
+   "bounds": [
+    1536,
+    225,
+    1717,
+    402
+   ],
+   "castle_pt": [
+    1624,
+    353
+   ],
+   "surface": 20539
+  },
+  {
+   "id": 109,
+   "name": "Kazan",
+   "display_name": "Kazan",
+   "bounds": [
+    1732,
+    347,
+    1791,
+    509
+   ],
+   "castle_pt": [
+    1766,
+    396
+   ],
+   "surface": 8036
+  },
+  {
+   "id": 110,
+   "name": "Iaroslavl",
+   "display_name": "Iaroslavl",
+   "bounds": [
+    1586,
+    394,
+    1742,
+    516
+   ],
+   "castle_pt": [
+    1706,
+    451
+   ],
+   "surface": 11998
+  },
+  {
+   "id": 111,
+   "name": "Ryazan",
+   "display_name": "Ryazan",
+   "bounds": [
+    1530,
+    475,
+    1658,
+    634
+   ],
+   "castle_pt": [
+    1598,
+    556
+   ],
+   "surface": 11609
+  },
+  {
+   "id": 112,
+   "name": "Ufa",
+   "display_name": "Ufa",
+   "bounds": [
+    1722,
+    490,
+    1791,
+    689
+   ],
+   "castle_pt": [
+    1768,
+    605
+   ],
+   "surface": 11187
+  },
+  {
+   "id": 113,
+   "name": "Tambov",
+   "display_name": "Tambov",
+   "bounds": [
+    1650,
+    497,
+    1741,
+    659
+   ],
+   "castle_pt": [
+    1693,
+    595
+   ],
+   "surface": 10928
+  },
+  {
+   "id": 114,
+   "name": "Voronezh",
+   "display_name": "Voronezh",
+   "bounds": [
+    1538,
+    577,
+    1678,
+    771
+   ],
+   "castle_pt": [
+    1603,
+    681
+   ],
+   "surface": 15876
+  },
+  {
+   "id": 115,
+   "name": "Saratov",
+   "display_name": "Saratov",
+   "bounds": [
+    1594,
+    645,
+    1737,
+    821
+   ],
+   "castle_pt": [
+    1676,
+    755
+   ],
+   "surface": 13499
+  },
+  {
+   "id": 116,
+   "name": "Volgograd",
+   "display_name": "Volgograd",
+   "bounds": [
+    1710,
+    681,
+    1791,
+    821
+   ],
+   "castle_pt": [
+    1759,
+    735
+   ],
+   "surface": 7315
+  },
+  {
+   "id": 117,
+   "name": "Lugansk",
+   "display_name": "Lugansk",
+   "bounds": [
+    1647,
+    775,
+    1791,
+    930
+   ],
+   "castle_pt": [
+    1735,
+    832
+   ],
+   "surface": 13652
+  },
+  {
+   "id": 118,
+   "name": "Perjaslavl",
+   "display_name": "Perjaslavl",
+   "bounds": [
+    1534,
+    804,
+    1694,
+    967
+   ],
+   "castle_pt": [
+    1618,
+    836
+   ],
+   "surface": 15771
+  },
+  {
+   "id": 119,
+   "name": "Azov",
+   "display_name": "Azov",
+   "bounds": [
+    1643,
+    880,
+    1791,
+    1008
+   ],
+   "castle_pt": [
+    1703,
+    964
+   ],
+   "surface": 10962
+  },
+  {
+   "id": 120,
+   "name": "Crimea",
+   "display_name": "Crimea",
+   "bounds": [
+    1523,
+    944,
+    1637,
+    1097
+   ],
+   "castle_pt": [
+    1577,
+    1061
+   ],
+   "surface": 7493
+  },
+  {
+   "id": 121,
+   "name": "Georgia",
+   "display_name": "Georgia",
+   "bounds": [
+    1724,
+    1000,
+    1791,
+    1121
+   ],
+   "castle_pt": [
+    1773,
+    1062
+   ],
+   "surface": 5519
+  },
+  {
+   "id": 122,
+   "name": "Kuban",
+   "display_name": "Kuban",
+   "bounds": [
+    1639,
+    996,
+    1754,
+    1085
+   ],
+   "castle_pt": [
+    1691,
+    1033
+   ],
+   "surface": 6296
+  },
+  {
+   "id": 123,
+   "name": "Armenia",
+   "display_name": "Armenia",
+   "bounds": [
+    1732,
+    1106,
+    1791,
+    1230
+   ],
+   "castle_pt": [
+    1770,
+    1166
+   ],
+   "surface": 4238
+  },
+  {
+   "id": 124,
+   "name": "Rum",
+   "display_name": "Rum",
+   "bounds": [
+    1652,
+    1190,
+    1748,
+    1362
+   ],
+   "castle_pt": [
+    1706,
+    1256
+   ],
+   "surface": 10903
+  },
+  {
+   "id": 125,
+   "name": "Kurdistan",
+   "display_name": "Kurdistan",
+   "bounds": [
+    1732,
+    1199,
+    1791,
+    1351
+   ],
+   "castle_pt": [
+    1768,
+    1269
+   ],
+   "surface": 6477
+  },
+  {
+   "id": 126,
+   "name": "Cappadocia",
+   "display_name": "Cappadocia",
+   "bounds": [
+    1557,
+    1227,
+    1665,
+    1386
+   ],
+   "castle_pt": [
+    1597,
+    1307
+   ],
+   "surface": 12035
+  },
+  {
+   "id": 127,
+   "name": "Antioch",
+   "display_name": "Antioch",
+   "bounds": [
+    1687,
+    1302,
+    1791,
+    1463
+   ],
+   "castle_pt": [
+    1731,
+    1410
+   ],
+   "surface": 11241
+  },
+  {
+   "id": 128,
+   "name": "Kilikia",
+   "display_name": "Kilikia",
+   "bounds": [
+    1543,
+    1355,
+    1688,
+    1437
+   ],
+   "castle_pt": [
+    1623,
+    1414
+   ],
+   "surface": 6701
+  },
+  {
+   "id": 129,
+   "name": "Cyprus",
+   "display_name": "Cyprus",
+   "bounds": [
+    1599,
+    1438,
+    1673,
+    1517
+   ],
+   "castle_pt": [
+    1636,
+    1472
+   ],
+   "surface": 2565
+  },
+  {
+   "id": 130,
+   "name": "Tunisia",
+   "display_name": "Tunis",
+   "bounds": [
+    645,
+    1442,
+    817,
+    1657
+   ],
+   "castle_pt": [
+    696,
+    1511
+   ],
+   "surface": 24195
+  },
+  {
+   "id": 131,
+   "name": "Lebanon",
+   "display_name": "Lebanon",
+   "bounds": [
+    1702,
+    1455,
+    1752,
+    1616
+   ],
+   "castle_pt": [
+    1731,
+    1537
+   ],
+   "surface": 4758
+  },
+  {
+   "id": 132,
+   "name": "Al Djazair",
+   "display_name": "Al Djazair",
+   "bounds": [
+    511,
+    1458,
+    679,
+    1703
+   ],
+   "castle_pt": [
+    585,
+    1489
+   ],
+   "surface": 26207
+  },
+  {
+   "id": 133,
+   "name": "Oran",
+   "display_name": "Oran",
+   "bounds": [
+    314,
+    1470,
+    544,
+    1663
+   ],
+   "castle_pt": [
+    453,
+    1515
+   ],
+   "surface": 31882
+  },
+  {
+   "id": 134,
+   "name": "Fez",
+   "display_name": "Fez",
+   "bounds": [
+    75,
+    1506,
+    347,
+    1704
+   ],
+   "castle_pt": [
+    145,
+    1661
+   ],
+   "surface": 25066
+  },
+  {
+   "id": 135,
+   "name": "Tangiers",
+   "display_name": "Tangiers",
+   "bounds": [
+    91,
+    1502,
+    269,
+    1624
+   ],
+   "castle_pt": [
+    183,
+    1550
+   ],
+   "surface": 11571
+  },
+  {
+   "id": 136,
+   "name": "Jordan",
+   "display_name": "Jordan",
+   "bounds": [
+    1686,
+    1570,
+    1791,
+    1718
+   ],
+   "castle_pt": [
+    1769,
+    1653
+   ],
+   "surface": 9345
+  },
+  {
+   "id": 137,
+   "name": "Tripoli",
+   "display_name": "Tripoli",
+   "bounds": [
+    649,
+    1594,
+    961,
+    1791
+   ],
+   "castle_pt": [
+    808,
+    1637
+   ],
+   "surface": 28454
+  },
+  {
+   "id": 138,
+   "name": "Palestina",
+   "display_name": "Palestina",
+   "bounds": [
+    1598,
+    1591,
+    1724,
+    1707
+   ],
+   "castle_pt": [
+    1680,
+    1651
+   ],
+   "surface": 7044
+  },
+  {
+   "id": 139,
+   "name": "Benghazi",
+   "display_name": "Benghazi",
+   "bounds": [
+    1104,
+    1610,
+    1300,
+    1791
+   ],
+   "castle_pt": [
+    1176,
+    1651
+   ],
+   "surface": 25096
+  },
+  {
+   "id": 140,
+   "name": "West Sahara",
+   "display_name": "West Sahara",
+   "bounds": [
+    192,
+    1623,
+    530,
+    1791
+   ],
+   "castle_pt": [
+    402,
+    1753
+   ],
+   "surface": 36953
+  },
+  {
+   "id": 141,
+   "name": "Cyrenaica",
+   "display_name": "Cyrenaica",
+   "bounds": [
+    900,
+    1630,
+    1133,
+    1791
+   ],
+   "castle_pt": [
+    1029,
+    1724
+   ],
+   "surface": 19858
+  },
+  {
+   "id": 142,
+   "name": "East Sahara",
+   "display_name": "East Sahara",
+   "bounds": [
+    506,
+    1639,
+    912,
+    1791
+   ],
+   "castle_pt": [
+    613,
+    1748
+   ],
+   "surface": 36696
+  },
+  {
+   "id": 143,
+   "name": "Al Alamein",
+   "display_name": "El Alamein",
+   "bounds": [
+    1256,
+    1659,
+    1406,
+    1791
+   ],
+   "castle_pt": [
+    1347,
+    1697
+   ],
+   "surface": 15482
+  },
+  {
+   "id": 144,
+   "name": "Cairo",
+   "display_name": "Cairo",
+   "bounds": [
+    1482,
+    1666,
+    1597,
+    1791
+   ],
+   "castle_pt": [
+    1533,
+    1694
+   ],
+   "surface": 7904
+  },
+  {
+   "id": 145,
+   "name": "Alexandria",
+   "display_name": "Alexandria",
+   "bounds": [
+    1396,
+    1678,
+    1514,
+    1791
+   ],
+   "castle_pt": [
+    1436,
+    1706
+   ],
+   "surface": 11046
+  },
+  {
+   "id": 146,
+   "name": "Sinai",
+   "display_name": "Sinai",
+   "bounds": [
+    1558,
+    1671,
+    1669,
+    1791
+   ],
+   "castle_pt": [
+    1596,
+    1720
+   ],
+   "surface": 8032
+  },
+  {
+   "id": 147,
+   "name": "Marakesh",
+   "display_name": "Marakesh",
+   "bounds": [
+    31,
+    1678,
+    267,
+    1791
+   ],
+   "castle_pt": [
+    115,
+    1738
+   ],
+   "surface": 16871
+  },
+  {
+   "id": 148,
+   "name": "Estonia",
+   "display_name": "Estonia",
+   "bounds": [
+    1231,
+    262,
+    1406,
+    389
+   ],
+   "castle_pt": [
+    1273,
+    315
+   ],
+   "surface": 12273
+  },
+  {
+   "id": 149,
+   "name": "Finland",
+   "display_name": "Finland",
+   "bounds": [
+    1147,
+    1,
+    1320,
+    245
+   ],
+   "castle_pt": [
+    1188,
+    175
+   ],
+   "surface": 26359
+  },
+  {
+   "id": 150,
+   "name": "Svealand",
+   "display_name": "Svealand",
+   "bounds": [
+    919,
+    186,
+    1069,
+    403
+   ],
+   "castle_pt": [
+    971,
+    252
+   ],
+   "surface": 17756
+  },
+  {
+   "id": 151,
+   "name": "Zeta",
+   "display_name": "Zeta",
+   "bounds": [
+    1019,
+    1111,
+    1136,
+    1223
+   ],
+   "castle_pt": [
+    1082,
+    1186
+   ],
+   "surface": 6602
+  },
+  {
+   "id": 152,
+   "name": "Hannover",
+   "display_name": "Mecklenburg",
+   "bounds": [
+    715,
+    585,
+    884,
+    720
+   ],
+   "castle_pt": [
+    802,
+    637
+   ],
+   "surface": 12583
+  },
+  {
+   "id": 153,
+   "name": "Hungaria",
+   "display_name": "Hungaria",
+   "bounds": [
+    1083,
+    863,
+    1234,
+    1018
+   ],
+   "castle_pt": [
+    1140,
+    973
+   ],
+   "surface": 13860
+  },
+  {
+   "id": 154,
+   "name": "Trebizond",
+   "display_name": "Trebizond",
+   "bounds": [
+    1555,
+    1182,
+    1674,
+    1271
+   ],
+   "castle_pt": [
+    1591,
+    1215
+   ],
+   "surface": 4978
+  },
+  {
+   "id": 155,
+   "name": "Lisbon",
+   "display_name": "Lisbon",
+   "bounds": [
+    103,
+    1202,
+    193,
+    1307
+   ],
+   "castle_pt": [
+    137,
+    1245
+   ],
+   "surface": 6640
+  },
+  {
+   "id": 156,
+   "name": "Auvergne",
+   "display_name": "Auvergne",
+   "bounds": [
+    450,
+    952,
+    552,
+    1080
+   ],
+   "castle_pt": [
+    509,
+    1005
+   ],
+   "surface": 7609
+  },
+  {
+   "id": 157,
+   "name": "Pfalz",
+   "display_name": "Pfalz",
+   "bounds": [
+    614,
+    806,
+    710,
+    906
+   ],
+   "castle_pt": [
+    661,
+    859
+   ],
+   "surface": 5692
+  },
+  {
+   "id": 158,
+   "name": "Wurtemberg",
+   "display_name": "Nassau",
+   "bounds": [
+    716,
+    729,
+    798,
+    850
+   ],
+   "castle_pt": [
+    749,
+    810
+   ],
+   "surface": 5999
+  },
+  {
+   "id": 159,
+   "name": "Nassau",
+   "display_name": "Franconia",
+   "bounds": [
+    659,
+    716,
+    733,
+    842
+   ],
+   "castle_pt": [
+    690,
+    759
+   ],
+   "surface": 6591
+  },
+  {
+   "id": 160,
+   "name": "Kurland",
+   "display_name": "Courland",
+   "bounds": [
+    1143,
+    390,
+    1259,
+    531
+   ],
+   "castle_pt": [
+    1189,
+    435
+   ],
+   "surface": 10639
+  },
+  {
+   "id": 161,
+   "name": "Vilnus",
+   "display_name": "Vilnus",
+   "bounds": [
+    1197,
+    579,
+    1335,
+    694
+   ],
+   "castle_pt": [
+    1265,
+    633
+   ],
+   "surface": 12013
+  },
+  {
+   "id": 162,
+   "name": "Galicia",
+   "display_name": "Galicia",
+   "bounds": [
+    1216,
+    787,
+    1297,
+    910
+   ],
+   "castle_pt": [
+    1253,
+    853
+   ],
+   "surface": 6863
+  },
+  {
+   "id": 163,
+   "name": "Carinthia",
+   "display_name": "Carinthia",
+   "bounds": [
+    883,
+    919,
+    951,
+    1065
+   ],
+   "castle_pt": [
+    906,
+    1004
+   ],
+   "surface": 4943
+  },
+  {
+   "id": 164,
+   "name": "Lviv",
+   "display_name": "Lviv",
+   "bounds": [
+    1282,
+    767,
+    1394,
+    895
+   ],
+   "castle_pt": [
+    1360,
+    831
+   ],
+   "surface": 8152
+  },
+  {
+   "id": 165,
+   "name": "Karelia",
+   "display_name": "Karelia",
+   "bounds": [
+    1558,
+    9,
+    1715,
+    151
+   ],
+   "castle_pt": [
+    1618,
+    90
+   ],
+   "surface": 13256
+  },
+  {
+   "id": 166,
+   "name": "Syria",
+   "display_name": "Syria",
+   "bounds": [
+    1740,
+    1448,
+    1791,
+    1602
+   ],
+   "castle_pt": [
+    1775,
+    1503
+   ],
+   "surface": 6063
+  },
+  {
+   "id": 167,
+   "name": "Skaane",
+   "display_name": "Scania",
+   "bounds": [
+    846,
+    380,
+    989,
+    533
+   ],
+   "castle_pt": [
+    884,
+    469
+   ],
+   "surface": 13714
+  },
+  {
+   "id": 168,
+   "name": "Hordaland",
+   "display_name": "Hordaland",
+   "bounds": [
+    591,
+    184,
+    712,
+    373
+   ],
+   "castle_pt": [
+    652,
+    268
+   ],
+   "surface": 11296
+  }
+ ]
+}

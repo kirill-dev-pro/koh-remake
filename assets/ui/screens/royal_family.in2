@@ -1,0 +1,786 @@
+[window]
+class = CRoyalFamilyWnd
+style = WL_TRANSPARENT
+wndrectwh = -1,-1,849,640
+backimage1 = Images/Screens/PlayWnd/royalfamily/back.rle
+
+heir_crown_dx = -40
+heir_crown_dy = 28
+
+[title]
+class = CBButton
+wndrectwh = 300,22,240,26
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+font = mon_cor_16
+text = royalfamilywnd;wnd_title
+[/title]
+
+[king]
+class = CNobleIconBtn
+wndrectwh = 110,76,123,147
+style = WL_TRANSPARENT
+id = 12
+[/king]
+
+[king_name]
+class = CBButton
+wndrectwh = 240,71,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+font = mon_cor_14
+textoffset = 0,-1
+id = 13
+[/king_name]
+
+[king_title]
+class = CBButton
+wndrectwh = 240,90,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+font = arial_10
+textcolor = 180,180,180,255
+textoffset = 0,-1
+id = 14
+[/king_title]
+
+[kingdom_name]
+class = CBButton
+wndrectwh = 240,106,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+font = arial_10
+textcolor = 180,180,180,255
+textoffset = 0,-1
+id = 70
+[/kingdom_name]
+
+[king_age]
+class = CBButton
+wndrectwh = 240,122,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+font = arial_10
+textcolor = 180,180,180,255
+textoffset = 0,-1
+id = 15
+[/king_age]
+
+[king_job]
+class = CBButton
+wndrectwh = 98,62,33,33
+style = WL_TRANSPARENT|WL_DISABLED|BL_NOAUTOBACK|WL_HIDDEN
+id = 16
+[/king_job]
+  
+[king_skills]
+class = CBButton
+wndrectwh = 240,148,170,76
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+id = 17
+
+  [skill_1]
+  class = CBButton
+  wndrectwh = 0,0,170,16
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+  textdisabled = 230,230,200
+  font = notices
+  textoffset = 0,-1
+  id = 1
+  
+    [star_1]
+    class = CBButton
+    wndrectwh = 70,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 1
+    [/star_1]
+
+    [star_2]
+    class = CBButton
+    wndrectwh = 83,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 2
+    [/star_2]
+    
+    [star_3]
+    class = CBButton
+    wndrectwh = 96,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 3
+    [/star_3]
+
+  [/skill_1]
+
+  [skill_2]
+  class = CBButton
+  wndrectwh = 0,15,170,16
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+  textdisabled = 230,230,200
+  font = notices
+  textoffset = 0,-1
+  id = 2
+  
+    [star_1]
+    class = CBButton
+    wndrectwh = 70,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 1
+    [/star_1]
+
+    [star_2]
+    class = CBButton
+    wndrectwh = 83,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 2
+    [/star_2]
+    
+    [star_3]
+    class = CBButton
+    wndrectwh = 96,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 3
+    [/star_3]
+
+  [/skill_2]
+
+  [skill_3]
+  class = CBButton
+  wndrectwh = 0,30,170,16
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+  textdisabled = 230,230,200
+  font = notices
+  textoffset = 0,-1
+  id = 3
+  
+    [star_1]
+    class = CBButton
+    wndrectwh = 70,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 1
+    [/star_1]
+
+    [star_2]
+    class = CBButton
+    wndrectwh = 83,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 2
+    [/star_2]
+    
+    [star_3]
+    class = CBButton
+    wndrectwh = 96,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 3
+    [/star_3]
+
+  [/skill_3]
+
+  [skill_4]
+  class = CBButton
+  wndrectwh = 0,45,170,16
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+  textdisabled = 230,230,200
+  font = notices
+  textoffset = 0,-1
+  id = 4
+  
+    [star_1]
+    class = CBButton
+    wndrectwh = 70,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 1
+    [/star_1]
+
+    [star_2]
+    class = CBButton
+    wndrectwh = 83,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 2
+    [/star_2]
+    
+    [star_3]
+    class = CBButton
+    wndrectwh = 96,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 3
+    [/star_3]
+
+  [/skill_4]
+
+  [skill_5]
+  class = CBButton
+  wndrectwh = 0,60,170,16
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+  textdisabled = 230,230,200
+  font = notices
+  textoffset = 0,-1
+  id = 5
+  
+    [star_1]
+    class = CBButton
+    wndrectwh = 70,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 1
+    [/star_1]
+
+    [star_2]
+    class = CBButton
+    wndrectwh = 83,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 2
+    [/star_2]
+    
+    [star_3]
+    class = CBButton
+    wndrectwh = 96,2,13,12
+    style = WL_TRANSPARENT|WL_DISABLED
+    image = Images/Screens/PlayWnd/royalfamily/star.rle
+    imagesize = 1,2
+    id = 3
+    [/star_3]
+
+  [/skill_5]
+
+[/king_skills]
+
+[queen]
+class = CNobleIconBtn
+wndrectwh = 457,75,123,147
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 30
+[/queen]
+
+[queen_shield]
+class = CShieldBtn
+wndrectwh = 559,145,74,83
+style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+id = 33
+[/queen_shield]
+
+[queen_name]
+class = CBButton
+wndrectwh = 587,66,200,30
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+textoffset = 0,-1
+font = mon_cor_14
+id = 31
+[/queen_name]
+
+[queen_title]
+class = CBButton
+wndrectwh = 587,85,200,30
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+textoffset = 0,-1
+font = mon_cor_12
+id = 32
+[/queen_title]
+
+[claim]
+class = CBButton
+wndrectwh = 281,248,283,53
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+stateorder = NRS
+image = images/screens/PlayWnd/royalfamily/claim_but.rle
+imagesize = 3,1
+font = dipl_14
+textcolor = 180,180,180,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+text = royalfamilywnd;claim
+id = 9998
+[/claim]
+
+[sons_txt]
+class = CBButton
+wndrectwh = 99,308,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 230,230,180,80
+shadowoffset = 1,1
+font = mon_cor_12
+text = royalfamilywnd;sons
+[/sons_txt]
+
+[daughters_txt]
+class = CBButton
+wndrectwh = 541,308,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 230,230,180,80
+shadowoffset = 1,1
+font = mon_cor_12
+text = royalfamilywnd;daughters
+[/daughters_txt]
+
+[prince_crown]
+class = CBButton
+wndrectwh = 48,366,56,47
+style = WL_TRANSPARENT|WL_HIDDEN
+image = Images/Screens/PlayWnd/royalfamily/prince_crown.rle
+imagesize = 1,1
+id = 8
+[/prince_crown]
+
+[son_1]
+class = CHolderWnd
+wndrectwh = 99,349,350,80
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 100
+
+  [pic]
+  class = CNobleIconBtn
+  wndrectwh = 17,7,57,70
+  style = WL_TRANSPARENT
+  id = 1
+  [/pic]
+  
+  [job]
+  class = CBButton
+  wndrectwh = 0,0,33,33
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 7
+  [/job]
+
+  [name]
+  class = CBButton
+  wndrectwh = 76,7,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 2
+  [/name]
+
+  [married]
+  class = CBButton
+  wndrectwh = 76,23,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  font = arial_10b
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  text = royalfamilywnd;married2
+  id = 3
+  [/married]
+
+  [wife_name]
+  class = CBButton
+  wndrectwh = 76,44,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 4
+  [/wife_name]
+
+  [wife_kingdom]
+  class = CBButton
+  wndrectwh = 76,60,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  font = arial_10b
+  id = 9
+  [/wife_kingdom]
+
+  [wife]
+  class = CNobleIconBtn
+  wndrectwh = 76,43,24,30
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 5
+  [/wife]
+
+  [wife_shield]
+  class = CShieldBtn
+  wndrectwh = 95,50,27,33
+  style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+  id = 6
+  [/wife_shield]
+  
+[/son_1]
+
+[son_2]
+class = CHolderWnd
+wndrectwh = 99,437,350,80
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 101
+
+  [pic]
+  class = CNobleIconBtn
+  wndrectwh = 17,7,57,70
+  style = WL_TRANSPARENT
+  id = 1
+  [/pic]
+  
+  [job]
+  class = CBButton
+  wndrectwh = 0,0,33,33
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 7
+  [/job]
+
+  [name]
+  class = CBButton
+  wndrectwh = 76,7,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 2
+  [/name]
+
+  [married]
+  class = CBButton
+  wndrectwh = 76,23,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  font = arial_10b
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  text = royalfamilywnd;married2
+  id = 3
+  [/married]
+
+  [wife_name]
+  class = CBButton
+  wndrectwh = 76,44,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 4
+  [/wife_name]
+
+  [wife_kingdom]
+  class = CBButton
+  wndrectwh = 76,60,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  font = arial_10b
+  id = 9
+  [/wife_kingdom]
+  
+  [wife]
+  class = CNobleIconBtn
+  wndrectwh = 76,43,24,30
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 5
+  [/wife]
+
+  [wife_shield]
+  class = CShieldBtn
+  wndrectwh = 95,50,27,33
+  style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+  id = 6
+  [/wife_shield]
+  
+[/son_2]
+
+[son_3]
+class = CHolderWnd
+wndrectwh = 99,522,350,80
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 102
+
+  [pic]
+  class = CNobleIconBtn
+  wndrectwh = 17,7,57,70
+  style = WL_TRANSPARENT
+  id = 1
+  [/pic]
+  
+  [job]
+  class = CBButton
+  wndrectwh = 0,0,33,33
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 7
+  [/job]
+
+  [name]
+  class = CBButton
+  wndrectwh = 76,7,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 2
+  [/name]
+
+  [married]
+  class = CBButton
+  wndrectwh = 76,23,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  font = arial_10b
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  text = royalfamilywnd;married2
+  id = 3
+  [/married]
+
+  [wife_name]
+  class = CBButton
+  wndrectwh = 76,44,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 4
+  [/wife_name]
+
+  [wife_kingdom]
+  class = CBButton
+  wndrectwh = 76,60,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  font = arial_10b
+  id = 9
+  [/wife_kingdom]
+
+  [wife]
+  class = CNobleIconBtn
+  wndrectwh = 76,43,24,30
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 5
+  [/wife]
+
+  [wife_shield]
+  class = CShieldBtn
+  wndrectwh = 95,50,27,33
+  style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+  id = 6
+  [/wife_shield]
+[/son_3]
+
+[girl_1]
+class = CHolderWnd
+wndrectwh = 472,353,350,80
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 200
+
+  [pic]
+  class = CNobleIconBtn
+  wndrectwh = 17,7,57,70
+  style = WL_TRANSPARENT
+  id = 1
+  [/pic]
+  
+  [name]
+  class = CBButton
+  wndrectwh = 76,7,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 2
+  [/name]
+
+  [married]
+  class = CBButton
+  wndrectwh = 76,23,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  font = arial_10b
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  text = royalfamilywnd;married2
+  id = 3
+  [/married]
+
+  [wife_name]
+  class = CBButton
+  wndrectwh = 76,44,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 4
+  [/wife_name]
+
+  [wife_kingdom]
+  class = CBButton
+  wndrectwh = 76,60,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  font = arial_10b
+  id = 9
+  [/wife_kingdom]
+
+  [husband]
+  class = CNobleIconBtn
+  wndrectwh = 76,43,24,30
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 5
+  [/husband]
+
+  [husband_shield]
+  class = CShieldBtn
+  wndrectwh = 95,50,27,33
+  style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+  id = 6
+  [/husband_shield]
+
+[/girl_1]
+
+[girl_2]
+class = CHolderWnd
+wndrectwh = 472,437,350,80
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 201
+
+  [pic]
+  class = CNobleIconBtn
+  wndrectwh = 17,7,57,70
+  style = WL_TRANSPARENT
+  id = 1
+  [/pic]
+  
+  [name]
+  class = CBButton
+  wndrectwh = 76,7,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 2
+  [/name]
+
+  [married]
+  class = CBButton
+  wndrectwh = 76,23,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  font = arial_10b
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  text = royalfamilywnd;married2
+  id = 3
+  [/married]
+
+  [wife_name]
+  class = CBButton
+  wndrectwh = 76,44,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 4
+  [/wife_name]
+
+  [wife_kingdom]
+  class = CBButton
+  wndrectwh = 76,60,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  font = arial_10b
+  id = 9
+  [/wife_kingdom]
+
+  [husband]
+  class = CNobleIconBtn
+  wndrectwh = 76,43,24,30
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 5
+  [/husband]
+
+  [husband_shield]
+  class = CShieldBtn
+  wndrectwh = 95,50,27,33
+  style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+  id = 6
+  [/husband_shield]
+
+[/girl_2]
+
+[girl_3]
+class = CHolderWnd
+wndrectwh = 472,521,350,80
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 202
+
+  [pic]
+  class = CNobleIconBtn
+  wndrectwh = 17,7,57,70
+  style = WL_TRANSPARENT
+  id = 1
+  [/pic]
+  
+  [name]
+  class = CBButton
+  wndrectwh = 76,7,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 2
+  [/name]
+
+  [married]
+  class = CBButton
+  wndrectwh = 76,23,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  font = arial_10b
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  text = royalfamilywnd;married2
+  id = 3
+  [/married]
+
+  [wife_name]
+  class = CBButton
+  wndrectwh = 76,44,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW
+  shadowoffset = 1,1
+  font = proposal
+  id = 4
+  [/wife_name]
+
+  [wife_kingdom]
+  class = CBButton
+  wndrectwh = 76,60,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  textcolor = 173,173,173,255
+  shadowoffset = 1,1
+  font = arial_10b
+  id = 9
+  [/wife_kingdom]
+
+  [husband]
+  class = CNobleIconBtn
+  wndrectwh = 76,43,24,30
+  style = WL_TRANSPARENT|WL_HIDDEN
+  id = 5
+  [/husband]
+
+  [husband_shield]
+  class = CShieldBtn
+  wndrectwh = 95,50,27,33
+  style = WL_TRANSPARENT|WL_HIDDEN|BL_NOAUTOBACK
+  id = 6
+  [/husband_shield]
+  
+[/girl_3]
+
+[close]
+class = CBButton
+wndrectwh = 784,581,41,41
+stateorder = NRS
+image = images/screens/PlayWnd/royalfamily/close.rle
+imagesize = 3,1
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+id = 9999
+[/close]
+
+[/window]

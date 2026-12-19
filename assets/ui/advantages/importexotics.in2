@@ -1,0 +1,64 @@
+[window]
+class = CBottomWndImportExoticsWorld
+wndrectwh = 465,672,143,96
+style = 16
+font = toolbar
+backimage = Images/Screens/PlayWnd/Castle interface/last/exoticsimport/exotics_table.rle
+titlefont = knights_title        
+
+IEdx = 1
+IEdy = 1
+IErows = 2
+IEcols = 4
+
+lastchildid = 70
+
+[title]
+  class = CBButton
+  wndrectwh = 0,0,143,27
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+  font = dipl_pers
+  textoffset = -1,-1
+  textcolor = 0,0,0,255
+  shadowcolor = 180,180,180,80
+  shadowoffset = 1,1
+  text = exoticswnd;caption
+  id = 12
+[/title]
+
+
+[import_slot]
+  class = CRealmIconsImgHolder
+  wndrectwh = 4,23,32,32
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 10000
+  slots = 2
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;exotic icon
+  [child_0]
+    class = CBButton
+    wndrectwh = 1,1,30,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = 0,-1
+    font = happy_2
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;exotic frame
+  [child_1]
+    class = CBButton
+    wndrectwh = 0,0,32,32
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    textoffset = -1,-1
+    font = happy_2
+    image = Images/Screens/PlayWnd/Castle interface/last/exoticsimport/exotics_rollover.rle
+    id = 10001
+    imagesize = 3,1
+  [/child_1]
+
+[/import_slot]
+
+[/window]

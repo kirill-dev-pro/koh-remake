@@ -1,0 +1,1573 @@
+{
+"_source": "extracted/full (RU 1.05): Maps/Europe/map/kingdoms_{800,1000,1200}.ini (title, king_title, queen_title), Texts (kingdoms, titles, mainwnd, singlewnd, prefs, save_dlg, load_dlg), Texts/map/eu_kingdomdescr.txt, Maps/Europe/map/diff_levels.ini",
+"difficulty_normal": [
+3,
+4
+],
+"titles": {
+"800": {
+"abassids": {
+"title": "Caliphate",
+"king_title": "Calif",
+"queen_title": "Empress",
+"title_ru": "Халифат",
+"king_title_ru": "халиф",
+"queen_title_ru": "императрица"
+},
+"anglia": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"armenia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"berbers": {
+"title": "Tribe",
+"king_title": "Chief",
+"queen_title": "Queen",
+"title_ru": "Племя",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"bohemia": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"bosnia": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"brittany": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"bulgaria": {
+"title": "Tzardom",
+"king_title": "Tzar",
+"queen_title": "Tzarina",
+"title_ru": "Царство",
+"king_title_ru": "царь",
+"queen_title_ru": "царица"
+},
+"burgundy": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"byzantia": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"cordoba": {
+"title": "Caliphate",
+"king_title": "Calif",
+"queen_title": "Empress",
+"title_ru": "Халифат",
+"king_title_ru": "халиф",
+"queen_title_ru": "императрица"
+},
+"croatia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"danemark": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"england": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"fatimids": {
+"title": "Caliphate",
+"king_title": "Calif",
+"queen_title": "Empress",
+"title_ru": "Халифат",
+"king_title_ru": "халиф",
+"queen_title_ru": "императрица"
+},
+"france": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"georgia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"germany": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"highlands": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"hungary": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"ireland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"italy": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"kazan": {
+"title": "Khanate",
+"king_title": "Khan",
+"queen_title": "Queen",
+"title_ru": "Ханство",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"khazars": {
+"title": "Kaganat",
+"king_title": "Kagan",
+"queen_title": "Queen",
+"title_ru": "Каганат",
+"king_title_ru": "каган",
+"queen_title_ru": "королева"
+},
+"kiev": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"leinster": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"leon": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"lithuania": {
+"title": "Grand Duchy",
+"king_title": "Grand Duke",
+"queen_title": "Duchess",
+"title_ru": "Великое княжество",
+"king_title_ru": "великий князь",
+"queen_title_ru": "герцогиня"
+},
+"lotharingia": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"lothian": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"munster": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"muscovy": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"normandy": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"norway": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"novgorod": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"pamplona": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"papacy": {
+"title": "Duchy",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Герцогство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"pechenegs": {
+"title": "Tribe",
+"king_title": "Chief",
+"queen_title": "Queen",
+"title_ru": "Племя",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"poland": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"sicily": {
+"title": "Emirate",
+"king_title": "Emir",
+"queen_title": "Queen",
+"title_ru": "Эмират",
+"king_title_ru": "эмир",
+"queen_title_ru": "королева"
+},
+"spain": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"suzdal": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"sweden": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"ulster": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"wales": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"wessex": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"york": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"zenata": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"zeta": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"zirid": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+}
+},
+"1000": {
+"almohads": {
+"title": "Caliphate",
+"king_title": "Calif",
+"queen_title": "Queen",
+"title_ru": "Халифат",
+"king_title_ru": "халиф",
+"queen_title_ru": "королева"
+},
+"antioch": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"aragon": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"armenia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"athens": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"bagdad": {
+"title": "Caliphate",
+"king_title": "Calif",
+"queen_title": "Empress",
+"title_ru": "Халифат",
+"king_title_ru": "халиф",
+"queen_title_ru": "императрица"
+},
+"berbers": {
+"title": "Tribe",
+"king_title": "Chief",
+"queen_title": "Queen",
+"title_ru": "Племя",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"bohemia": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"brittany": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"bulgaria": {
+"title": "Tzardom",
+"king_title": "Tzar",
+"queen_title": "Tzarina",
+"title_ru": "Царство",
+"king_title_ru": "царь",
+"queen_title_ru": "царица"
+},
+"castilia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"croatia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"cumans": {
+"title": "Tribe",
+"king_title": "Chief",
+"queen_title": "Queen",
+"title_ru": "Племя",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"cyprus": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"damask": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"danemark": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"england": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"epir": {
+"title": "Despotate",
+"king_title": "Despot",
+"queen_title": "Queen",
+"title_ru": "Деспотия",
+"king_title_ru": "боярин",
+"queen_title_ru": "королева"
+},
+"fatimids": {
+"title": "Caliphate",
+"king_title": "Calif",
+"queen_title": "Empress",
+"title_ru": "Халифат",
+"king_title_ru": "халиф",
+"queen_title_ru": "императрица"
+},
+"france": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"genoa": {
+"title": "Kingdom",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"georgia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"germany": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"golden horde": {
+"title": "Tribe",
+"king_title": "Chief",
+"queen_title": "Queen",
+"title_ru": "Племя",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"hungary": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"ireland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"italy": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"jerusalem": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"kazan": {
+"title": "Khanate",
+"king_title": "Khan",
+"queen_title": "Queen",
+"title_ru": "Ханство",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"kiev": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"latins": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"leon": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"lithuania": {
+"title": "Grand Duchy",
+"king_title": "Grand Duke",
+"queen_title": "Duchess",
+"title_ru": "Великое княжество",
+"king_title_ru": "великий князь",
+"queen_title_ru": "герцогиня"
+},
+"muscovy": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"naples": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"navarra": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"nicaea": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"norway": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"novgorod": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"papacy": {
+"title": "Duchy",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Герцогство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"poland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"pomerania": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"portugal": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"ryazan": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"saloniki": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"scotland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"seljuks": {
+"title": "Sultanate",
+"king_title": "Sultan",
+"queen_title": "Empress",
+"title_ru": "Султанат",
+"king_title_ru": "султан",
+"queen_title_ru": "императрица"
+},
+"serbia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"sicily": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"sweden": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"switzerland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"syria": {
+"title": "Emirate",
+"king_title": "Emir",
+"queen_title": "Queen",
+"title_ru": "Эмират",
+"king_title_ru": "эмир",
+"queen_title_ru": "королева"
+},
+"teuton order": {
+"title": "Kingdom",
+"king_title": "Grand Master",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "гроссмейстер",
+"queen_title_ru": "королева"
+},
+"trebizond": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"tunisia": {
+"title": "Emirate",
+"king_title": "Emir",
+"queen_title": "Queen",
+"title_ru": "Эмират",
+"king_title_ru": "эмир",
+"queen_title_ru": "королева"
+},
+"venice": {
+"title": "Kingdom",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"wales": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+}
+},
+"1200": {
+"algeires": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"aragon": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"armenia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"athens": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"austria": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"bdin": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"bohemia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"bosnia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"brandenburg": {
+"title": "County",
+"king_title": "Graf",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "граф",
+"queen_title_ru": "королева"
+},
+"brittany": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"burgundy": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"byzantia": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"castilia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"croatia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"cyprus": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"danemark": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"dobrudzha": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"england": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"epirus": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"fez": {
+"title": "Emirate",
+"king_title": "Emir",
+"queen_title": "Queen",
+"title_ru": "Эмират",
+"king_title_ru": "эмир",
+"queen_title_ru": "королева"
+},
+"finland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"france": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"gelre": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"genoa": {
+"title": "Kingdom",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"georgia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"germany": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"golden horde": {
+"title": "Tribe",
+"king_title": "Chief",
+"queen_title": "Queen",
+"title_ru": "Племя",
+"king_title_ru": "хан",
+"queen_title_ru": "королева"
+},
+"granada": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"hannover": {
+"title": "County",
+"king_title": "Graf",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "граф",
+"queen_title_ru": "королева"
+},
+"hungary": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"ilkhanids": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"karaman": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"kazan": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"latins": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"leinster": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"lithuania": {
+"title": "Grand Duchy",
+"king_title": "Grand Duke",
+"queen_title": "Duchess",
+"title_ru": "Великое княжество",
+"king_title_ru": "великий князь",
+"queen_title_ru": "герцогиня"
+},
+"lombardy": {
+"title": "Duchy",
+"king_title": "Duke",
+"queen_title": "Duchess",
+"title_ru": "Герцогство",
+"king_title_ru": "герцог",
+"queen_title_ru": "герцогиня"
+},
+"mameluks": {
+"title": "Sultanate",
+"king_title": "Sultan",
+"queen_title": "Empress",
+"title_ru": "Султанат",
+"king_title_ru": "султан",
+"queen_title_ru": "императрица"
+},
+"moldavia": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"morocco": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"munster": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"muscovy": {
+"title": "Grand Duchy",
+"king_title": "Grand Duke",
+"queen_title": "Duchess",
+"title_ru": "Великое княжество",
+"king_title_ru": "великий князь",
+"queen_title_ru": "герцогиня"
+},
+"naples": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"navarra": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"norway": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"novgorod": {
+"title": "Principality",
+"king_title": "Kniaz",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "князь",
+"queen_title_ru": "королева"
+},
+"ottomans": {
+"title": "Sultanate",
+"king_title": "Sultan",
+"queen_title": "Empress",
+"title_ru": "Султанат",
+"king_title_ru": "султан",
+"queen_title_ru": "императрица"
+},
+"palatinat": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"papacy": {
+"title": "Duchy",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Герцогство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"poland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"portugal": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"provance": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"savoy": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"scotland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"seljuks": {
+"title": "Sultanate",
+"king_title": "Sultan",
+"queen_title": "Empress",
+"title_ru": "Султанат",
+"king_title_ru": "султан",
+"queen_title_ru": "императрица"
+},
+"serbia": {
+"title": "Tzardom",
+"king_title": "Tzar",
+"queen_title": "Tzarina",
+"title_ru": "Царство",
+"king_title_ru": "царь",
+"queen_title_ru": "царица"
+},
+"smolensk": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"sweden": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"switzerland": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"syria": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"teuton order": {
+"title": "Kingdom",
+"king_title": "Grand Master",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "гроссмейстер",
+"queen_title_ru": "королева"
+},
+"trebizond": {
+"title": "Empire",
+"king_title": "Emperor",
+"queen_title": "Empress",
+"title_ru": "Империя",
+"king_title_ru": "император",
+"queen_title_ru": "императрица"
+},
+"tunisia": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"turnovo": {
+"title": "Tzardom",
+"king_title": "Tzar",
+"queen_title": "Tzarina",
+"title_ru": "Царство",
+"king_title_ru": "царь",
+"queen_title_ru": "царица"
+},
+"tuscany": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"ulster": {
+"title": "Earldom",
+"king_title": "Earl",
+"queen_title": "Queen",
+"title_ru": "Графство",
+"king_title_ru": "ярл",
+"queen_title_ru": "королева"
+},
+"venice": {
+"title": "Kingdom",
+"king_title": "Doge",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "дож",
+"queen_title_ru": "королева"
+},
+"wales": {
+"title": "Kingdom",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Королевство",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+},
+"wallachia": {
+"title": "Principality",
+"king_title": "King",
+"queen_title": "Queen",
+"title_ru": "Княжество",
+"king_title_ru": "король",
+"queen_title_ru": "королева"
+}
+}
+},
+"descriptions": {
+"abassids": "Aббасиды - династия халифов Багдада, подкреплявшая свои притязания на трон родством с Аббасом ибн Абд аль-Мутталибом, дядей Магомета. История этого рода отмечена вечным стремлением к роскоши и плодам изящных искусств. Династия Аббасидов пала от рук тюрок, которые постепенно присвоили себе их власть. В конце концов, 28 февраля 1258 года Багдад был захвачен военачальником монголов Хулагу-ханом и отдан на разграбление его солдатам.",
+"algeires": "Современный Алжир был основан в 944 году Булуджином Зири, основателем династии Зиридов. В 1159 году город был захвачен Альмохадами, но все еще в значительной мере продолжал сохранять независимость под управлением собственных эмиров. Оран, главный морской порт Алжира, давал возможность вести активную торговлю с Испанией.",
+"almohads": "В XI веке династия Альмохадов покорила всю Северную Африку (в том числе Египет) и Испанию. Однако христианские страны действовали в высшей степени слаженно, и в 1212 году при Лас-Навас в битве против объединенных сил Испании, Наварры и Португалии Мухаммад III потерпел сокрушительное поражение. Через несколько лет господство мавров в Испании кончилось. Последний в королевском роду, Идрис IV, владения которого сократились до провинции Марракеш, был убит в 1269 году.",
+"anatolia": "Благодаря своему удачному расположению между Азией и Европой, еще со времен неолита Анатолия была колыбелью нескольких цивилизаций. Именно там располагалась Троя. В начале Средних веков Анатолия была провинцией Византийской империи; впоследствии она стала основой растущего могущества турок-сельджуков и Османской империи. Обладая в отдельные периоды относительной независимостью, Анатолия тем не менее всегда подчинялась своему сюзерену.",
+"anglia": "Королевство восточных англов, основанное примерно в 520 году, было одним из семи древних англо-саксонских государств. Некоторое время после завоевания Нортумбрии в 616 году Восточная Англия была самым могущественным среди них. В IX веке Англия попала под власть Мерсии; ее независимость была восстановлена в ходе успешного восстания 825-827 гг.",
+"antioch": "Антиохия находилась в руках арабов до 969 года, когда город был отбит у них императором Византии Никифором II Фокой. В 1085 году Антиохия отошла к туркам-сельджукам. Через тринадцать лет она была завоевана крестоносцами и стала столицей независимого княжества Антиохия. Город оставался в руках крестоносцев в течение всего XII и большей половины XIII века, пока, наконец, в 1268 году он не был захвачен султаном мамелюков Бейбарсом.",
+"aragon": "С 1035 по 1479 год Арагон был независимым королевством, владевшим сначала Каталонией, а затем и Балеарскими островами, Валенсией, Сицилией, Неаполем и Сардинией. Подлинным центром королевства была Барселона, поскольку именно каталонские графы были наследниками арагонской короны. Владея Средиземным морем и устанавливая на нем свои законы, Барселона фактически была центром несуществующей Средиземноморской империи.",
+"armenia": "Первое упоминание об Армении датируется примерно 800 годом до н.э. В 301 году, учредив церковь, которая до сих пор существует независимо и от католической, и от восточной православной церквей, Армения стала первой страной, принявшей христианство в качестве государственной религии. В Средние Века Арменией правили персы, византийцы, арабы, монголы и турки. В период с 1100 по 1350 год армянское царство Киликия поддерживало тесные связи с государствами крестоносцев, процветавшими на юго-востоке Малой Азии.",
+"athens": "Город Афины, названный так в честь богини Афины, был одним из важнейших центров античной цивилизации. В период расцвета Византийской империи Афины были уже только провинцией. С 1204 по 1458 год французские и итальянские рыцари Латинской империи бились с византийцами за обладание титулом герцога Афин. Позднее, в XIV веке, власть над Афинами ненадолго перешла в руки каталонских и сицилийских искателей приключений. В конце концов, в 1458 году Афины покорились Османской империи.",
+"austria": "В Средние Века Австрия была частью Баварии, а затем - Восточно-Франкского королевства. Под управлением семьи Бабенберг в 1154 году страна достигла статуса княжества. Когда в XIII веке род Бабенбергов прервался, некоторое время Австрией правил король Чехии Оттокар II. Позднее Оттокар был побежден и убит королем Германии, который захватил Австрию и передал ее своим сыновьям. На протяжении последующих 640 лет Австрией правила династия Габсбургов.",
+"bagdad": "В эпоху Высокого Средневековья территория некогда знаменитого халифата Аббасидов сократилась до самого Багдада и его ближайших окрестностей. Падение Аббасидов было делом рук тюрок, которые постепенно захватили власть над страной. В конце концов, 28 февраля 1258 года Багдад был захвачен военачальником монголов Хулагу-ханом и отдан на разграбление его солдатам.",
+"bavaria": "Племенное герцогство Бавария, завоеванное Карлом Великим, приобрело в Средние века огромное значение. После распада империи Каролингов границы Баварии постоянно менялись; в сентябре 1180 года, когда герцогство было завоевано Отто Виттельбахом, Бавария находилась в расцвете своей славы. Распад герцогства начался в 1253 году; вновь Бавария объединилась только в XV - начале XVI века.",
+"bdin": "В XIII-XIV веках Бдин был столицей независимого княжества. Самым значительным правителем того времени был царь Иван Страцимир. Он начал править Бдинским царством в 1360 году. Время его правления было относительно спокойным, несмотря на династические конфликты и постоянную внешнюю угрозу в лице турок. Иван Страцимир поддерживал борьбу за освобождение христианских стран, которую вел король Венгрии Сигизмунд. Бдин, последний оплот Болгарии, был завоеван Османской империей в 1396 году.",
+"berbers": "Берберы (\"свободный народ\") - преимущественно мусульманская этническая группа, населяющая северную Африку и говорящая на афро-азиатском языке, называемом берберским или тамазигтским. Берберы составляли значительную часть мусульманских войск, вторгшихся в Испанию в 711 году, и не раз участвовали в боях против других племен в Андалусии. Изначально они селились в горах центральной части Испании, а также в Кантабрийских и Андалузских горах. После падения халифата берберы правили Толедским и Гранадским эмиратами.",
+"bohemia": "После освобождения от гнета аваров в VII веке, в IX веке славянское население Богемии перешло под власть Пшемысльской династии, которая правила этой страной до 1306 года. С обращением Богемии в христианство в IX веке были налажены тесные связи с Восточным Франкским королевством, тогда составлявшим часть империи Каролингов, а позднее - ядро Священной Римской империи, в которую Богемия с X века входила как автономное государство.",
+"bosnia": "В начале нашей эры Босния была частью Римской Империи. Славяне заселили ее территорию в VII веке; в IX веке власть над Боснией разделили Сербское и Хорватское царства, а в XI-XII веках этой страной правила уже Венгрия. Средневековое королевство Босния получило независимость примерно в 1200 году и оставалось независимым вплоть до 1463 года, когда его земли завоевала Османская Империя.",
+"brandenburg": "Исторически Бранденбург был полунезависимым государством в самом сердце единой Германии. В 948 году германский император Отто I Великий подчинил себе местное население, большую часть которого тогда составляли славяне, и основал там епархии Гавельберг и Бранденбург. В 1134 Альберт Медведь начал процесс христианизации Бранденбурга, и с того времени это государство стало важной составляющей Священной Римской Империи.",
+"brittany": "Примерно в VI веке эти земли были заселены бриттами, вытесненными из Британии англо-саксами. Бритты и дали название этой местности, а также бретонскому языку. В Средние Века Бретань делилась на три королевства - Домнония, Корнуайль и Бро Варох - которые в конечном итоге вошли в состав герцогства Бретань.",
+"bulgaria": "Кочевое племя болгар, потомков гуннов, смешалось к концу VII века с местным славянским населением - так появилась Первая Болгарская Империя, после принятия в качестве государственной религии православного христианства ставшая центром славянской культуры и духовности. К концу XIV века Болгария была опустошена войсками Османской Империи.",
+"burgundy": "Бургундия возникла после смерти Лотаря (855), когда она была вместе с Италией отделена от Лотарингии. В Средние Века в Бургундии были сосредоточены важнейшие западноевропейские церкви и монастыри. Во время Столетней Войны Бургундия стала главным соперником Франции, поскольку герцоги Бургундские, в основном благодаря выгодным брачным союзам, весьма преуспели в собирании земель - их владения простирались от Швейцарии до Северного моря.",
+"byzantia": "Византийской империей традиционно называлась восточная часть Римской империи, сохранившаяся и после ее распада. Византийская империя достигла своего расцвета при правлении македонских императоров в конце IX - начале XI веков. В эти годы Византия имела значительное влияние на побережье Адриатики, Италию, Малую Азию и Балканы. В последние века своего существования Византия подвергалась нападению болгар, германцев, персов, арабов, сельджуков и крестоносцев и, в конце концов, была уничтожена Османской империей.",
+"castilia": "Некогда восточное графство королевства Леон, в XI веке Кастилия стала независимым государством со столицей в Бургосе, а затем в Вальядолиде. Кастилия сыграла ведущую роль в Реконкисте, отвоевав центральную и южную Испанию у мусульманских правителей, владевших полуостровом с VIII века.",
+"cordoba": "В 711 году Кордова была покорена маврами - мусульманами, пришедшими из Северной Африки. За время исламского правления Кордова стала одним из самых крупных и развитых городов Европы. Во время Реконкисты, в 1236 году, она была отвоевана христианским миром и стала центром борьбы с оставшимся мусульманским населением.",
+"croatia": "Хорваты - славянский народ, населявший территорию современной Хорватии в VII веке. Хорватия была одним из самых могущественных государств в этих землях. В 1102 году хорваты подчинились власти Венгрии. К середине XV века при правлении Фердинанда I, для того, чтобы остановить вторжение Османской империи, Венгерское королевство призвало Габсбургов взять власть над Хорватией.",
+"cumans": "Прозванные в Турции кипчаками, команы были крупным объединением племен; занимаемая ими территория простиралась от Аральского моря через Волгу и украинские степи до самой Венгрии. Этот воинственный народ непрестанно сражался с русскими князьями, однако столь же охотно и сам объединялся с русскими против других. Разбитые в XIII веке монголами, кипчаки бежали на Запад и были ассимилированы венграми.",
+"cyprus": "После распада Римской империи, Кипр перешел под власть Византии. Когда в 688 году арабы вторглись на Кипр, император Юстиниан II и халиф Абд аль-Малик заключили беспримерное соглашение: в течение последующих трехсот лет Кипр управлялся совместно арабами и Византией. С XII века, прежде чем окончательно подчиниться Османской империи, остров привлекал внимание вначале крестоносцев, а потом и венецианцев.",
+"danemark": "Первое королевство на территории Дании было основано в VII веке, одновременно с созданием нового рунического алфавита. Объединил Данию Харальд Синезубый около 980 года. Вплоть до XI века датчане были известны под именем викингов; они строили свои колонии, совершали набеги и вели торговлю по всей Европе. В разные периоды Дания контролировала Англию, Норвегию, Швецию, часть побережья Балтики и территорию современной северной Германии.",
+"dobrudzha": "Добруджа была частью Болгарии до начала XIV века, пока не приобрела независимость при деспоте Балике, вассале Тырнова. Добруджинская деспотия была одним из самых важных торговых центров в районе Черного моря. В 1393 году, после жестоких боев, Добруджа была окончательно покорена Османской империей.",
+"egypt": "Египет, одна из величайших древних цивилизаций, постепенно разлагался, пока последняя династия его правителей не уступила в 525 году до н.э. персам, которых затем сменили греки, римляне и византийцы. Принеся с собой в VII веке ислам и арабский язык, арабы правили Египтом еще шесть веков. Местная каста воинов - мамелюки - пришла к власти примерно в 1250 году и продолжала править страной после ее захвата Османской империей в 1517 году.",
+"england": "Государство Англия сложилось в VII-IX веках в ходе постепенного объединения королевств англов, саксов и ютов. Эгберта, короля Уэссекса (ум. 839) часто считают первым королем всей Англии, хотя официальный его титул был \"повелитель Британии\" и он был только \"первым среди равных\" правителей других королевств. Титул \"король Англии\" появился двумя поколениями позже, в царствование Альфреда Великого (правил с 871 по 899 год); так называли и Вильгельма I, после нормандского завоевания.",
+"epir": "С падением Византийской империи в 1204 г. от рук участников Четвертого крестового похода, предводительствуемых венецианцами, Эпирская деспотия стала одной из трех стран-наследниц Византии, наравне с Никейской империей и Трапезундом. Деспот Эпирский потерпел поражение от армий Никеи, которые в 1261 году отвоевали у крестоносцев Константинополь и возродили Византийскую империю. В XV веке Эпир отошел к Османской империи.",
+"fatimids": "Фатимидский халифат управлял Северной Африкой с 909 по 1171 год. Родовое имя \"Фатимиды\" восходит к дочери пророка Магомета, Фатиме аз-Захре. Династия Фатимидов принадлежала к шиитской ветви ислама. В 972 году Фатимиды вступили в Египет и основали новую столицу - Каир. Они продолжали завоевывать близлежащие страны и даже добрались до острова Сицилия, пока их власть не распространилась на земли от Туниса до Сирии. После 1060 года подвластная Фатимидам территория стала уменьшаться, пока не ограничилась одним только Египтом.",
+"fez": "Город Фец или Фез был основан Идрисом I в 789 году. Население города составляли мусульмане, стекавшиеся в него со всей Северной Африки и Среднего Востока, а также евреи, имевшие в городе свой квартал. Фец стал научным и религиозным центром Марокко, куда приезжали учиться и мусульмане, и христиане из Европы. После Реконкисты (1492) в Феце нашли убежище многие мусульманские беженцы из Испании.",
+"finland": "Старые скандинавские саги, а также такие историки, как датчанин Саксон Грамматик и араб Аль Идриси, свидетельствуют, что в Финляндии свои собственные короли правили задолго до того, как эту страну завоевали шведы. Почти семисотлетняя зависимость Финляндии от Швеции началась в 1154 году, когда шведский король Эрик обратил эту страну в христианство. Шведский язык стал основным языком управления и образования, пока в XIX веке финский язык не был восстановлен в своих правах.",
+"france": "Франция ведет свою историю с произошедшего в IX веке разделения Франкской империи Карла Великого на восточную и западную части. Восточная часть впоследствии стала Германией, западная - Францией. Потомки Карла Великого правили Францией до 987 года, когда королем был коронован Гуго Капет, герцог Франции и граф Парижский. Его потомки, династия Капетингов, правили Францией до XVIII века.",
+"gelre": "Гельр - княжество, располагавшееся по обе стороны Нижнего Рейна. Название его происходит от города Гельдерн, сейчас принадлежащего Германии. Княжество часто воевало с Голландией и Утрехтским епископством, пока всеми этими землями не завладели герцоги Бургундские. Позднее северные Нидерланды восстали против Филиппа II Испанского, и север страны стал независимым, в то время как юг продолжал принадлежать испанцам, а затем - австрийцам.",
+"genoa": "В Средние Века Генуя была независимой и могущественной республикой, главным интересом которой являлось море. Республика Генуя находилась на территории современной Лигурии и Пьемонта, обладая также несколькими колониями на Среднем Востоке, у Черного моря, на Сицилии, Сардинии и в Северной Африке. Кроме того, Генуе принадлежал и остров Корсика. Тирренское море почти полностью контролировалось знаменитыми генуэзскими семьями, такими как Дориа.",
+"georgia": "Грузия стала одним из первых в мире государств, принявших христианство (это произошло в 317 году). Несмотря на нападения захватчиков - арабов, монголов, персов и турок - Грузинское царство сохраняло независимость более тысячи лет. Расцвета своей мощи и авторитета оно достигло в XI-XIII веках. Впоследствии, завоеванная Османской и Персидской империями, Грузия пережила длительный период упадка.",
+"germany": "После смерти франкского короля Людовика Благочестивого, земли франков по Верденскому договору (843) были поделены на три части: западную, которая составила основу государства, ставшего впоследствии Францией, восточную - будущую Священную Римскую Империю и центральную - которая позже стала северной Италией, Бельгией, Люксембургом, Нидерландами и Бургундией. В 911 году трон перешел сначала к Конраду Франконскому, а затем, в 919 году - к Генриху Птицелову, основателю Саксонской династии, сын которого, Отто I Великий, вернул себе титул императора в 962 году.",
+"golden horde": "Золотая Орда была государством монголов, основанным в южнорусских степях ханом Батыем, внуком Чингисхана. В 1236 году Батый покорил Волжскую Булгарию и в 1237 году вторгся в русские земли, положив начало татаро-монгольскому нашествию. К 1242 году была покорена большая часть Киевской Руси. В качестве государственной религии, отказавшись от традиционных верований монголов, Орда приняла ислам. В 1357 году, после убийства хана Джанибека, империя была ввергнута в долгую междоусобицу, но сумела просуществовать до 1440 года и лишь тогда утратила свою мощь и распалась.",
+"granada": "Гранада была последним мавританским государством в Испании. Современная Испания начала формироваться во время Реконкисты и борьбы между не покорившимися маврам христианскими королевствами. В 1492 году Гранада была завоевана католиками Изабеллой I Кастильской и Фердинандом Арагонским.",
+"hannover": "Город Ганновер на берегу реки Лайне был основан в Средние Века. Первоначально маленькая деревушка паромщиков и рыбаков, к XIII веку Ганновер стал довольно большим городом. В XIV веке в целях безопасности город был обнесен массивной стеной с тремя воротами; к этому же времени относится постройка главных церквей Ганновера.",
+"highlands": "Исторически Шотландия делилась на две области - низменности, населенные в основном шотландцами, и нагорья, обжитые различными гэльскими племенами. Одной из самых характерных черт государственного устройства шотландских нагорий является клановость. Во время войны за независимость 1290-1333 годов шотландский народ боролся против правления англичан сначала под предводительством сэра Уильяма Уоллеса, а затем - Роберта Брюса.",
+"hungary": "Согласно преданиям, Венгрия была основана Арпадом, который в IX веке привел на равнины Паннонии племя мадьяров. Королевство Венгрия было создано в 1000 году королем Стефаном Великим. Первоначально основные события в истории Венгрии были связаны с Польшей и Богемией, а также Папами и императорами Священной Римской Империи. Постепенно Венгрия приобрела статус обширного независимого королевства.",
+"ilkhanids": "Монголы осуществили завоевание исламского мира в два этапа, в 1221 и 1258 годах, когда они подчинили себе весь Иран и захватили Багдад, положив конец правлению Аббасидов. Монгольский правитель Ирака, Ирана, Хорасана, Кавказа и части Малой Азии принял титул \"иль-хана\" - наместника Великого Хана, управлявшего Китаем. Эта ветвь монгольской династии стала известна под именем Ильханидов; средоточием ее власти был северо-западный Иран.",
+"ireland": "В V веке Ирландия была обращена в христианство Св. Патриком и стала впоследствии центром христианских гуманитарных наук, однако с нашествием викингов в X и англичан в XII веке этот статус был во многом утрачен. В 1172 году Ирландию завоевал король Англии Генрих II и, начиная с XIII века, в стране стали насаждаться английские порядки.",
+"italy": "После смерти франкского короля Людовика Благочестивого, его земли были по Верденскому договору (843) поделены на три части: западную (составившую основу территории Франции), восточную (Священную Римскую Империю) и центральную (которая стала северной Италией, Бельгией, Люксембургом, Нидерландами и Бургундией). Позднее многочисленные города северной Италии разбогатели, сформировали Ломбардскую Лигу, и, нанеся в 1176 году поражение императору Фридриху I Барбароссе, приобрели независимость.",
+"jerusalem": "15 июля 1099 года, после тяжелой осады, длившейся целый месяц, участники первого крестового похода взяли Иерусалим и перебили большинство мусульманского и еврейского населения города. Иерусалим стал столицей королевства Иерусалим, которое просуществовало до 1291 года, хотя сам город был отбит в 1187 году султаном Саладином. В середине XIII века Иерусалим был захвачен египетскими мамелюками, а в 1517 году - Османской империей.",
+"karaman": "Первоначально Караман принадлежал римлянам, а затем - Византийской империи, до тех пор, пока в начале XII века он не был захвачен сельджуками. В 1190 году город был занят Фридрихом Барбароссой, а в 1256 - турками. Начиная с 1275 года Караман стал столицей эмирата Караманидов. В 1468 году государство было покорено Османской империей и столица новой провинции была перенесена в город Конья.",
+"kazan": "Казань была основана в X веке волжскими булгарами как застава на границе Волжской Булгарии и земель, заселенных финно-угорскими племенами. После падения Золотой Орды город стал столицей могущественного Казанского ханства. В 1552 году, в царствование Ивана Грозного, Казань была включена в состав России.",
+"khazars": "Хазары были полукочевым народом из Центральной Азии, принявшим иудаизм. В VII веке ими было основано независимое Хазарское Царство. В X веке атаки других тюркских племен и походы князей Киевской Руси привели каганат к упадку; к концу XII века его политический вес значительно уменьшился.",
+"kiev": "Киев был основан в V веке как торговое поселение на пути между Константинополем и Скандинавией. С 882 до 1169 года Киев был столицей восточнославянского государства, известного как Киевская Русь, и заслужил имя “матери городов русских”. Опустошенный монголами в 1240 году, он подчинялся попеременно Галицко-Волынскому княжеству, Литве, Польше и России.",
+"latins": "Латинская империя была основана в Константинополе крестоносцами, взявшими город в 1204 году во время Четвертого крестового похода. Балдуин Фландрский, первый император нового государства, в следующем же году потерпел сокрушительное поражение от болгарского царя Калояна и был взят в плен. Большая часть византийских земель оставалась в руках прежней знати, и в 1261 году Михаил Палеолог отбил Константинополь у крестоносцев и тем положил конец существованию Латинской империи.",
+"leinster": "Ленстер был автономным королевством в центре Ирландии. В V веке Ирландия была обращена в христианство Св. Патриком и стала впоследствии центром христианских гуманитарных наук, однако с нашествием викингов в X и англичан в XII веке этот статус был во многом утрачен. В 1172 году остров был завоеван королем Англии Генрихом II.",
+"leon": "В 540 году город Леон был покорен вестготами, а в 717 году - маврами, но во время Реконкисты он был отвоеван одним из первых и в 742 году стал частью Астурийского королевства. В 913 году было основано независимое королевство Леон со столицей в городе Леон. В 1037 оно было повержено королем Фердинандом I Кастильским, который затем присвоил себе титул короля Леона.",
+"lithuania": "Впервые упомянутая в летописях в 1009 году, в Средние Века Литва приобрела огромное значение. В XIII веке она была обращена в христианство тевтонскими рыцарями и присоединена к Тевтонскому ордену. Литва стала независимым Великим княжеством Литовским, занимавшим большую часть Восточной Европы. В XVI веке Литва объединилась с Польшей, образовав Польско-Литовское королевство под властью одного монарха.",
+"lombardy": "Лангобарды были большим и могущественным племенем, зародившимся в бассейне реки Одер. В 568 году они дошли до Италии и основали на севере и в центре страны Ломбардское королевство, которое просуществовало до завоевания его Каролингами в VIII веке. После разделения Франкской империи, разбогатевшие города северной Италии объединились в Ломбардскую лигу.",
+"lotharingia": "Западноевропейское королевство Лотарингия было названо в честь короля Лотаря II, правившего там с 855 по 869 год. В 855 году он унаследовал королевство от своего отца, императора Священной Римской империи Лотаря I, который правил с 795 по 855 год. После смерти короля государство просуществовало недолго; оно было поделено и стало объектом территориальных разногласий между Францией и Германией.",
+"lothian": "Исторически Шотландия делилась на две области - низменности, населенные в основном шотландцами, и нагорья, обжитые различными гэльскими племенами. Традиционно наибольшее влияние на Лотиан оказывали граничившие с ним англы; королевство поддерживало со своими южными соседями тесные торговые связи, но это не спасало его от разрушительных вторжений их армий.",
+"mameluks": "В 1250 году, когда султан ас-Салих из династии Айюбидов умер, мамелюки убили его наследника, а его вдова была взята в жены военачальником мамелюков Аюбаком. В течение десяти лет мамелюки объединили свои силы и в итоге основали династию Бахри. В 1258 году значительную помощь им оказали монголы, захватив Багдад и тем самым уничтожив халифат Аббасидов. Это упрочило славу Каира, и с тех пор он и оставался столицей мамелюков.",
+"moldavia": "Первые небольшие государства, населенные румынами, появились в Трансильвании в начале X века. К XII-XIII векам занимаемая ими территория расширилась на восток и юг от Карпатских гор. В XIV веке было сформировано несколько феодальных государств - в том числе Валахия под управлением Басараба I (примерно в 1330 году) и Молдавия под управлением Богдана (примерно в 1359 году). В 1453 году румынские княжества признали сюзеренитет Османской империи.",
+"morocco": "Решающую роль в истории Марокко сыграло его географическое положение. Эти земли привлекали к себе внимание чужестранцев еще начиная с финикийцев. В разные периоды Марокко правили римляне, вандалы, вестготы и византийские греки. В VII веке страну начали занимать арабы, принеся с собой свою культуру и религию. Династия Алауитов, правившая Марокко с 1649 года, вела свой род от пророка Магомета.",
+"munster": "Манстер был независимым королевством, расположенным на юге Ирландии. В V веке Ирландия была обращена в христианство Св. Патриком и стала впоследствии центром христианских гуманитарных наук, однако с нашествием викингов в X и англичан в XII веке этот статус был во многом утрачен. В 1172 году король Англии Генрих II Плантагенет приступил к завоеванию острова.",
+"muscovy": "Московское княжество было предшественником Российской империи и наследницей северной части Киевской Руси. Первый правитель Московского княжества, Даниил Александрович, закрепил эти земли за своей ветвью династии Рюриковичей. Его сын, Иван I, известный как Иван Калита, получил в Золотой Орде титул великого князя Владимирского.",
+"naples": "Во время попыток Юстиниана I воссоздать Римскую империю Неаполь был захвачен византийцами, а в XI веке он стал последним княжеством, которое уступило норманнам, основавшим в 1039 году королевство Сицилия. В 1266 году Неаполь и королевство Сицилия были отданы папой Климентом IV Карлу Анжуйскому, который перенес в Неаполь столицу, находившуюся в Палермо. В 1284 году королевство распалось на две части, обе из которых стали называться Сицилийским  королевством.",
+"navarra": "Королевство Наварра некогда простиралось по обе стороны Пиреней - до тех пор, пока Франция и Испания в XVI веке не разделили его между собой. Наварра, прежде называвшаяся Памплона, возникла примерно в 824 году, когда Иниго Ариста поднял восстание против франков. Последний король Наварры, Генрих, правивший с 1562 года, в 1589 году вступил на французский престол под именем Генриха IV.",
+"nicaea": "После падения Константинополя в 1204 году во время Четвертого крестового похода, на обломках Византийской империи возникло три небольших государства: империя Никея, Эпир и Трапезунд. Главной наследницей Византии была Никея. В 1261 году Михаил VIII Палеолог отбил Константинополь у крестоносцев и восстановил Византийскую империю. В 1331 году город был захвачен Османской империей и утратил свое прежнее значение.",
+"normandy": "Норманны были последними, кому удалось вторгнуться в Британию. Под предводительством герцога Роллона они осадили Париж и в 911 году получили во владение Нормандию в обмен на обещание защищать побережье от атак пиратов. Потомок Роллона Вильгельм в 1066 году завоевал Англию и стал английским королем Вильгельмом I. Нормандия оставалась частью Англии до 1204 года, а впоследствии была вновь занята английскими войсками во время Столетней войны.",
+"norway": "Под именем викингов норвежцы в Средние века прославились как бесстрашные воины, путешественники и купцы. В IX-XII веках они контролировали большую часть Скандинавии, Исландии, Гренландии, а также некоторые французские, британские и ирландские земли. Норвежские путешественники достигли Константинополя, Греции, экваториальной Африки и Ньюфаундленда. Норвежское королевство было основано в 872 году королем Харальдом Белокурым.",
+"novgorod": "Новгород ведет свою историю с IX века. В Средние Века он был одним из крупнейших русских городов. В эпоху Киевской Руси Новгород был вторым по важности культурным центром страны. После захвата Киева монголами, Новгород обрел первостепенное значение среди русских городов, однако его неспособность прокормить свое многочисленное население в конечном счете привела город к упадку, и в царствование Ивана III (1478 г.) Новгород был присоединен к Московскому государству.",
+"ottomans": "Оттоманская империя была основана Османом I в 1281 году. С завоеванием султаном Мехмедом II Константинополя в 1453 году государство разрослось в могущественную империю. Своего расцвета империя достигла при Сулеймане Великолепном в XVI веке, раскинувшись от Персидского залива на востоке и Венгрии на северо-западе до Египта на юге и Кавказа на севере.",
+"palatinat": "Крупное феодальное государство Пфальц, располагавшееся на берегах Рейна, появилось в X веке. В начале XIII века эта территория отошла к роду баварских Виттельсбахов, а впоследствии отделилась от Баварии вместе с ее северной частью под властью особой ветви этого рода.",
+"pamplona": "Королевство Наварра некогда простиралось по обе стороны Пиреней - до тех пор, пока Франция и Испания в XVI веке не разделили его между собой. Наварра, прежде называвшаяся Памплона, возникла примерно в 824 году, когда Иниго Ариста поднял восстание против франков. Последний король Наварры, Генрих, правивший с 1562 года, в 1589 году вступил на французский престол под именем Генриха IV.",
+"pechenegs": "Первоначально печенеги населяли земли между нижним течением Волги и Уралом. Вытесненные к западу хазарами и команами, они осели на юге Украины, на берегах Днепра. Они совершали набеги на Киевскую Русь и даже угрожали в 934 году Константинополю. В 1036 году печенеги были побеждены киевским князем Ярославом и отступили в равнины нижнего течения Дуная. Подвергшись в 1064 году нападению команов, а в 1091 году - византийцев, печенеги были частично перебиты, частично поглощены народами-победителями.",
+"poland": "Польша была основана князем Мешко I, который в 962 году стал князем польских племен, а в 966 году принял христианство. Потомок Мешко Болеслав I расширил польские владения и добился международного признания своего государства. После смерти Болеслава III в 1138 году королевство было разделено между его сыновьями. Во время последовавшего за этим почти двухсотлетнего периода раздробленности, Польша была разделена на несколько княжеств.",
+"pomerania": "Одно из самых первых упоминаний о Померании относится к 962 году, когда Мешко I Польский получил в наследство ее восточную часть. Его сын и наследник, Болеслав I, продолжил завоевания отца и усилил влияние Польши в Померании. В 1136 году, после смерти Болеслава III, Польша была разделена на несколько полунезависимых княжеств. В 1164 году князья Померании стали вассалами саксонского правителя Генриха Льва из Мекленбурга.",
+"portugal": "В разное время Португалией правили финикийцы, карфагеняне, римляне, вестготы и арабы, до тех пор, пока в 1065 году она не освободилась от власти захватчиков и не обрела частичную независимость, став королевствами Галисия и Португалия. Полный суверенитет Португалия получила в 1128 году, когда первый король Португалии, Альфонсо I, объявил себя принцем Португальским. В 1179 году Папа провозгласил Альфонсо I королем, и Португалия стала полноправным католическим королевством.",
+"provance": "Период после падения Римской империи (476 г.) был довольно мрачен, пока в 855 году не было образовано королевство Прованс. Средние века стали свидетелями появления трубадуров, которые пели о красотах Прованса по всей Европе. В 1309 году Папа Климент V, чтобы избежать конфликтов в Италии, сделал своей резиденцией Авиньон, и таким образом Прованс окончательно упрочил свое экономическое и культурное положение. В 1482 году Прованс был присоединен к Франции.",
+"ryazan": "Первым правителем Рязани, являвшейся центром Рязанского княжества, предположительно был черниговский князь Ярослав Святославич, впоследствии князь Муромско-Рязанский. В 1237 году Рязань была опустошена и в будущем так и не смогла вернуть себе прежнее положение. В итоге, в 1521 году, эта область была присоединена к великому княжеству Московскому.",
+"saloniki": "До захвата Константинополя во время Четвертого крестового похода в 1204 году Салоники были частью Римской империи и Византии. Затем город стал столицей королевства крестоносцев, пока он не был отбит Эпиром в 1224 году. В 1246 году он вновь отошел к Византийской империи, но вскоре император Андроник Палеолог был вынужден продать город Венеции, которая и владела им до 1430 года.",
+"savoy": "Амадей VI (ум. 1383), граф Савойский, учредил в 1362 году орден Благовещения; его внук Амадей VIII (ум. 1451), получивший титул герцога Савойского 19 февраля 1417 года и присоединивший к Савойе Пьемонт, в 1434 году отрекся от престола и в 1439 году был избран папой под именем Феликса V. Позднее Савойя была присоединена к Франции.",
+"scotland": "Исторически Шотландия делилась на две области - низменности, населенные в основном шотландцами, и нагорья, обжитые различными гэльскими племенами. Одной из самых характерных черт государственного устройства шотландских нагорий является клановость. Во время войны за независимость 1290-1333 годов шотландский народ боролся против правления англичан сначала под предводительством сэра Уильяма Уоллеса, а затем - Роберта Брюса.",
+"seljuks": "В IX-XIII веках турки-сельджуки владели землями в Центральной Азии и на Среднем Востоке. Этот народ придерживался ислама суннитского толка. Основанное им государство в итоге превратилось в обширную империю, которая достигла расцвета при Малик-Шахе I, и граничило с Китаем на востоке и с Византийской империей на западе. В XIII веке, когда в Анатолию вторглись монголы, правящая династия пришла в упадок, а впоследствии страна была покорена Османской империей.",
+"serbia": "Первое сербское государство появилось в середине X века в Рашке. Позднее, в XI веке, политический центр сместился в княжество Зета, где правил род Воджиславлевичей, но в середине XII века правители Сербии (теперь династия Неманичей) снова сделали местом своего пребывания Рашку. Неманичам было суждено привести Сербию к процветанию, конец которому был положен только через три столетия Османской империей.",
+"sicily": "Первоначально Сицилию населяли кельтиберы, затем островом в разное время владели греки, римляне, вандалы, остготы и византийцы, пока в 827 году его не завоевали арабы. В 1060 году Сицилия была покорена норманнами, а затем, в 1194 году, германцами. Конфликт между германцами и папой привел к завоеванию Сицилии Карлом I, герцогом Анжуйским, а позднее - к успешному вторжению на остров Петра III Арагонского.",
+"smolensk": "Первое письменное упоминание о Смоленске относится к 863 году. Вскоре он был присоединен к Киевской Руси, однако в 1054 году Смоленское княжество получило независимость. Во время татаро-монгольского нашествия Смоленск объединился с Литвой и смог освободиться от гнета монголов. В 1395 году он был присоединен к Литве, а в 1514 году вошел в состав России, став надежным стражем ее западных рубежей.",
+"spain": "С упадком Римской империи часть Испании (Иберийского полуострова) оказалась во власти свевов, вандалов и аланов. В V веке Испания была полностью занята вестготами - латинизированным германским племенем, основавшим на полуострове достаточно стабильное государство, которое просуществовало до 711 года. Затем его покорили североафриканские мавры, присоединив под названием Аль-Андалус к владениям разраставшейся империи Умейядов.",
+"suzdal": "В летописях древнерусский город Суздаль впервые упоминается в 1024 году, когда киевский князь Ярослав Мудрый отправился туда для подавления восстания. С начала XI века Суздаль был столицей Ростовско-Суздальского княжества, которое простиралось от Волги на востоке до Смоленска на западе. Во время татаро-монгольского нашествия Суздаль был разграблен и частью разрушен. В начале XVI века город стал частью Московии.",
+"sweden": "В эпоху викингов, с 793 по 1066 год, Швеция играла среди скандинавских стран ведущую роль. Позднее, в XI веке, шведы Готланда и Свеаланда были обращены в христианство, и на территории Швеции появились первые государства. В XII веке Швеция постепенно превратилась в единое христианское королевство; в некоторые периоды в ее владения входила и Финляндия.",
+"switzerland": "В 1291 году представители трех лесных кантонов - Ури, Швиц и Унтервальден - заключили между собой вечный союз, объединивший их для борьбы против иноземного правления Габсбургов, которые в то время находились на троне Священной Римской империи. В 1315 году в битве при Моргартене швейцарцы разгромили армию Габсбургов и завоевали частичную независимость, добившись для своих земель статуса конфедерации.",
+"teuton order": "Тевтонский орден был орденом крестоносцев, присягнувших католической церкви, созданным в конце XII века для оказания медицинской помощи паломникам по святым местам. Впоследствии помощи тевтонского ордена начали просить венгерские и польские короли, и в 1226 году тевтоны были наняты, чтобы защищать Варшаву и покорять Пруссию. На завоевание Пруссии ушло более полувека; после долгих кровопролитных боев Пруссия была превращена в государство Тевтонский Орден.",
+"transylvania": "Впервые мадьярские племена поселились на равнинах Паннонии в VIII веке. В XII и XIII веках юг и северо-восток этих земель были заселены германскими колонистами - саксонцами, с тем, чтобы обеспечить охрану границ. В начале XIII века король Венгрии Андрей II призвал тевтонских рыцарей - первоначально для охраны Трансильвании от команов, а затем и от монголов, которые попытались вторгнуться туда в 1241 году.",
+"trebizond": "Когда в 1204 году во время Четвертого крестового похода Константинополь был взят крестоносцами, на обломках Византии возникли три новых империи - Никея, Эпир и Трапезунд. Алексей I, внук византийского императора Андроника I Комнина, сделал своей вотчиной Трапезунд. Сфера влияния Трапезунда распространялась на южное побережье Черного моря, часть Крымского полуострова и Керчь.",
+"tunisia": "В античные времена на территории Туниса находился город Карфаген. После того, как Карфаген был разрушен, Тунис вошел в состав Римской империи. В V веке Тунис был захвачен вандалами и стал столицей их государства. В ходе вандальской войны эти земли были отбиты Византией. В VII веке Тунис покорили арабы и присоединили его к западному халифату, включавшему в себя Испанию и большую часть Северной Африки. На закате Средневековья Тунис стал частью Османской империи.",
+"turnovo": "С 1185 по 1393 год Тырнов был столицей Второго Болгарского Царства. Восстания и бунты крестьян под предводительством Ивайло в 1277 году привели к раздробленности Болгарии. После некоторого периода стабильности царь Иван Александр (1331-1371) разделил страну между своими сыновьями Иваном Страцимиром (1371-1396), которому досталось Бдинское царство, и Иваном Шишманом (1371-1393), который стал правителем Тырновского царства.",
+"tuscany": "Возрождавшаяся после тьмы раннего Средневековья Тоскана, состоявшая из автономных городов-республик, к XIII веку оказалась ввергнута в междоусобицы из-за конфликта папистов (гвельфов) и сторонников германского императора (гибеллинов). Политическая борьба, однако, не помешала Тоскане стать одной из самых могущественных и процветающих областей в Европе, чему способствовала надежность местной золотой валюты - флорина.",
+"ukraine": "Киев был основан в V веке как торговое поселение на пути из Константинополя в Скандинавию. С 882 по 1169 год Киев был столицей восточнославянского государства, известного как Киевская Русь. Опустошенный монголами в 1240 году, Киев в разные времена принадлежал княжеству Галицко-Волынскому, Литве, Польше и России.",
+"ulster": "Расположенный в северной части острова Ирландия, Ольстер находился под сильным английским влиянием. В V веке Ирландия была обращена в христианство Св. Патриком и стала впоследствии центром христианских гуманитарных наук, однако с нашествием викингов в X и англичан в XII веке этот статус был во многом утрачен. В 1172 году Ирландию завоевал король Англии Генрих II и, начиная с XIII века, в стране стали насаждаться английские порядки.",
+"venice": "Город-государство Венеция был основан в результате наплыва беженцев, который последовал в 568 году, за вторжением лангобардов в Северную Италию. Верховный правитель Венеции назывался дожем (герцогом). В расцвете своей мощи Венеция контролировала большую часть побережья Адриатики и почти все острова Эгейского моря, включая Крит, а также обладала огромным влиянием на Ближнем Востоке.",
+"wales": "Когда Британия сбросила власть римлян в 410 году, государства на территории Уэльса оказались предоставлены сами себе. Первым Уэльс объединил Родри Мор в IX веке. Норманны заняли Уэльс только в 1066 году, после покорения Англии - однако завоевание Уэльса не было полным до 1282 года, когда английский король Эдвард I нанес поражение Лливелину Последнему.",
+"wallachia": "Небольшие государства, населенные румынами, существовали в Трансильвании с Х века; в XII-XIII веках они появились также к востоку и югу от Карпатских гор. В XIV веке они объединились, образовав два государства - Валахию под властью короля Басараба I (примерно в 1330 году) и Молдавию под властью Богдана I (примерно в 1359 году). В 1453 году румынские княжества признали сюзеренитет Османской империи.",
+"wessex": "Уэссекс был одним из семи англо-саксонских королевств периода Гептархии, который предшествовал созданию королевства Англия. Название Уэссекс происходит от названия племени западных саксов. Это государство, образованное в VI веке, просуществовало до IX века, когда оно вошло в состав Англии. Последний эрл Уэссекса, король Гарольд, был убит в битве при Гастингсе в 1066 году.",
+"york": "Йорк был колонизован римлянами, а позднее находился под властью англо-саксов и викингов. Последний из викингов, правивший Йорком, Эрик Кровавый Топор, был выдворен из города в 954 году королем Эадредом Уэссексским. Король Вильгельм прибыл в Йорк в 1069 году для подавления восстания северян и построил на холмах внутри городских стен два деревянных замка. В течение последующих трех веков Йорк стал вторым по величине городом в Англии и считался северной столицей страны.",
+"zenata": "Зената были берберским племенем, населявшим Марокко в районе центрального Атласа. Их родиной был Оран в Алжире; сами они определяли себя как арабов. Династии Бени Манн и Ваттаси, правившие в Марокко с 1213 по 1548 год, происходили из племени зената.",
+"zeta": "Некогда данник Византийской империи, а затем средневекового королевства Сербского, независимое княжество Зета заявило о своем существовании в 1360 году. Так и не подчинившись полностью Османской империи, которая с XV века контролировала земли к югу и востоку от Зеты, это государство сохранило свою независимость.",
+"zirid": "Династия Зиридов, также называвшаяся Бану Зири, происходила из мусульманского рода берберов-санхаджа, различные ветви которого правили в Тунисе, восточном Алжире и Гранаде с 972 по 1152 год. Достигнув высокого положения среди кабилов, населявших горы на севере Алжира, где Зириды расположили свою первую столицу Ашир, они заключили союз с Фатимидами."
+},
+"strings": {
+"load_dlg;date": "Дата",
+"load_dlg;game_load": "Сохраненные игры",
+"load_dlg;me_load": "Загрузить",
+"load_dlg;name": "Название",
+"mainwnd;main_credits": "Авторы",
+"mainwnd;main_learn": "Обучение",
+"mainwnd;main_multip": "Игра по сети",
+"mainwnd;main_prefs": "Настройки",
+"mainwnd;main_quit": "Выход",
+"mainwnd;main_single": "Один игрок",
+"mainwnd;userexists": "Пользователь с таким именем уже зарегистрирован!",
+"prefs;pr_asintreval_1": "15 мин.",
+"prefs;pr_asintreval_2": "30 мин.",
+"prefs;pr_asintreval_3": "60 мин.",
+"prefs;pr_asintreval_none": "Выкл.",
+"prefs;pr_autosave": "Автосохранение",
+"prefs;pr_clo_rain": "Облака / Дождь",
+"prefs;pr_clouds_shades": "Тени облаков",
+"prefs;pr_dist_fog": "Туман в отдалении",
+"prefs;pr_grapic_fx": "Эффекты графики",
+"prefs;pr_music": "Музыка",
+"prefs;pr_obj_icons": "Частицы",
+"prefs;pr_reverse": "Переключить колонки",
+"prefs;pr_sea_wave": "Морские волны",
+"prefs;pr_sound": "Звук",
+"prefs;pr_sound_eff": "Звуковые эффекты",
+"prefs;pr_title": "Настройки",
+"prefs;pr_water_anim": "Анимация воды",
+"prefs;pr_water_light": "Освещение воды",
+"save_dlg;game_name": "Название",
+"save_dlg;game_save": "Сохранить игру",
+"save_dlg;me_cancel": "Отмена",
+"save_dlg;me_save": "Сохранить",
+"singlewnd;back": "НАЗАД",
+"singlewnd;custommap": "ИГРАТЬ НА ДРУГОЙ КАРТЕ",
+"singlewnd;europe": "НОВАЯ КАМПАНИЯ",
+"singlewnd;history": "ИСТОРИЧЕСКАЯ КАМПАНИЯ",
+"singlewnd;quick_battle": "СРАЖЕНИЕ",
+"singlewnd;randommap": "ИГРАТЬ НА СЛУЧАЙНОЙ КАРТЕ",
+"singlewnd;savedgame": "ВОССТАНОВИТЬ ИГРУ"
+}
+}

@@ -1,0 +1,114 @@
+[window]
+class = CMessageDlg
+font = toolbar
+style = 16
+wndrectwh = -1,150,514,500
+backimage = Images/Screens/PlayWnd/Messages/msg_back.rle
+lastchildid = 100
+dragrect = 0,0,-1,40
+
+;BTN_SENDER_ICON   	1
+;BTN_SENDER_NAME   	2
+;BTN_SENDER_TITLE  	8
+;BTN_BIG_FLAG      	3
+;BTN_DLG_TITLE     	4
+;LB_MESSAGE        	5
+;WND_BTNSLINE      	6
+;BTN_ILLUSTRATION  	7
+;BTN_SENDER_TITLE  	8
+;BTN_GOTO          	10
+;SEAL               18
+
+[dlg_title]
+class = CBButton
+wndrectwh = 33,37,450,45
+
+;bad news
+textpushed = 175,34,45,255
+backpushed = 60,44,44,255
+
+;neutral 
+texthigh = 0,0,0,255
+backhigh = 60,44,44,255
+
+;good news
+textdisabled = 33,136,9,255
+backdisabled = 73,95,54,255
+
+font = msg_title
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+shadowoffset = 1,1
+id = 4
+[/dlg_title]
+
+[sender_pic]
+class = CNobleIconBtn
+wndrectwh = 162,85,68,75
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+id = 1
+[/sender_pic]
+
+[sender_name]
+class = CBButton
+wndrectwh = 233,94,250,36
+textcolor = 0,0,0,255
+font = msg_kname
+textoffset = 0.-1
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+id = 2
+[/sender_name]
+
+[sender_title]
+class = CBButton
+wndrectwh = 240,114,250,36
+textcolor = 59,54,24,255                                       
+font = msg_ktitle
+textoffset = 0.-1
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+id = 8
+[/sender_title]
+
+[message_txt]
+class = CBListBox
+font = msg_body
+textcolor = 59,54,24,255
+textdisabled = 59,54,24,255
+wndrectwh = 58,165,400,180
+style = 16
+id = 5
+;  [child_0]
+;  class = CBScrollBar
+;  style = 1179648
+;  [/child_0]
+[/message_txt]
+
+[btns_line]
+class = CBWnd
+font = msg_body
+wndrectwh = 190,350,280,1
+style = WL_TRANSPARENT
+id = 6
+[/btns_line]
+
+[goto]
+class = CBButton
+wndrectwh = 203,350,50,20
+textoffset = 0,-1
+font = msg_body
+style = 65553
+id = 10
+text = message_dlg;goto
+textcolor = 0,0,0,255
+texthigh = 255,255,255,255
+[/goto]
+
+[seal]
+class = CImgButton
+wndrectwh = 30,333,121,129
+id = 18
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+imagesize = 1,1
+image = Images/Screens/PlayWnd/Messages/seal.img
+[/seal]
+
+[/window]

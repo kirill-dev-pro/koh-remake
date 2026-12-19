@@ -1,0 +1,161 @@
+[window]
+class = CHolderWnd
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+wndrectwh = 0,0,1024,95
+font = toolbar
+backimage = images/screens/playwnd/Top toolbar world/back.rle
+
+[btn_ppower]
+class = CBButton
+wndrectwh = 14,19,25,24
+font = notices
+style = WL_TRANSPARENT|BL_DRAWSHADOW|BL_NOAUTOBACK
+shadowoffset = 1,1
+id = 1170
+[/btn_ppower]
+
+[power_pointer]
+class = CBButton
+wndrectwh = 121,29,15,14
+image = images/screens/playwnd/Top toolbar world/power_pointer.rle
+imagesize = 1,1
+stateorder = N
+style = WL_TRANSPARENT
+param = 121
+AddLineSpace = 15
+id = 1171
+[/power_pointer]
+
+[wnd_ppower]
+class = CBWnd
+wndrectwh = 44,20,166,24
+style = WL_TRANSPARENT
+helpid = kpower_bar
+id = 1172
+[/wnd_ppower]
+
+[view_title]
+class = CBButton
+wndrectwh = 392,0,240,16
+font = notices
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 253,233,150,60
+shadowoffset = 1,1
+id = 1120
+[/view_title]
+
+[txt_power]
+class = CBButton
+wndrectwh = 35,0,150,16
+font = notices
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 253,233,150,60
+shadowoffset = 1,1
+text = top_toolbar;txt_power
+[/txt_power]
+
+[txt_resources]
+class = CBButton
+wndrectwh = 841,0,150,16
+font = notices
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 253,233,150,60
+shadowoffset = 1,1
+text = top_toolbar;txt_resources
+[/txt_resources]
+
+[btn_piety]
+class = CBButton
+wndrectwh = 799,26,60,13
+;image = images/screens/playwnd/Top toolbar world/but_piety.rle
+;imagesize = 2,1
+;stateorder = NS
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+id = 1122
+[/btn_piety]
+
+[icon_piety]
+class = CBButton
+wndrectwh = 801,20,27,27
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+id = 1124
+[/icon_piety]
+
+[txt_piety]
+class = CBButton
+wndrectwh = 826,25,65,13
+font = notices
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+shadowoffset = 1,1
+textoffset = 0,-1
+id = 1117
+[/txt_piety]
+
+[btn_gold]
+class = CBButton
+wndrectwh = 906,17,120,28
+/image = images/screens/playwnd/Top toolbar world/but_money.rle
+/imagesize = 2,1
+/stateorder = NS
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+id = 1121
+[/btn_gold]
+
+[txt_gold]
+class = CBButton
+wndrectwh = 936,25,90,13
+font = notices
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+shadowoffset = 1,1
+textoffset = 0,-1
+id = 1116
+[/txt_gold]
+
+[btn_wood]
+class = CBButton
+wndrectwh = 854,26,60,13
+;image = images/screens/playwnd/Top toolbar world/but_money.rle
+;imagesize = 2,1
+;stateorder = NS
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+id = 1123
+[/btn_wood]
+
+[txt_wood]
+class = CBButton
+wndrectwh = 882,25,90,13
+font = notices
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+shadowoffset = 1,1
+textoffset = 0,-1
+id = 1115
+[/txt_gold]
+
+[kingdom_nobility]
+class = CEventIconHolderWnd
+wndrectwh = 244,23,600,74
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+item_width = 59
+item_height = 74
+item_dist = 1
+verical = 0
+left = 1
+animate = 0
+id = 1180
+[/kingdom_nobility]
+
+;/////////////////////////////////////////////
+; TMP!!! RESOURCES
+;/////////////////////////////////////////////
+
+[child_1]
+class = CBEdit
+wndrectwh = 100,57,570,22
+style = WL_TRANSPARENT|EL_NOBACK|WL_NOMOUSETARGET
+id = 1111
+[/child_1]
+
+[/window]

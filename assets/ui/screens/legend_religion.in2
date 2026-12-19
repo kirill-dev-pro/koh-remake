@@ -1,0 +1,149 @@
+[window]
+class = CHolderWnd
+style = WL_TRANSPARENT
+wndrectwh = 600,127,348,426
+font = toolbar
+lastchildid = 100
+
+[back]
+class = CBButton
+wndrectwh = 0,0,348,426
+id = 15000
+style = 144
+imagesize = 1,1
+image = Images/Screens/PlayWnd/PolitmapLEgendReligion/back.rle
+[/back]
+
+
+[close]
+class = CBButton
+wndrectwh = 302,397,26,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/close.rle
+imagesize = 3,1
+stateorder = NRS
+id = 1099
+helpid = ranking_close
+[/close]
+
+[religion_title]
+class = CBButton
+wndrectwh = 62,5,220,30
+id = 15009
+text = politicallegend;religion_title
+font = legendtitle
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 255,255,255,100
+shadowoffset = 1,1
+;textoffset = 0,-1
+[/religion_title]
+
+
+[religion_cat]
+class = CBButton
+wndrectwh = 66,55,260,30
+id = 15001
+text = politicallegend;religion_cat
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_cat]
+
+
+[religion_cat_ex]
+class = CBButton
+wndrectwh = 66,96,260,30
+id = 15002
+text = politicallegend;religion_cat_ex
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_cat_ex]
+
+[religion_ort]
+class = CBButton
+wndrectwh = 66,139,260,30
+id = 15003
+text = politicallegend;religion_ort
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_ort]
+
+[religion_ort_ind]
+class = CBButton
+wndrectwh = 66,181,260,30
+id = 15004
+text = politicallegend;religion_ort_ind
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_ort_ind]
+
+[religion_muslim]
+class = CBButton
+wndrectwh = 66,223,260,30
+id = 15005
+text = politicallegend;religion_muslim
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_muslim]
+
+[religion_pagan]
+class = CBButton
+wndrectwh = 66,264,260,30
+id = 15006
+text = politicallegend;religion_pagan
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_pagan]
+
+[religion_realm]
+class = CBButton
+wndrectwh = 67,305,260,60
+id = 15007
+text = politicallegend;religion_realm
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|BL_MULTILINE|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_realm]
+
+[religion_conversion]
+class = CBButton
+wndrectwh = 113,352,210,30
+id = 15008
+text = politicallegend;religion_conversion
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/religion_conversion]
+
+
+[/window]

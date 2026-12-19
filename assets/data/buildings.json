@@ -1,0 +1,2834 @@
+{
+ "_resource_letters": {
+  "g": "gold",
+  "f": "food",
+  "s": "workers",
+  "a": "piety",
+  "w": "books",
+  "m": "fame"
+ },
+ "buildings": [
+  {
+   "id": "town watch",
+   "name": "Дозорная башня",
+   "description": "В Дозорной башне помещаются городские стражники. Чем крупнее город, тем больше число стражников. Городские дружинники - умелые бойцы, готовые до последнего стоять на защите родного дома.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 100,
+    "gold": 300
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 10,
+   "_source": "Defs/economy/buildings.in2 [town watch]",
+   "allows": [
+    "coast guard"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "castle guard",
+    "varangian"
+   ]
+  },
+  {
+   "id": "granary",
+   "name": "Зернохранилище",
+   "description": "Зернохранилище увеличивает запасы провизии в городе. Больший запас провизии позволяет городу выдержать гораздо более долгую осаду.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 300
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "food": 1
+    }
+   },
+   "food_storage": 100,
+   "ui_group": 0,
+   "ui_index": 0,
+   "_source": "Defs/economy/buildings.in2 [granary]",
+   "allows": [
+    "bakery"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "inn",
+   "name": "Таверна",
+   "description": "Таверна предоставляет место для проживания путешественников и пришлых работников. Она также увеличивает число крепостных в провинции. Граждане проводят там время, распивая эль и распевая песни, что увеличивает общее довольство в городе.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 100,
+    "gold": 300
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "workers": 1
+    }
+   },
+   "happiness": 2,
+   "ui_group": 0,
+   "ui_index": 1,
+   "_source": "Defs/economy/buildings.in2 [inn]",
+   "allows": [
+    "hostel"
+   ],
+   "upgrades_to": [
+    "hostel"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "taxcollector's office",
+   "name": "Сборщик налогов",
+   "description": "Здесь собираются сборщики налогов, взимающие подати с ваших подданных.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 800
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "villages": {
+     "gold": 1
+    }
+   },
+   "happiness": -3,
+   "ui_group": 0,
+   "ui_index": 2,
+   "_source": "Defs/economy/buildings.in2 [taxcollector's office]",
+   "allows": [
+    "market"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "toolsmith",
+   "name": "Мастерская",
+   "description": "Мастерская обеспечивает город качественными орудиями труда. Она увеличивает число крепостных в провинции.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 500
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "workers": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 3,
+   "_source": "Defs/economy/buildings.in2 [toolsmith]",
+   "allows": [
+    "quarry",
+    "silver mine",
+    "brinepit mine",
+    "siege workshop",
+    "tannery",
+    "weaver",
+    "tackling maker",
+    "dyes workshop",
+    "cauldrons",
+    "catapults"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "fisherman",
+   "name": "Рыбная лавка",
+   "description": "Рыбная лавка улучшает снабжение города провизией.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 300
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "fish"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "coastal_villages": {
+     "food": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 8,
+   "_source": "Defs/economy/buildings.in2 [fisherman]",
+   "allows": [
+    "docks",
+    "pickler"
+   ],
+   "upgrades_to": [
+    "docks"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "hunters huts",
+   "name": "Охотничьи домики",
+   "description": "В Охотничьих домиках охотники свежуют и разделывают убитую дичь.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 300
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "game"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "hides",
+   "bonus": {
+    "town": {
+     "gold": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 9,
+   "_source": "Defs/economy/buildings.in2 [hunters huts]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "sheep farm",
+   "name": "Овцеферма",
+   "description": "На овцеферме живут пастухи, выпасающие и перегоняющие овец.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 800
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "pasture"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "farms": {
+     "food": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 10,
+   "_source": "Defs/economy/buildings.in2 [sheep farm]",
+   "allows": [
+    "parchment maker",
+    "spinnig-wheel"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "cattle farm",
+   "name": "Скотный двор",
+   "description": "Скотный двор поставляет скот, который можно использовать для дальнейшего упрочения экономики города.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 1000
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "pasture"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "meat",
+   "bonus": {
+    "town": {
+     "food": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 11,
+   "_source": "Defs/economy/buildings.in2 [cattle farm]",
+   "allows": [
+    "butcher",
+    "tannery"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "horse breed",
+   "name": "Конный завод",
+   "description": "Конный завод располагается в полях. Там разводят лошадей.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 1000
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "pasture"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "horses",
+   "bonus": {
+    "town": {
+     "workers": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 12,
+   "_source": "Defs/economy/buildings.in2 [horse breed]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "quarry",
+   "name": "Карьер",
+   "description": "В карьере ведется открытая добыча мрамора.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "toolsmith"
+   ],
+   "requires_feature": [
+    "marble deposits"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "villages": {
+     "workers": 1
+    }
+   },
+   "happiness": -5,
+   "ui_group": 0,
+   "ui_index": 4,
+   "_source": "Defs/economy/buildings.in2 [quarry]",
+   "allows": [
+    "sculptors guild",
+    "stonemason"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "silver mine",
+   "name": "Серебряная шахта",
+   "description": "В серебряной шахте добывают чистое серебро из руды, содержащей этот металл. Серебро - редкий товар; добыча серебра способствует росту экономического благосостояния города и увеличивает приток золота.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 400,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "toolsmith"
+   ],
+   "requires_feature": [
+    "silver deposits"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "silver",
+   "bonus": {
+    "town": {
+     "gold": 5
+    }
+   },
+   "happiness": -5,
+   "ui_group": 0,
+   "ui_index": 13,
+   "_source": "Defs/economy/buildings.in2 [silver mine]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "brinepit mine",
+   "name": "Солеварня",
+   "description": "На солеварне добывают соль. Соль имела в средневековом быте огромное значение: ее употребляли в пищу и применяли для консервирования продуктов.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 500
+   },
+   "requires_buildings": [
+    "toolsmith"
+   ],
+   "requires_feature": [
+    "sal"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "salt",
+   "bonus": {},
+   "food_storage": 100,
+   "ui_group": 0,
+   "ui_index": 14,
+   "_source": "Defs/economy/buildings.in2 [brinepit mine]",
+   "allows": [
+    "pickler",
+    "butcher"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "hemp field",
+   "name": "Льняное поле",
+   "description": "На льняном поле выращивают лен, который используется для изготовления полотна.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 2000
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "fertile soil"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 0,
+   "ui_index": 5,
+   "_source": "Defs/economy/buildings.in2 [hemp field]",
+   "allows": [
+    "weaver",
+    "tackling maker"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "vineyard",
+   "name": "Виноградники",
+   "description": "На Виноградниках выращивают драгоценные ягодные лозы.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 2000
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "fertile soil"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "farms": {
+     "food": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 6,
+   "_source": "Defs/economy/buildings.in2 [vineyard]",
+   "allows": [
+    "winery"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "hives",
+   "name": "Пасека",
+   "description": "На пасеке стоят ульи, которые поставляют мед и воск.",
+   "castle_level": 1,
+   "cost": {
+    "workers": 200,
+    "gold": 1000
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "fertile soil"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "honey",
+   "bonus": {},
+   "ui_group": 0,
+   "ui_index": 15,
+   "_source": "Defs/economy/buildings.in2 [hives]",
+   "allows": [
+    "wax maker"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "training grounds",
+   "name": "Казармы",
+   "description": "Казармы необходимы для того, чтобы тренировать отряды.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 200,
+    "gold": 500
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 0,
+   "_source": "Defs/economy/buildings.in2 [training grounds]",
+   "allows": [
+    "fletcher",
+    "swordsmith",
+    "spear master",
+    "armory",
+    "axes master",
+    "siege workshop"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "swordsman",
+    "archer",
+    "spearman",
+    "halberdier",
+    "cavalry",
+    "hobilar",
+    "crossbowman",
+    "longbowman",
+    "feudal knight",
+    "man at arms",
+    "templar",
+    "teutonic champion",
+    "boyar",
+    "cataphract",
+    "steppe horseman",
+    "viking",
+    "norman",
+    "horse archer",
+    "highlander",
+    "camel rider",
+    "saracen",
+    "janissary",
+    "desert archer",
+    "sipahi",
+    "desert cavalry",
+    "varangian",
+    "pronoi cavalry",
+    "cuman rider",
+    "jihad warrior"
+   ]
+  },
+  {
+   "id": "bakery",
+   "name": "Пекарня",
+   "description": "Пекарня помогает городу прокормить своих жителей. Наличие пекарни одновременно и увеличивает площади для хранения провизии, и улучшает снабжение припасами.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "granary"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "food": 1
+    },
+    "farms": {
+     "food": 1
+    }
+   },
+   "food_storage": 200,
+   "ui_group": 1,
+   "ui_index": 16,
+   "_source": "Defs/economy/buildings.in2 [bakery]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "fletcher",
+   "name": "Стрельбище",
+   "description": "Стрельбище необходимо для того, чтобы в городе можно было тренировать отряды стрелков.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 300,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "training grounds"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 1,
+   "_source": "Defs/economy/buildings.in2 [fletcher]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "archer",
+    "crossbowman",
+    "longbowman",
+    "steppe horseman",
+    "horse archer",
+    "janissary",
+    "desert archer",
+    "cuman rider"
+   ]
+  },
+  {
+   "id": "swordsmith",
+   "name": "Кузница",
+   "description": "Кузница необходима для того, чтобы вооружить воинов города мечами.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 300,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "training grounds"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 2,
+   "_source": "Defs/economy/buildings.in2 [swordsmith]",
+   "allows": [
+    "swords master"
+   ],
+   "upgrades_to": [
+    "swords master"
+   ],
+   "unlocks_units": [
+    "swordsman",
+    "cavalry",
+    "man at arms",
+    "steppe horseman",
+    "norman",
+    "highlander",
+    "camel rider",
+    "saracen",
+    "janissary",
+    "pronoi cavalry",
+    "cuman rider",
+    "jihad warrior"
+   ]
+  },
+  {
+   "id": "spear master",
+   "name": "Копейный цех",
+   "description": "Копейный цех необходим для того, чтобы в городе можно было тренировать отряды копейщиков.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 300,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "training grounds"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 3,
+   "_source": "Defs/economy/buildings.in2 [spear master]",
+   "allows": [
+    "halberd master"
+   ],
+   "upgrades_to": [
+    "halberd master"
+   ],
+   "unlocks_units": [
+    "spearman",
+    "hobilar",
+    "boyar",
+    "sipahi",
+    "desert cavalry"
+   ]
+  },
+  {
+   "id": "chain mail",
+   "name": "Цех кольчуг",
+   "description": "Цех кольчуг необходим для того, чтобы снабдить воинов города кольчугами.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 300,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "armory"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 4,
+   "_source": "Defs/economy/buildings.in2 [chain mail]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "man at arms",
+    "templar",
+    "boyar",
+    "norman",
+    "sipahi",
+    "varangian",
+    "cuman rider"
+   ]
+  },
+  {
+   "id": "armory",
+   "name": "Цех бронников",
+   "description": "Цех бронников необходим для того, чтобы у городских войск имелись доспехи.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 300,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "training grounds"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 5,
+   "_source": "Defs/economy/buildings.in2 [armory]",
+   "allows": [
+    "chain mail",
+    "scale armor",
+    "plate armor"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "hobilar",
+    "crossbowman",
+    "feudal knight",
+    "man at arms",
+    "templar",
+    "boyar",
+    "cataphract",
+    "camel rider",
+    "saracen",
+    "sipahi",
+    "desert cavalry",
+    "varangian",
+    "pronoi cavalry",
+    "cuman rider"
+   ]
+  },
+  {
+   "id": "axes master",
+   "name": "Кузница топоров",
+   "description": "Кузница топоров необходима для того, чтобы в городе можно было создать отряд воинов, вооруженных топорами.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 300,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "training grounds"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "workers": 1
+    }
+   },
+   "ui_group": 2,
+   "ui_index": 6,
+   "_source": "Defs/economy/buildings.in2 [axes master]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "viking",
+    "varangian"
+   ]
+  },
+  {
+   "id": "palisade",
+   "name": "Частокол",
+   "description": "Частокол - простейшее сооружение, обеспечивающее защиту жителей города от захватчиков. Без частокола неприятель врываются в город сразу же, что влечет за собой множество потерь.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 600,
+    "gold": 4000
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 11,
+   "_source": "Defs/economy/buildings.in2 [palisade]",
+   "allows": [
+    "stone wall"
+   ],
+   "upgrades_to": [
+    "stone wall"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "hostel",
+   "name": "Гостиница",
+   "description": "Гостиница предоставляет больше места для проживания путешественников и пришлых работников, тем самым увеличивая количество рабочей силы в провинции. Кроме того, горожане собираются там, чтобы выпить и хорошо провести время.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "inn"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "inn",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "villages": {
+     "workers": 2
+    }
+   },
+   "happiness": 3,
+   "_source": "Defs/economy/buildings.in2 [hostel]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "market",
+   "name": "Рынок",
+   "description": "Рынок предоставляет ремесленникам место для того, чтобы обменивать свои товары. Это увеличивает приток золота в город.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 400,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "taxcollector's office"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "gold": 1
+    },
+    "villages": {
+     "gold": 1
+    }
+   },
+   "ui_group": 1,
+   "ui_index": 10,
+   "_source": "Defs/economy/buildings.in2 [market]",
+   "allows": [
+    "merchant guild"
+   ],
+   "upgrades_to": [
+    "merchant guild"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "library",
+   "name": "Библиотека",
+   "description": "В Библиотеке трудятся образованные переписчики, преумножающие число книг в государстве.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 1500,
+    "gold": 5000
+   },
+   "requires_buildings": [
+    "parchment maker"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "books": 1
+    }
+   },
+   "ui_group": 1,
+   "ui_index": 11,
+   "_source": "Defs/economy/buildings.in2 [library]",
+   "allows": [
+    "university"
+   ],
+   "upgrades_to": [
+    "university"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "siege workshop",
+   "name": "Гильдия механиков",
+   "description": "Гильдия механиков необходима для постройки в городе осадных машин.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 200,
+    "gold": 500
+   },
+   "requires_buildings": [
+    "training grounds",
+    "toolsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 2,
+   "ui_index": 7,
+   "_source": "Defs/economy/buildings.in2 [siege workshop]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "church",
+   "name": "Церковь",
+   "description": "Церковь пробуждает в жителях благочестие. Она также повышает пошлину за обращение в вашу религию в данной местности.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 700,
+    "gold": 3000
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": [
+    "catholic",
+    "orthodox"
+   ],
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "books": 1
+    },
+    "monasteries": {
+     "piety": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 7,
+   "_source": "Defs/economy/buildings.in2 [church]",
+   "allows": [
+    "cathedral"
+   ],
+   "upgrades_to": [
+    "cathedral"
+   ],
+   "unlocks_units": [
+    "templar",
+    "teutonic champion"
+   ]
+  },
+  {
+   "id": "mosque",
+   "name": "Мечеть",
+   "description": "Мечеть увеличивает набожность верующих и увеличивает стоимость обращения провинции в другую веру.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": [
+    "muslim"
+   ],
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "books": 1
+    },
+    "monasteries": {
+     "piety": 1
+    }
+   },
+   "ui_group": 0,
+   "ui_index": 7,
+   "_source": "Defs/economy/buildings.in2 [mosque]",
+   "allows": [
+    "grand mosque"
+   ],
+   "upgrades_to": [
+    "grand mosque"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "docks",
+   "name": "Доки",
+   "description": "Доки позволяют небольшим торговым кораблям швартоваться в прибрежных деревушках, что повышает доход, получаемый с этих поселений. В результате улучшается и снабжение города провизией.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "fisherman"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "fisherman",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "coastal_villages": {
+     "gold": 1,
+     "food": 2
+    }
+   },
+   "_source": "Defs/economy/buildings.in2 [docks]",
+   "allows": [
+    "harbour"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "harbour",
+   "name": "Гавань",
+   "description": "Гавань позволяет бросать якорь большим кораблям. Это увеличивает приток золота в провинцию.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 800,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "docks"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "coastal_villages": {
+     "gold": 3
+    }
+   },
+   "ui_group": 1,
+   "ui_index": 15,
+   "_source": "Defs/economy/buildings.in2 [harbour]",
+   "allows": [
+    "admiralty"
+   ],
+   "upgrades_to": [
+    "admiralty"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "pickler",
+   "name": "Коптильня",
+   "description": "В Коптильне солят про запас свежую рыбу. Коптильня и увеличивает площади для хранения провизии, и улучшает снабжение припасами.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "fisherman",
+    "brinepit mine"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "coastal_villages": {
+     "food": 3
+    }
+   },
+   "food_storage": 100,
+   "ui_group": 1,
+   "ui_index": 14,
+   "_source": "Defs/economy/buildings.in2 [pickler]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "parchment maker",
+   "name": "Пергаментный цех",
+   "description": "В Пергаментном цехе из овечьей кожи изготавливают пергамент.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "sheep farm"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "parchment",
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 0,
+   "_source": "Defs/economy/buildings.in2 [parchment maker]",
+   "allows": [
+    "library",
+    "scribe"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "spinnig-wheel",
+   "name": "Прядильня",
+   "description": "В прядильне обрабатывают овечью шерсть, превращая ее в пряжу.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 1000
+   },
+   "requires_buildings": [
+    "sheep farm"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "wool",
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 1,
+   "_source": "Defs/economy/buildings.in2 [spinnig-wheel]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "butcher",
+   "name": "Лавка мясника",
+   "description": "Лавка мясника обеспечивает жителей города свежим мясом. Это позволит городу выстоять дольше, если он подвергнется осаде.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "brinepit mine",
+    "cattle farm"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "food": 1
+    },
+    "farms": {
+     "food": 2
+    }
+   },
+   "food_storage": 200,
+   "ui_group": 1,
+   "ui_index": 12,
+   "_source": "Defs/economy/buildings.in2 [butcher]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "tannery",
+   "name": "Дубильня",
+   "description": "В дубильне кожевник изготавливает кожу из шкур.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "cattle farm",
+    "toolsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "leather",
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 2,
+   "_source": "Defs/economy/buildings.in2 [tannery]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "sculptors guild",
+   "name": "Цех скульпторов",
+   "description": "В цехе скульпторов собираются ремесленники, чтобы трудиться и продавать статуи.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "quarry"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "statues",
+   "bonus": {},
+   "happiness": 2,
+   "ui_group": 1,
+   "ui_index": 3,
+   "_source": "Defs/economy/buildings.in2 [sculptors guild]",
+   "allows": [
+    "cathedral",
+    "grand mosque"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "stonemason",
+   "name": "Цех каменотесов",
+   "description": "В цехе каменотесов рабочие изготавливают колонны из мрамора.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "quarry"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "columns",
+   "bonus": {
+    "town": {
+     "workers": 1
+    }
+   },
+   "siege_defence": 10,
+   "ui_group": 1,
+   "ui_index": 4,
+   "_source": "Defs/economy/buildings.in2 [stonemason]",
+   "allows": [
+    "coast guard"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "weaver",
+   "name": "Гильдия ткачей",
+   "description": "В Гильдии ткачей работники ткут из льняной пряжи полотно.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "hemp field",
+    "toolsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "linen",
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 5,
+   "_source": "Defs/economy/buildings.in2 [weaver]",
+   "allows": [
+    "tailor"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "tackling maker",
+   "name": "Такелажная лавка",
+   "description": "В такелажной лавке изготавливаются и продаются корабельные снасти.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "hemp field",
+    "wax maker",
+    "toolsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "tackling",
+   "bonus": {
+    "coastal_villages": {
+     "gold": 2
+    }
+   },
+   "ui_group": 1,
+   "ui_index": 6,
+   "_source": "Defs/economy/buildings.in2 [tackling maker]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "dyes workshop",
+   "name": "Красильня",
+   "description": "В красильне обрабатываются минералы и изготавливаются краски.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "toolsmith"
+   ],
+   "requires_feature": [
+    "minerals"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "dyes",
+   "bonus": {},
+   "ui_group": 0,
+   "ui_index": 16,
+   "_source": "Defs/economy/buildings.in2 [dyes workshop]",
+   "allows": [
+    "tailor",
+    "cathedral",
+    "grand mosque"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "ink maker",
+   "name": "Чернильный цех",
+   "description": "В Чернильном цехе изготавливаются чернила.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [],
+   "requires_feature": [
+    "minerals"
+   ],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "ink",
+   "bonus": {},
+   "ui_group": 0,
+   "ui_index": 17,
+   "_source": "Defs/economy/buildings.in2 [ink maker]",
+   "allows": [
+    "scribe"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "winery",
+   "name": "Винодельня",
+   "description": "На Винодельне выжимают сок из виноградных гроздьев и делают вино.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "vineyard"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "wine",
+   "bonus": {},
+   "happiness": 5,
+   "ui_group": 1,
+   "ui_index": 7,
+   "_source": "Defs/economy/buildings.in2 [winery]",
+   "allows": [
+    "merchant guild"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "wax maker",
+   "name": "Воскобойня",
+   "description": "На воскобойне обрабатывают для дальнейшего применения пчелиный воск.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [
+    "hives"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "wax",
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 8,
+   "_source": "Defs/economy/buildings.in2 [wax maker]",
+   "allows": [
+    "tackling maker",
+    "cathedral",
+    "grand mosque"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "stable",
+   "name": "Конюшня",
+   "description": "Конюшня необходима для того, чтобы в городе можно было тренировать кавалерийские отряды.",
+   "castle_level": 2,
+   "cost": {
+    "workers": 500,
+    "gold": 2000
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "workers": 2
+    }
+   },
+   "ui_group": 2,
+   "ui_index": 17,
+   "_source": "Defs/economy/buildings.in2 [stable]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "cavalry",
+    "hobilar",
+    "boyar",
+    "cataphract",
+    "steppe horseman",
+    "horse archer",
+    "desert cavalry",
+    "pronoi cavalry",
+    "cuman rider"
+   ]
+  },
+  {
+   "id": "swords master",
+   "name": "Цех оружейников",
+   "description": "В цехе оружейников умелые кузнецы изготавливают мечи превосходного качества, которыми можно достойно вооружить лучших бойцов города.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 500,
+    "gold": 4000
+   },
+   "requires_buildings": [
+    "swordsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "swordsmith",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 5,
+   "_source": "Defs/economy/buildings.in2 [swords master]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "feudal knight",
+    "templar",
+    "teutonic champion",
+    "cataphract"
+   ]
+  },
+  {
+   "id": "halberd master",
+   "name": "Кузница алебард",
+   "description": "Кузница алебард требуется для того, чтобы в городе можно было создать отряд воинов, вооруженных алебардами.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 500,
+    "gold": 4000
+   },
+   "requires_buildings": [
+    "spear master"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "spear master",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 5,
+   "_source": "Defs/economy/buildings.in2 [halberd master]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "halberdier"
+   ]
+  },
+  {
+   "id": "scale armor",
+   "name": "Цех панцирей",
+   "description": "Цех панцирей необходим для того, чтобы снабдить воинов города прочными чешуйчатыми панцирями.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "armory"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 5,
+   "ui_group": 2,
+   "ui_index": 8,
+   "_source": "Defs/economy/buildings.in2 [scale armor]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "cataphract",
+    "pronoi cavalry"
+   ]
+  },
+  {
+   "id": "plate armor",
+   "name": "Мастерская лат",
+   "description": "В мастерской лат выделывают высококлассные доспехи. Это здание необходимо для того, чтобы снабдить отборное городское войско прочными латами.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 500,
+    "gold": 4000
+   },
+   "requires_buildings": [
+    "armory"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 5,
+   "ui_group": 2,
+   "ui_index": 9,
+   "_source": "Defs/economy/buildings.in2 [plate armor]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": [
+    "feudal knight",
+    "teutonic champion"
+   ]
+  },
+  {
+   "id": "stone wall",
+   "name": "Каменная стена",
+   "description": "Каменная стена заставляет осаждающих город врагов терпеть сравнительно большие потери.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1500,
+    "gold": 4000
+   },
+   "requires_buildings": [
+    "palisade"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "palisade",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 10,
+   "ui_group": 2,
+   "_source": "Defs/economy/buildings.in2 [stone wall]",
+   "allows": [
+    "corner towers",
+    "ballista towers",
+    "gate towers",
+    "wall platforms",
+    "bulwark"
+   ],
+   "upgrades_to": [
+    "bulwark"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "corner towers",
+   "name": "Угловые башни",
+   "description": "Угловые башни усиливают городские укрепления и увеличивают ущерб, наносимый осаждающим. Во время штурмов они также являют собой отличные тактические позиции для лучников.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1200,
+    "gold": 5000
+   },
+   "requires_buildings": [
+    "stone wall"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_attrition": 700,
+   "ui_group": 2,
+   "ui_index": 12,
+   "_source": "Defs/economy/buildings.in2 [corner towers]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "ballista towers",
+   "name": "Башни для баллист",
+   "description": "Башни для баллист оборудованы баллистами. Во время осад и штурмов они автоматически начинают стрелять по противникам.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1200,
+    "gold": 5000
+   },
+   "requires_buildings": [
+    "stone wall"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_attrition": 1000,
+   "ui_group": 2,
+   "ui_index": 13,
+   "_source": "Defs/economy/buildings.in2 [ballista towers]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "gate towers",
+   "name": "Надвратные башни",
+   "description": "Надвратные башни укрепляют ворота города. Ворота, защищенные надвратными башнями, протаранить гораздо труднее. Они также обеспечивают дерущихся на стенах стрелков тактически выгодной позицией для обстрела нападающих.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1500,
+    "gold": 5000
+   },
+   "requires_buildings": [
+    "stone wall"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_attrition": 500,
+   "ui_group": 2,
+   "ui_index": 14,
+   "_source": "Defs/economy/buildings.in2 [gate towers]",
+   "allows": [
+    "cauldrons"
+   ],
+   "upgrades_to": [
+    "cauldrons"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "wall platforms",
+   "name": "Круглые башни",
+   "description": "Круглые башни выдаются из стены только наполовину. Они позволяют разместить дополнительные отряды. Эти башни увеличивают урон, наносимый при осаде вражеской армии.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1200,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "stone wall"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 5,
+   "ui_group": 2,
+   "ui_index": 15,
+   "_source": "Defs/economy/buildings.in2 [wall platforms]",
+   "allows": [
+    "catapults"
+   ],
+   "upgrades_to": [
+    "catapults"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "trench",
+   "name": "Ров",
+   "description": "Ров, наполненный водой, окружает цитадель; через него можно перейти только по подъемному мосту. Ров - самое надежное укрепление. Во время осад он делает город почти неуязвимым.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1000,
+    "gold": 3000
+   },
+   "requires_buildings": [],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 20,
+   "ui_group": 2,
+   "ui_index": 16,
+   "_source": "Defs/economy/buildings.in2 [trench]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "admiralty",
+   "name": "Адмиралтейство",
+   "description": "Адмиралтейство позволяет ввозить в селение на побережье иноземные товары.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 1500,
+    "gold": 4000
+   },
+   "requires_buildings": [
+    "harbour"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "harbour",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "coastal_villages": {
+     "gold": 5
+    }
+   },
+   "ui_group": 1,
+   "_source": "Defs/economy/buildings.in2 [admiralty]",
+   "allows": [
+    "coast guard"
+   ],
+   "upgrades_to": [
+    "coast guard"
+   ],
+   "unlocks_units": []
+  },
+  {
+   "id": "tailor",
+   "name": "Портной",
+   "description": "Портной шьет для жителей красивую одежду.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 500,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "weaver",
+    "dyes workshop"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": "clothes",
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 9,
+   "_source": "Defs/economy/buildings.in2 [tailor]",
+   "allows": [
+    "merchant guild"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "scribe",
+   "name": "Палата книжников",
+   "description": "В палате книжников собираются наиболее талантливые и честолюбивые представители духовенства.",
+   "castle_level": 3,
+   "cost": {
+    "workers": 800,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "ink maker",
+    "parchment maker"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": null,
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "ui_group": 1,
+   "ui_index": 13,
+   "_source": "Defs/economy/buildings.in2 [scribe]",
+   "allows": [
+    "university"
+   ],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "bulwark",
+   "name": "Вал",
+   "description": "Вал - массивная насыпь, окружающая город. При наличии вала врагу требуется больше времени на то, чтобы взять город штурмом. Он также уменьшает ущерб, наносимый защитникам города.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 3000,
+    "gold": 8000
+   },
+   "requires_buildings": [
+    "stone wall"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "stone wall",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 20,
+   "_source": "Defs/economy/buildings.in2 [bulwark]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "merchant guild",
+   "name": "Гильдия купцов",
+   "description": "Гильдия купцов позволяет богатейшим торговцам города создавать собственные регламенты, увеличивающие их доходы. Это повышает приток золота в город.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 3000,
+    "gold": 8000
+   },
+   "requires_buildings": [
+    "market",
+    "tailor",
+    "winery"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "market",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "gold": 10
+    },
+    "all_rural_areas": {
+     "gold": 3
+    }
+   },
+   "_source": "Defs/economy/buildings.in2 [merchant guild]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "cauldrons",
+   "name": "Котлы",
+   "description": "Котлы устанавливаются над воротами. Во время осад они наносят огромный ущерб тем, кто пытается выломать ворота города.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 1000,
+    "gold": 3000
+   },
+   "requires_buildings": [
+    "gate towers",
+    "toolsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "gate towers",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_defence": 5,
+   "_source": "Defs/economy/buildings.in2 [cauldrons]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "catapults",
+   "name": "Катапульты",
+   "description": "Катапульты размещаются на бастионах. Они увеличивают ущерб, приносимый армии противника во время осады. Катапульты наносят сокрушительные удары, а во время приступов начинают стрелять автоматически.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 1000,
+    "gold": 8000
+   },
+   "requires_buildings": [
+    "wall platforms",
+    "toolsmith"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "wall platforms",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {},
+   "siege_attrition": 2000,
+   "_source": "Defs/economy/buildings.in2 [catapults]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "university",
+   "name": "Университет",
+   "description": "Университет позволяет талантливым и честолюбивым авторам создавать в городе гораздо больше книг.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 2000,
+    "gold": 8000
+   },
+   "requires_buildings": [
+    "library",
+    "scribe"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "library",
+   "religion": null,
+   "produces_good": "books",
+   "bonus": {
+    "town": {
+     "books": 1
+    },
+    "monasteries": {
+     "books": 3
+    }
+   },
+   "_source": "Defs/economy/buildings.in2 [university]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "cathedral",
+   "name": "Собор",
+   "description": "Собор пробуждает в жителях вашей провинции больше благочестия, чем простая церковь. Православным христианам собор также необходим для того, чтобы провозгласить независимость своей церкви.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 3000,
+    "gold": 8000
+   },
+   "requires_buildings": [
+    "church",
+    "wax maker",
+    "dyes workshop",
+    "sculptors guild"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "church",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "piety": 2
+    },
+    "monasteries": {
+     "piety": 3,
+     "gold": 3
+    }
+   },
+   "happiness": 10,
+   "siege_defence": 20,
+   "_source": "Defs/economy/buildings.in2 [cathedral]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "coast guard",
+   "name": "Береговая охрана",
+   "description": "Береговая охрана следит за тем, не появится ли в прибрежных водах вражеский флот, и предотвращает попытки неприятеля высадиться.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 2000,
+    "gold": 5000
+   },
+   "requires_buildings": [
+    "admiralty",
+    "town watch",
+    "stonemason"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "admiralty",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "coastal_villages": {
+     "gold": 5
+    }
+   },
+   "_source": "Defs/economy/buildings.in2 [coast guard]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  },
+  {
+   "id": "grand mosque",
+   "name": "Великая мечеть",
+   "description": "Великая мечеть увеличивает набожность верующих и увеличивает стоимость обращения провинции в другую веру.",
+   "castle_level": 4,
+   "cost": {
+    "workers": 3000,
+    "gold": 8000
+   },
+   "requires_buildings": [
+    "mosque",
+    "wax maker",
+    "dyes workshop",
+    "sculptors guild"
+   ],
+   "requires_feature": [],
+   "requires_good": [],
+   "requires_unknown": [],
+   "upgrade_of": "mosque",
+   "religion": null,
+   "produces_good": null,
+   "bonus": {
+    "town": {
+     "piety": 2
+    },
+    "monasteries": {
+     "piety": 3,
+     "gold": 3
+    }
+   },
+   "happiness": 10,
+   "siege_defence": 20,
+   "_source": "Defs/economy/buildings.in2 [grand mosque]",
+   "allows": [],
+   "upgrades_to": [],
+   "unlocks_units": []
+  }
+ ],
+ "town_levels": [
+  {
+   "id": "town1",
+   "name": null,
+   "castle_level": 1,
+   "cost": {
+    "food": 50,
+    "gold": 300
+   },
+   "requires": null,
+   "town_bonus": {
+    "food": 1,
+    "piety": 1,
+    "workers": 1,
+    "gold": 1
+   },
+   "food_storage": 100,
+   "_source": "Defs/economy/townlevels.in2 [town1]"
+  },
+  {
+   "id": "town2",
+   "name": null,
+   "castle_level": 1,
+   "cost": {
+    "food": 100,
+    "gold": 500
+   },
+   "requires": "town1",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town2]"
+  },
+  {
+   "id": "town3",
+   "name": null,
+   "castle_level": 1,
+   "cost": {
+    "food": 100,
+    "gold": 700
+   },
+   "requires": "town2",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town3]"
+  },
+  {
+   "id": "town4",
+   "name": null,
+   "castle_level": 2,
+   "cost": {
+    "food": 100,
+    "gold": 1000
+   },
+   "requires": "town3",
+   "town_bonus": {
+    "gold": 1
+   },
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town4]"
+  },
+  {
+   "id": "town5",
+   "name": null,
+   "castle_level": 2,
+   "cost": {
+    "food": 100,
+    "gold": 1200
+   },
+   "requires": "town4",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town5]"
+  },
+  {
+   "id": "town6",
+   "name": null,
+   "castle_level": 2,
+   "cost": {
+    "food": 100,
+    "gold": 1400
+   },
+   "requires": "town5",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town6]"
+  },
+  {
+   "id": "town7",
+   "name": null,
+   "castle_level": 3,
+   "cost": {
+    "food": 200,
+    "gold": 2000
+   },
+   "requires": "town6",
+   "town_bonus": {
+    "gold": 1
+   },
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town7]"
+  },
+  {
+   "id": "town8",
+   "name": null,
+   "castle_level": 3,
+   "cost": {
+    "food": 200,
+    "gold": 2200
+   },
+   "requires": "town7",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town8]"
+  },
+  {
+   "id": "town9",
+   "name": null,
+   "castle_level": 3,
+   "cost": {
+    "food": 200,
+    "gold": 2400
+   },
+   "requires": "town8",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town9]"
+  },
+  {
+   "id": "town10",
+   "name": null,
+   "castle_level": 4,
+   "cost": {
+    "food": 400,
+    "gold": 3000
+   },
+   "requires": "town9",
+   "town_bonus": {
+    "gold": 1
+   },
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town10]"
+  },
+  {
+   "id": "town11",
+   "name": null,
+   "castle_level": 4,
+   "cost": {
+    "food": 400,
+    "gold": 3500
+   },
+   "requires": "town10",
+   "town_bonus": {},
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town11]"
+  },
+  {
+   "id": "town12",
+   "name": null,
+   "castle_level": 4,
+   "cost": {
+    "food": 400,
+    "gold": 4000
+   },
+   "requires": "town11",
+   "town_bonus": {
+    "gold": 2,
+    "food": 2,
+    "piety": 2
+   },
+   "food_storage": null,
+   "_source": "Defs/economy/townlevels.in2 [town12]"
+  }
+ ],
+ "town_templates": {
+  "misery": {
+   "weight": "200",
+   "structures": "0",
+   "add": ""
+  },
+  "small poor": {
+   "iweight": "400",
+   "structures": "2",
+   "add": ""
+  },
+  "small good": {
+   "weight": "400",
+   "structures": "3",
+   "add": "town watch"
+  },
+  "medium": {
+   "weight": "100",
+   "structures": "3",
+   "add": "pallisade, training grounds, town watch"
+  },
+  "rome": {
+   "weight": "0",
+   "structures": "8,9,10",
+   "add": "bulwark, gate towers, drum towers, town watch, training grounds, swordsmith, church, tax office"
+  },
+  "thrace": {
+   "weight": "0",
+   "structures": "10,11,12",
+   "add": "bulwark, gate towers, ballista towers, town watch, training grounds, swordsmith, church, tax office"
+  },
+  "paris": {
+   "weight": "0",
+   "template": "medium"
+  },
+  "orlean": {
+   "weight": "0",
+   "template": "medium"
+  },
+  "anglia": {
+   "weight": "0",
+   "template": "small good, medium, medium"
+  },
+  "venice": {
+   "weight": "0",
+   "template": "small good, medium, medium",
+   "add": "market"
+  },
+  "genoa": {
+   "weight": "0",
+   "template": "small good, medium, medium",
+   "add": "market"
+  },
+  "nassau": {
+   "weight": "0",
+   "template": "medium, medium, small good"
+  },
+  "pfalz": {
+   "weight": "0",
+   "template": "medium, medium, small good"
+  },
+  "wurtemberg": {
+   "weight": "0",
+   "template": "small good, small good, medium"
+  },
+  "alexandria": {
+   "weight": "0",
+   "structures": "6,7,8",
+   "add": "stone wall, gate towers, town watch, training grounds, swordsmith, market, tax office"
+  },
+  "palestina": {
+   "weight": "0",
+   "template": "small good, small good, medium",
+   "add": "church, town watch, stone wall, market"
+  }
+ },
+ "town_templates_source": "Defs/economy/town templates.ini",
+ "ai_build_lists": {
+  "army": {
+   "level1": [
+    "training grounds"
+   ],
+   "level2": [
+    "swordsmith",
+    "fletcher",
+    "spear master"
+   ],
+   "level3": [
+    "chain mail",
+    "siege workshop",
+    "axes master"
+   ],
+   "level4": [
+    "stable",
+    "swords master",
+    "halberd master"
+   ],
+   "level5": [
+    "plate armor",
+    "scale armor"
+   ]
+  },
+  "fortifications": {
+   "level1": [
+    "town watch"
+   ],
+   "level2": [
+    "palisade",
+    "stone wall",
+    "gate towers",
+    "corner towers",
+    "wall platforms",
+    "trench"
+   ],
+   "level3": [
+    "bulwark",
+    "ballista towers",
+    "catapults",
+    "cauldrons"
+   ]
+  },
+  "development": {
+   "level1": [
+    "inn",
+    "quarry",
+    "taxcollector's office",
+    "hunters huts",
+    "sheep farm",
+    "silver mine",
+    "vineyard"
+   ]
+  }
+ },
+ "ai_build_lists_source": "Defs/economy/ai_build.in2",
+ "legacy_manufactures_tm_in2": [
+  {
+   "id": "smelther",
+   "requires": [
+    "iron ore"
+   ],
+   "produces": "iron"
+  },
+  {
+   "id": "quarry",
+   "requires": [
+    "marble deposits"
+   ],
+   "produces": "marble"
+  },
+  {
+   "id": "silver mine",
+   "requires": [
+    "silver deposits"
+   ],
+   "produces": "silver"
+  },
+  {
+   "id": "vineyard",
+   "requires": [
+    "fertile soil"
+   ],
+   "produces": "grape"
+  },
+  {
+   "id": "hives",
+   "requires": [
+    "fertile soil"
+   ],
+   "produces": "honey"
+  },
+  {
+   "id": "hemp field",
+   "requires": [
+    "fertile soil"
+   ],
+   "produces": "linen"
+  },
+  {
+   "id": "cattle farm",
+   "requires": [
+    "pasture"
+   ],
+   "produces": "cattle"
+  },
+  {
+   "id": "sheep farm",
+   "requires": [
+    "pasture"
+   ],
+   "produces": "wool"
+  },
+  {
+   "id": "horse breed",
+   "requires": [
+    "pasture"
+   ],
+   "produces": "horses"
+  },
+  {
+   "id": "ink maker",
+   "requires": [
+    "minerals"
+   ],
+   "produces": "ink"
+  },
+  {
+   "id": "pottery maker",
+   "requires": [
+    "clay"
+   ],
+   "produces": "pottery"
+  },
+  {
+   "id": "glazier",
+   "requires": [
+    "minerals"
+   ],
+   "produces": "glass"
+  },
+  {
+   "id": "dyes workshop",
+   "requires": [
+    "minerals"
+   ],
+   "produces": "paints"
+  },
+  {
+   "id": "brinepit",
+   "requires": [
+    "sal"
+   ],
+   "produces": "salt"
+  },
+  {
+   "id": "fisherman huts",
+   "requires": [
+    "fish"
+   ],
+   "produces": "fresh fish"
+  },
+  {
+   "id": "hunters huts",
+   "requires": [
+    "game"
+   ],
+   "produces": "hides"
+  },
+  {
+   "id": "bedouin camp",
+   "requires": [
+    "oasis"
+   ],
+   "produces": "camels"
+  },
+  {
+   "id": "toolsmith",
+   "requires": [
+    "iron"
+   ],
+   "produces": "tools"
+  },
+  {
+   "id": "swordsmith",
+   "requires": [
+    "iron"
+   ],
+   "produces": "swords"
+  },
+  {
+   "id": "shields master",
+   "requires": [
+    "iron"
+   ],
+   "produces": "shields"
+  },
+  {
+   "id": "plate armor workshop",
+   "requires": [
+    "iron"
+   ],
+   "produces": "plate armor"
+  },
+  {
+   "id": "spear master",
+   "requires": [
+    "iron"
+   ],
+   "produces": "spears"
+  },
+  {
+   "id": "axes master",
+   "requires": [
+    "iron"
+   ],
+   "produces": "axes"
+  },
+  {
+   "id": "flethcher",
+   "requires": [
+    "iron"
+   ],
+   "produces": "arrows"
+  },
+  {
+   "id": "chain mail workshop",
+   "requires": [
+    "iron"
+   ],
+   "produces": "chain mail"
+  },
+  {
+   "id": "scale armor workshop",
+   "requires": [
+    "iron"
+   ],
+   "produces": "scale armor"
+  },
+  {
+   "id": "rope workshop",
+   "requires": [
+    "linen",
+    "tools"
+   ],
+   "produces": "ropes"
+  },
+  {
+   "id": "weaver",
+   "requires": [
+    "linen",
+    "wax"
+   ],
+   "produces": "canvas"
+  },
+  {
+   "id": "butcher",
+   "requires": [
+    "cattle",
+    "tools",
+    "salt"
+   ],
+   "produces": "meat"
+  },
+  {
+   "id": "pickler",
+   "requires": [
+    "fresh fish",
+    "salt"
+   ],
+   "produces": "salted fish"
+  },
+  {
+   "id": "stone mason",
+   "requires": [
+    "marble"
+   ],
+   "produces": "columns"
+  },
+  {
+   "id": "scluptors guild",
+   "requires": [
+    "marble"
+   ],
+   "produces": "statues"
+  },
+  {
+   "id": "frameworks",
+   "requires": [
+    "silver"
+   ],
+   "produces": "frames"
+  },
+  {
+   "id": "winery",
+   "requires": [
+    "grape",
+    "glass"
+   ],
+   "produces": "wine"
+  },
+  {
+   "id": "wax workshop",
+   "requires": [
+    "honey",
+    "pottery"
+   ],
+   "produces": "wax"
+  },
+  {
+   "id": "tannery",
+   "requires": [
+    "hides",
+    "tools"
+   ],
+   "produces": "leather"
+  },
+  {
+   "id": "parchmentworks",
+   "requires": [
+    "cattle",
+    "tools",
+    "wax"
+   ],
+   "produces": "parchment"
+  },
+  {
+   "id": "tailor",
+   "requires": [
+    "wool",
+    "tools"
+   ],
+   "produces": "clothes"
+  },
+  {
+   "id": "painters guild",
+   "requires": [
+    "canvas",
+    "paints",
+    "frames"
+   ],
+   "produces": "icons"
+  },
+  {
+   "id": "candleworks",
+   "requires": [
+    "wax",
+    "linen",
+    "pottery"
+   ],
+   "produces": "candles"
+  },
+  {
+   "id": "cobbler",
+   "requires": [
+    "leather",
+    "wax",
+    "tools"
+   ],
+   "produces": "booths"
+  },
+  {
+   "id": "scribe",
+   "requires": [
+    "parchment",
+    "ink",
+    "paints"
+   ],
+   "produces": "books"
+  },
+  {
+   "id": "jeweler",
+   "requires": [
+    "silver"
+   ],
+   "produces": "Jewelry"
+  }
+ ],
+ "balance_copy": null
+}

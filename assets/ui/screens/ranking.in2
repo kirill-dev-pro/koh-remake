@@ -1,0 +1,135 @@
+[window]
+class = CRankingDlg
+style = WL_TRANSPARENT
+wndrectwh = 281,154,460,376
+font = mainwnd
+backimage = Images/Screens/PlayWnd/Ranking/back.rle
+
+rows_cnt = 7
+first_dx = 41
+first_dy = 69
+space = 0
+refreshtime = 1000
+
+[title]
+class = CBButton
+wndrectwh = 144,9,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 228,228,228,80
+shadowoffset = 1,1
+font = old_eng_12
+text = rankingdlg;title
+[/title]
+
+[sub_title]
+class = CBButton 
+wndrectwh = 73,37,350,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 245,245,228,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+font = mon_cor_14
+id = 11
+[/sub_title]
+
+[power]
+class = CBButton
+wndrectwh = 3,45,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_power.rle
+imagesize = 3,2
+stateorder = NRS
+id = 1
+helpid = ranking_by_power
+[/power]
+
+[territory]
+class = CBButton
+wndrectwh = 3,103,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_territory.rle
+imagesize = 3,2
+stateorder = NRS
+id = 2
+helpid = ranking_by_territory
+[/territory]
+
+[milstrenght]
+class = CBButton
+wndrectwh = 3,140,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_military.rle
+imagesize = 3,2
+stateorder = NRS
+id = 3
+helpid = ranking_by_milstrenght
+[/milstrenght]
+
+[wealth]
+class = CBButton
+wndrectwh = 3,177,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_wealth.rle
+imagesize = 3,2
+stateorder = NRS
+id = 4
+helpid = ranking_by_wealth
+[/wealth]
+
+[trade]
+class = CBButton
+wndrectwh = 3,214,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_trade.rle
+imagesize = 3,2
+stateorder = NRS
+id = 5
+helpid = ranking_by_trade
+[/trade]
+
+[respect]
+class = CBButton
+wndrectwh = 3,251,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_respect.rle
+imagesize = 3,2
+stateorder = NRS
+id = 6
+helpid = ranking_by_respect
+[/respect]
+
+[hate]
+class = CBButton
+wndrectwh = 3,288,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_hate.rle
+imagesize = 3,2
+stateorder = NRS
+id = 7
+helpid = ranking_by_hate
+[/hate]
+
+[happiness]
+class = CBButton
+wndrectwh = 3,325,37,37
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/filt_happiness.rle
+imagesize = 3,2
+stateorder = NRS
+id = 8
+helpid = ranking_by_happiness
+[/happiness]
+
+[close]
+class = CBButton
+wndrectwh = 414,346,26,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/close.rle
+imagesize = 3,1
+stateorder = NRS
+id = 10
+helpid = ranking_close
+[/close]
+
+[/window]

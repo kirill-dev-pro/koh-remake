@@ -1,0 +1,328 @@
+[window]
+class = CHappinessHolder
+wndrectwh = 0,51,250,588
+style = 16
+font = toolbar
+backimage = Images/Screens/PlayWnd/Happiness/back.rle
+titlefont = knights_title        
+
+Hapdx = 0
+Hapdy = 0
+Haprows = 16
+Hapcols = 1
+
+DescFont = happy_1
+DescFontB = happy_2
+
+clrNormal =  255,255,255,255
+clrNormalB =  0,0,0,255
+clrRed = 235,45,60,255
+clrGreen = 160,195,70,255
+clrGray = 180,180,180,255
+
+;icons
+dynasty = Images/Screens/PlayWnd/Happiness/ico_dynasty.rle
+kingdom = Images/Screens/PlayWnd/Happiness/ico_kingdom.rle
+rebels  = Images/Screens/PlayWnd/Happiness/ico_rebels.rle
+religion_od = Images/Screens/PlayWnd/Happiness/ico_religion_od.rle
+religion_oi = Images/Screens/PlayWnd/Happiness/ico_religion_oi.rle
+religion_c = Images/Screens/PlayWnd/Happiness/ico_religion_c.rle
+religion_ce = Images/Screens/PlayWnd/Happiness/ico_religion_ce.rle
+religion_m = Images/Screens/PlayWnd/Happiness/ico_religion_m.rle
+religion_p = Images/Screens/PlayWnd/Happiness/ico_religion_p.rle
+taxes = Images/Screens/PlayWnd/Happiness/ico_taxes.rle
+towns = Images/Screens/PlayWnd/Happiness/ico_townimp.rle
+wars  = Images/Screens/PlayWnd/Happiness/ico_wars.rle
+
+
+lastchildid = 70
+
+[title]
+  class = CBButton
+  wndrectwh = 0,12,250,30
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+  textcolor = 0,0,0,255
+  font = proposal
+  textoffset = -1,-1
+  textcolor = 0,0,0,255
+  shadowcolor = 180,180,180,80
+  shadowoffset = 1,1
+  
+  id = 1000
+[/title]
+
+[revoltriskperc]
+  class = CBButton
+  wndrectwh = 180,53,45,30
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  textcolor = 255,255,255,255
+  font = happy_1
+  textoffset = -1,-1
+  shadowcolor = 0,0,0,255
+  shadowoffset = 1,1
+  id = 3000
+[/revoltriskperc]
+
+[revoltriskcaption]
+  class = CBButton
+  wndrectwh = 23,51,220,30
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+  textcolor = 255,255,255,255
+  font = happy_1
+  textoffset = 0,-1
+  text = happiness;rrcaption
+  shadowcolor = 0,0,0,255
+  shadowoffset = 1,1
+ 
+  id = 2000
+[/revoltriskcaption]
+
+[revoltrisk]
+  class = CBListBox
+  font = msg_body
+  textcolor = 59,54,24,255
+  textdisabled = 59,54,24,255
+  backcolor = 0,0,0,0
+  wndrectwh = 5,90,250,360
+  style = WL_TRANSPARENT
+  id = 8000
+[/revoltrisk]
+
+;Scroll
+[revoltrisk_up]
+  class = CBButton
+  wndrectwh = 108,464,23,22
+  textcolor = 61,46,25,255
+  textoffset = -2,-1
+  font = dipl_btns
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  id = 63
+  imagesize=1,1
+  image=Images/Screens/PlayWnd/Dipl/audience/arrow_up.rle
+[/revoltrisk_up]
+
+;Scroll
+[revoltrisk_down]
+  class = CBButton
+  wndrectwh = 125,464,23,22
+  textcolor = 61,46,25,255
+  textoffset = -2,-1
+  font = dipl_btns
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  id = 64
+  imagesize=1,1
+  image=Images/Screens/PlayWnd/Dipl/audience/arrow_down.rle
+[/revoltrisk_down]
+
+
+[revolrisk_parent]
+  class = CHappinessImgHolder
+  wndrectwh = 24,23,240,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|WL_HIDDEN
+  id = 9000
+  smallicon = 0
+  slots = 5
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;Factor text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,240,40
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+    textoffset = 46,-1
+    font = rebels
+    id = 10000
+    shadowcolor = 0,0,0,255
+    shadowoffset = 1,1
+    
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 165,0,29,40
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+    textoffset = -2,-1
+    font = rebels
+    id = 10001
+    shadowcolor = 0,0,0,255
+    shadowoffset = 1,1
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 200,8,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = happy_1
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+  ;icon front
+  [child_3]
+    class = CBButton
+    wndrectwh = 8,4,42,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = happy_1
+    id = 10003
+  [/child_3]
+
+  ;spearator
+  [child_4]
+    class = CBButton
+    wndrectwh = 10,35,240,5
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = happy_1
+    id = 10004
+    imagesize = 1,1
+    image = Images/Screens/PlayWnd/Happiness/separator.rle
+  [/child_4]
+
+[/revolrisk_parent]
+
+[revolrisk_child]
+  class = CHappinessImgHolder
+  wndrectwh = 30,55,240,20
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  id = 10000
+  smallicon = 1
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;Factor text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,220,20
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+    textoffset = 41,-1
+    font = rebels
+    textcolor = 255,200,55,255
+    textpushed = 255,200,55,255
+    texthigh = 255,200,55,255
+    textdisabled = 255,200,55,255
+    shadowcolor = 0,0,0,255
+    shadowoffset = 1,1
+   
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 168,0,29,20
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+    textoffset = -2,-1
+    textcolor = 255,200,55,255
+    textpushed = 255,200,55,255
+    texthigh = 255,200,55,255
+    textdisabled = 255,200,55,255
+    shadowcolor = 0,0,0,255
+    shadowoffset = 1,1
+    font = rebels
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 203,1,21,19
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = happy_2
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+  ;icon front
+  [child_3]
+    class = CBButton
+    wndrectwh = 29,6,9,9
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = happy_1
+    id = 10003
+    imagesize = 1,1
+    image = Images/Screens/PlayWnd/Happiness/small_bullet.rle
+  [/child_3]
+
+
+[/revolrisk_child]
+
+
+[loyalist_ill]
+    class = CBButton
+    wndrectwh = 134,488,62,63
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 30000
+    imagesize = 1,1
+    image = Images/Screens/PlayWnd/Happiness/loyalist.rle
+[/loyalist_ill]
+
+[loyalist_face]
+    class = CBButton
+    wndrectwh = 194,501,39,50
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 30001
+[/loyalist_face]
+
+
+[local_ill]
+    class = CBButton
+    wndrectwh = 15,488,62,63
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 40000
+    imagesize = 1,1
+    image = Images/Screens/PlayWnd/Happiness/rebel.rle
+[/local_ill]
+
+[local_face]
+    class = CBButton
+    wndrectwh = 75,500,39,50
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 40001
+[/local_face]
+
+
+[loyalist_ill_dis]
+    class = CBButton
+    wndrectwh = 134,488,59,63
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 30002
+[/loyalist_ill_dis]
+
+[loyalist_face_dis]
+    class = CBButton
+    wndrectwh = 196,499,37,50
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 30003
+[/loyalist_face_dis]
+
+
+[local_ill_dis]
+    class = CBButton
+    wndrectwh = 15,488,59,63
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 40002
+[/local_ill_dis]
+
+[local_face_dis]
+    class = CBButton
+    wndrectwh = 75,500,39,50
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+    font = happy_1
+    id = 40003
+[/local_face_dis]
+
+
+
+[/window]

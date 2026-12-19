@@ -1,0 +1,8275 @@
+{
+ "_note": "Internal period keys are 800/1000/1200; the UI calls them Early Medieval (around 1000 AD), High Medieval (around 1200 AD) and Late Medieval (around 1350 AD) (Texts/help/ui_help;11KingdomSelec.ini euromapwnd_*, Texts/ui/start_europe.txt map_title_*). The demo is playable only with Scotland or Bohemia in the High period (Texts/newsf/demo.ini), i.e. the '1000' setup; all three setups ship in the data.",
+ "period_labels": {
+  "800": {
+   "ui_name": "Темные века",
+   "ui_date": "(X-XI века)"
+  },
+  "1000": {
+   "ui_name": "Средневековье",
+   "ui_date": "(XII-XIII века)"
+  },
+  "1200": {
+   "ui_name": "Возрождение",
+   "ui_date": "(XIV век)"
+  }
+ },
+ "demo_period_key": null,
+ "demo_playable_kingdoms": null,
+ "realms": [
+  {
+   "id": 1,
+   "name": "Granada",
+   "display_name": "Гранада",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8115,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 2,
+    "harbor": 1,
+    "monastery": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [1]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 2,
+   "name": "Navarra",
+   "display_name": "Наварра",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6947,
+   "population": 0,
+   "town_name": "Pamplona",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [2]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 3,
+   "name": "Norrland",
+   "display_name": "Норланд",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 24722,
+   "population": 0,
+   "town_name": "Ostersund",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 3,
+    "forest": 3,
+    "foundry": 1,
+    "harbor": 1,
+    "quarry": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [3]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 4,
+   "name": "Salzburg",
+   "display_name": "Зальцбург",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5863,
+   "population": 0,
+   "town_name": "Innsbruck",
+   "climate": "snow",
+   "religion_override": "catholic",
+   "rural_areas": {
+    "forest": 2,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [4]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 5,
+   "name": "Moesia",
+   "display_name": "Мёзия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10166,
+   "population": 0,
+   "town_name": "Tarnovo",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [5]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 6,
+   "name": "Polotsk",
+   "display_name": "Полоцк",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 21451,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [6]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 7,
+   "name": "Podole",
+   "display_name": "Подольск",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6289,
+   "population": 0,
+   "town_name": "Kamenec",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [7]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 8,
+   "name": "Pomerania",
+   "display_name": "Померания",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 16847,
+   "population": 0,
+   "town_name": "Sczieczin",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 2,
+    "harbor": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [8]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 9,
+   "name": "Oslo",
+   "display_name": "Христиания",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 22531,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "foundry": 1,
+    "harbor": 1,
+    "monastery": 1,
+    "quarry": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [9]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 10,
+   "name": "Champagne",
+   "display_name": "Шампань",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9795,
+   "population": 0,
+   "town_name": "Reims",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [10]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 11,
+   "name": "Brandenburg",
+   "display_name": "Бранденбург",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11248,
+   "population": 0,
+   "town_name": "Potsdam",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "monastery": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [11]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 12,
+   "name": "Genoa",
+   "display_name": "Генуя",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4264,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [12]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 13,
+   "name": "Solun",
+   "display_name": "Солунь",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6822,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [13]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 14,
+   "name": "Trondelag",
+   "display_name": "Тронделаг",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 31139,
+   "population": 0,
+   "town_name": null,
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 2,
+    "forest": 2,
+    "foundry": 1,
+    "harbor": 1,
+    "quarry": 1,
+    "village": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [14]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 15,
+   "name": "Tyrolia",
+   "display_name": "Тироль",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8595,
+   "population": 0,
+   "town_name": "Salzburg",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 2,
+    "forest": 2,
+    "foundry": 1,
+    "quarry": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [15]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 16,
+   "name": "Castilia",
+   "display_name": "Кастилия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8041,
+   "population": 0,
+   "town_name": "Burgos",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [16]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 17,
+   "name": "Dalmatia",
+   "display_name": "Далмация",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4532,
+   "population": 0,
+   "town_name": "Zadar",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [17]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 18,
+   "name": "Buda",
+   "display_name": "Буда",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10969,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "quarry": 1,
+    "village": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [18]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 19,
+   "name": "Krakow",
+   "display_name": "Краков",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9204,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [19]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 20,
+   "name": "Prussia",
+   "display_name": "Пруссия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12888,
+   "population": 0,
+   "town_name": "Marienburg",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [20]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 21,
+   "name": "Anatolia",
+   "display_name": "Анатолия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11890,
+   "population": 0,
+   "town_name": "Ankara",
+   "climate": "desert",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 1,
+    "monastery": 2,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [21]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 22,
+   "name": "Samogita",
+   "display_name": "Жемайтия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 17462,
+   "population": 0,
+   "town_name": "Medvegalis",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [22]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 23,
+   "name": "Carpatia",
+   "display_name": "Карпаты",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11156,
+   "population": 0,
+   "town_name": "Kosice",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "foundry": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [23]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 24,
+   "name": "Istria",
+   "display_name": "Истрия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7567,
+   "population": 0,
+   "town_name": "Zagreb",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [24]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 25,
+   "name": "Raska",
+   "display_name": "Рашка",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9312,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "village": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [25]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 26,
+   "name": "Kiev",
+   "display_name": "Киев",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 15444,
+   "population": 0,
+   "town_name": "Kiiv",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [26]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 27,
+   "name": "Flanders",
+   "display_name": "Фландрия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8191,
+   "population": 0,
+   "town_name": "Brugge",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [27]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 28,
+   "name": "Napoli",
+   "display_name": "Неаполь",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6034,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [28]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 29,
+   "name": "Provence",
+   "display_name": "Прованс",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6077,
+   "population": 0,
+   "town_name": "Arles",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "monastery": 3,
+    "village": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [29]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 30,
+   "name": "Bavaria",
+   "display_name": "Бавария",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7084,
+   "population": 0,
+   "town_name": "Regensburg",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [30]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 31,
+   "name": "Leinster",
+   "display_name": "Ленстер",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12074,
+   "population": 0,
+   "town_name": "Dublin",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [31]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 32,
+   "name": "Epirus",
+   "display_name": "Эпир",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 3792,
+   "population": 0,
+   "town_name": "Dyrrhachion",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [32]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 33,
+   "name": "Bohemia",
+   "display_name": "Богемия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9268,
+   "population": 0,
+   "town_name": "Praha",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [33]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 34,
+   "name": "Acquitaine",
+   "display_name": "Аквитания",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9904,
+   "population": 0,
+   "town_name": "Bordeaux",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "monastery": 1,
+    "village": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [34]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 35,
+   "name": "Strathclyde",
+   "display_name": "Стратклайд",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9036,
+   "population": 0,
+   "town_name": "Edinborough",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [35]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 36,
+   "name": "Toledo",
+   "display_name": "Толедо",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 16669,
+   "population": 0,
+   "town_name": "Toledo",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "foundry": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [36]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 37,
+   "name": "Helvetia",
+   "display_name": "Гельвеция",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9331,
+   "population": 0,
+   "town_name": "Bern",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "monastery": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [37]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 38,
+   "name": "Mazovia",
+   "display_name": "Мазовия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13179,
+   "population": 0,
+   "town_name": "Warsawa",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "monastery": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [38]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 39,
+   "name": "Karvuna",
+   "display_name": "Карвуна",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6952,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [39]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 40,
+   "name": "Banat",
+   "display_name": "Банат",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8719,
+   "population": 0,
+   "town_name": "Severin",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "monastery": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [40]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 41,
+   "name": "Corsica",
+   "display_name": "Корсика",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 2255,
+   "population": 0,
+   "town_name": "Ajaccio",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "village": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [41]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 42,
+   "name": "Saxony",
+   "display_name": "Саксония",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9759,
+   "population": 0,
+   "town_name": "Bremen",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [42]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 43,
+   "name": "Sinope",
+   "display_name": "Синоп",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 3977,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "monastery": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [43]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 44,
+   "name": "Thrace",
+   "display_name": "Фракия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7329,
+   "population": 0,
+   "town_name": "Constantinople",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [44]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 45,
+   "name": "Saragosa",
+   "display_name": "Сарагоса",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8611,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [45]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 46,
+   "name": "Nyland",
+   "display_name": "Нюланд",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 45122,
+   "population": 0,
+   "town_name": "Wiborg",
+   "climate": "snow",
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [46]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 47,
+   "name": "Chernigov",
+   "display_name": "Чернигов",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 24087,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [47]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 48,
+   "name": "Volhynia",
+   "display_name": "Волынь",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9429,
+   "population": 0,
+   "town_name": "Lutzk",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 2,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [48]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 49,
+   "name": "Austria",
+   "display_name": "Австрия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10638,
+   "population": 0,
+   "town_name": "Vienna",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "monastery": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [49]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 50,
+   "name": "Mercia",
+   "display_name": "Мерсия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8967,
+   "population": 0,
+   "town_name": "Lincoln",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 2,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [50]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 51,
+   "name": "Turov",
+   "display_name": "Туров",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 15613,
+   "population": 0,
+   "town_name": "Pinsk",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [51]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 52,
+   "name": "Zealand",
+   "display_name": "Свеаланд",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 2404,
+   "population": 0,
+   "town_name": "Odense",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "forest": 2,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [52]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 53,
+   "name": "Crete",
+   "display_name": "Крит",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 3190,
+   "population": 0,
+   "town_name": "Iraklis",
+   "climate": "palms",
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 2,
+    "forest": 1,
+    "harbor": 1,
+    "village": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [53]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 54,
+   "name": "Jutland",
+   "display_name": "Ютландия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9678,
+   "population": 0,
+   "town_name": "Viborg",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "monastery": 2,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [54]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 55,
+   "name": "Moldavia",
+   "display_name": "Молдавия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13842,
+   "population": 0,
+   "town_name": "Suceava",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [55]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 56,
+   "name": "Tago",
+   "display_name": "Тэжу",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7608,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 2,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [56]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 57,
+   "name": "Sicily",
+   "display_name": "Сицилия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 3991,
+   "population": 0,
+   "town_name": "Palermo",
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "quarry": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [57]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 58,
+   "name": "Orlean",
+   "display_name": "Орлеан",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6347,
+   "population": 0,
+   "town_name": "Paris",
+   "climate": null,
+   "religion_override": "catholic",
+   "rural_areas": {
+    "monastery": 2,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [58]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 59,
+   "name": "Livonia",
+   "display_name": "Ливония",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 14585,
+   "population": 0,
+   "town_name": "Riga",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [59]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 60,
+   "name": "Yedisan",
+   "display_name": "Едисан",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 14171,
+   "population": 0,
+   "town_name": "Odessa",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [60]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 61,
+   "name": "Moravia",
+   "display_name": "Моравия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8107,
+   "population": 0,
+   "town_name": "Olomouc",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [61]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 62,
+   "name": "Lorraine",
+   "display_name": "Лотарингия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5101,
+   "population": 0,
+   "town_name": "Cologne",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "monastery": 1,
+    "quarry": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [62]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 63,
+   "name": "Valencia",
+   "display_name": "Валенсия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10584,
+   "population": 0,
+   "town_name": "Valencia",
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [63]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 64,
+   "name": "Tuscany",
+   "display_name": "Тоскана",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7285,
+   "population": 0,
+   "town_name": "Pisa",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "foundry": 1,
+    "harbor": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [64]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 65,
+   "name": "Novgorod",
+   "display_name": "Новгород",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 24656,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [65]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 66,
+   "name": "Savoy",
+   "display_name": "Савой",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6917,
+   "population": 0,
+   "town_name": "Torino",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "foundry": 1,
+    "monastery": 1,
+    "village": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [66]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 67,
+   "name": "Panonia",
+   "display_name": "Паннония",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6981,
+   "population": 0,
+   "town_name": "Pecs",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [67]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 68,
+   "name": "Catalonia",
+   "display_name": "Каталония",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7058,
+   "population": 0,
+   "town_name": "Barcelona",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [68]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 69,
+   "name": "Sylezia",
+   "display_name": "Силезия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13015,
+   "population": 0,
+   "town_name": "Wroclaw",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [69]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 70,
+   "name": "Normandy",
+   "display_name": "Нормандия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11823,
+   "population": 0,
+   "town_name": "Rouen",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 2,
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [70]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 71,
+   "name": "Cambria",
+   "display_name": "Камбрия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6728,
+   "population": 0,
+   "town_name": "Caernarvon",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [71]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 72,
+   "name": "Arabia",
+   "display_name": "Аравия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11620,
+   "population": 0,
+   "town_name": "Tebuk",
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 5,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [72]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 73,
+   "name": "Transylvania",
+   "display_name": "Трансильвания",
+   "castle_type": "castle_w",
+   "castle_level": 2,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11712,
+   "population": 0,
+   "town_name": "Klausenburg",
+   "climate": null,
+   "religion_override": "catholic",
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [73]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 74,
+   "name": "Appulia",
+   "display_name": "Апулия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6647,
+   "population": 0,
+   "town_name": "Bari",
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [74]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 75,
+   "name": "Dacia",
+   "display_name": "Дакия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 14957,
+   "population": 0,
+   "town_name": "Bucharest",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "quarry": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [75]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 76,
+   "name": "Venice",
+   "display_name": "Венеция",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5171,
+   "population": 0,
+   "town_name": "Venice",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [76]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 77,
+   "name": "Sardenia",
+   "display_name": "Сардиния",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4692,
+   "population": 0,
+   "town_name": "Cagliari",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [77]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 78,
+   "name": "Rome",
+   "display_name": "Рим",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7905,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "foundry": 1,
+    "harbor": 2,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [78]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 79,
+   "name": "Antalya",
+   "display_name": "Анталья",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7806,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "monastery": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [79]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 80,
+   "name": "Bosnia",
+   "display_name": "Босния",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5934,
+   "population": 0,
+   "town_name": "Sarajevo",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [80]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 81,
+   "name": "Anglia",
+   "display_name": "Англия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6452,
+   "population": 0,
+   "town_name": "London",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "forest": 1,
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [81]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 82,
+   "name": "Languedoc",
+   "display_name": "Лангедок",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10364,
+   "population": 0,
+   "town_name": "Tolouse",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "monastery": 2,
+    "village": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [82]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 83,
+   "name": "Frieseland",
+   "display_name": "Фрисландия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9048,
+   "population": 0,
+   "town_name": "Utrecht",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 2,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [83]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 84,
+   "name": "Nicaea",
+   "display_name": "Никея",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12635,
+   "population": 0,
+   "town_name": null,
+   "climate": "snow",
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [84]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 85,
+   "name": "Gotland",
+   "display_name": "Готланд",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 38891,
+   "population": 0,
+   "town_name": "Kalmar",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [85]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 86,
+   "name": "Franconia",
+   "display_name": "Франкония",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10912,
+   "population": 0,
+   "town_name": "Bamberg",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [86]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 87,
+   "name": "York",
+   "display_name": "Йорк",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10823,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "monastery": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [87]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 88,
+   "name": "Smolensk",
+   "display_name": "Смоленск",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 25380,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [88]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 89,
+   "name": "Andalucia",
+   "display_name": "Андалусия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11538,
+   "population": 0,
+   "town_name": "Cordoba",
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "monastery": 2,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [89]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 90,
+   "name": "Bdin",
+   "display_name": "Бдин",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5619,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [90]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 91,
+   "name": "Ulster",
+   "display_name": "Ольстер",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5629,
+   "population": 0,
+   "town_name": "Derry",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [91]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 92,
+   "name": "Burgundy",
+   "display_name": "Бургундия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13590,
+   "population": 0,
+   "town_name": "Dijon",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "monastery": 1,
+    "village": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [92]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 93,
+   "name": "Leon",
+   "display_name": "Леон",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5575,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [93]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 94,
+   "name": "Macedonia",
+   "display_name": "Македония",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6834,
+   "population": 0,
+   "town_name": "Ochrid",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [94]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 95,
+   "name": "Cornwall",
+   "display_name": "Корнуолл",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4048,
+   "population": 0,
+   "town_name": "Exeter",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [95]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 96,
+   "name": "Highlands",
+   "display_name": "Хайленд",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6187,
+   "population": 0,
+   "town_name": "Inverness",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "harbor": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [96]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 97,
+   "name": "Kent",
+   "display_name": "Кент",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9314,
+   "population": 0,
+   "town_name": "Cantenbury",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "monastery": 2,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [97]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 98,
+   "name": "Anjou",
+   "display_name": "Анжу",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10785,
+   "population": 0,
+   "town_name": "Angers",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 1,
+    "monastery": 2,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [98]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 99,
+   "name": "Munster",
+   "display_name": "Манстер",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4780,
+   "population": 0,
+   "town_name": "Cork",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [99]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 100,
+   "name": "Alsace",
+   "display_name": "Эльзас",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6745,
+   "population": 0,
+   "town_name": "Strassbourg",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "monastery": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [100]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 101,
+   "name": "Hellas",
+   "display_name": "Греция",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8561,
+   "population": 0,
+   "town_name": "Athens",
+   "climate": "palms",
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [101]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 102,
+   "name": "Lombardy",
+   "display_name": "Ломбардия",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7038,
+   "population": 0,
+   "town_name": "Milan",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [102]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 103,
+   "name": "Muscovy",
+   "display_name": "Москва",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 17795,
+   "population": 0,
+   "town_name": "Moskva",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 8
+   },
+   "_source": "Maps/Europe/map/realms.ini [103]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 104,
+   "name": "Bretagne",
+   "display_name": "Бретань",
+   "castle_type": "castle_w",
+   "castle_level": 3,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9477,
+   "population": 0,
+   "town_name": "Rennes",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "forest": 1,
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [104]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 105,
+   "name": "Arkhangelsk",
+   "display_name": "Архангельск",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 16189,
+   "population": 0,
+   "town_name": null,
+   "climate": "snow",
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [105]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 106,
+   "name": "Olonets",
+   "display_name": "Олонец",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 24422,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [106]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 107,
+   "name": "Vladimir",
+   "display_name": "Владимир",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11401,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [107]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 108,
+   "name": "Tver",
+   "display_name": "Тверь",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 20539,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [108]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 109,
+   "name": "Kazan",
+   "display_name": "Казань",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8036,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 3,
+    "foundry": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [109]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 110,
+   "name": "Iaroslavl",
+   "display_name": "Ярославль",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11998,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [110]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 111,
+   "name": "Ryazan",
+   "display_name": "Рязань",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11609,
+   "population": 0,
+   "town_name": "Tula",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [111]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 112,
+   "name": "Ufa",
+   "display_name": "Уфа",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11187,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [112]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 113,
+   "name": "Tambov",
+   "display_name": "Тамбов",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10928,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [113]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 114,
+   "name": "Voronezh",
+   "display_name": "Воронеж",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 15876,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [114]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 115,
+   "name": "Saratov",
+   "display_name": "Саратов",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13499,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "catholic",
+   "rural_areas": {
+    "farm": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [115]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 116,
+   "name": "Volgograd",
+   "display_name": "Царицын",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7315,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [116]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 117,
+   "name": "Lugansk",
+   "display_name": "Луганск",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13652,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [117]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 118,
+   "name": "Perjaslavl",
+   "display_name": "Переяславль",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 15771,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 3,
+    "forest": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [118]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 119,
+   "name": "Azov",
+   "display_name": "Азов",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10962,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 4,
+    "harbor": 1,
+    "quarry": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [119]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 120,
+   "name": "Crimea",
+   "display_name": "Крым",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7493,
+   "population": 0,
+   "town_name": "Cherson",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 5,
+    "forest": 1,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [120]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 121,
+   "name": "Georgia",
+   "display_name": "Грузия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5519,
+   "population": 0,
+   "town_name": "Suchumi",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 3,
+    "quarry": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [121]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 122,
+   "name": "Kuban",
+   "display_name": "Кубань",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6296,
+   "population": 0,
+   "town_name": "Altariga",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 4,
+    "foundry": 1,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [122]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 123,
+   "name": "Armenia",
+   "display_name": "Армения",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4238,
+   "population": 0,
+   "town_name": "Ani",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 4,
+    "forest": 1,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [123]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 124,
+   "name": "Rum",
+   "display_name": "Румелия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10903,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 5,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [124]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 125,
+   "name": "Kurdistan",
+   "display_name": "Курдистан",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6477,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [125]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 126,
+   "name": "Cappadocia",
+   "display_name": "Каппадокия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12035,
+   "population": 0,
+   "town_name": "Malatya",
+   "climate": "desert",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 3,
+    "quarry": 1,
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [126]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 127,
+   "name": "Antioch",
+   "display_name": "Антиохия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11241,
+   "population": 0,
+   "town_name": "Antiocheia",
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 6,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [127]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 128,
+   "name": "Kilikia",
+   "display_name": "Киликия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6701,
+   "population": 0,
+   "town_name": "Tarsus",
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 3,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [128]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 129,
+   "name": "Cyprus",
+   "display_name": "Кипр",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 2565,
+   "population": 0,
+   "town_name": "Leukosia",
+   "climate": "palms",
+   "religion_override": "muslim",
+   "rural_areas": {
+    "farm": 2,
+    "forest": 1,
+    "harbor": 1,
+    "quarry": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [129]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 130,
+   "name": "Tunisia",
+   "display_name": "Тунис",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 24195,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [130]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 131,
+   "name": "Lebanon",
+   "display_name": "Левант",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4758,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 3,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [131]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 132,
+   "name": "Al Djazair",
+   "display_name": "Эль-Джазайр",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 26207,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [132]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 133,
+   "name": "Oran",
+   "display_name": "Оран",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 31882,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [133]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 134,
+   "name": "Fez",
+   "display_name": "Фес",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 25066,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [134]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 135,
+   "name": "Tangiers",
+   "display_name": "Танжер",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11571,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [135]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 136,
+   "name": "Jordan",
+   "display_name": "Иордания",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 9345,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 7
+   },
+   "_source": "Maps/Europe/map/realms.ini [136]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 137,
+   "name": "Tripoli",
+   "display_name": "Триполи",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 28454,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [137]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 138,
+   "name": "Palestina",
+   "display_name": "Палестина",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7044,
+   "population": 0,
+   "town_name": "Jerusalem",
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 3,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [138]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 139,
+   "name": "Benghazi",
+   "display_name": "Бенгази",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 25096,
+   "population": 0,
+   "town_name": null,
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [139]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 140,
+   "name": "West Sahara",
+   "display_name": "Западная Сахара",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 36953,
+   "population": 0,
+   "town_name": "Figuig",
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [140]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 141,
+   "name": "Cyrenaica",
+   "display_name": "Киренаика",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 19858,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [141]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 142,
+   "name": "East Sahara",
+   "display_name": "Восточная Сахара",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 36696,
+   "population": 0,
+   "town_name": "Wargla",
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [142]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 143,
+   "name": "Al Alamein",
+   "display_name": "Эль Аламейн",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 15482,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [143]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 144,
+   "name": "Cairo",
+   "display_name": "Каир",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7904,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 2,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [144]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 145,
+   "name": "Alexandria",
+   "display_name": "Александрия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11046,
+   "population": 0,
+   "town_name": null,
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [145]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 146,
+   "name": "Sinai",
+   "display_name": "Синай",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8032,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 4,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [146]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 147,
+   "name": "Marakesh",
+   "display_name": "Марракеш",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 16871,
+   "population": 0,
+   "town_name": null,
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [147]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 148,
+   "name": "Estonia",
+   "display_name": "Эстония",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12273,
+   "population": 0,
+   "town_name": "Reval",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [148]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 149,
+   "name": "Finland",
+   "display_name": "Суоми",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 26359,
+   "population": 0,
+   "town_name": "Turku",
+   "climate": "snow",
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 4,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [149]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 150,
+   "name": "Svealand",
+   "display_name": "Свеаланд",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 17756,
+   "population": 0,
+   "town_name": "Uppsala",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 3,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [150]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 151,
+   "name": "Zeta",
+   "display_name": "Зета",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6602,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [151]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 152,
+   "name": "Hannover",
+   "display_name": "Мекленбург",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12583,
+   "population": 0,
+   "town_name": "Stralsund",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 3
+   },
+   "_source": "Maps/Europe/map/realms.ini [152]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 153,
+   "name": "Hungaria",
+   "display_name": "Венгрия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13860,
+   "population": 0,
+   "town_name": "Esztergom",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "monastery": 1,
+    "village": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [153]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 154,
+   "name": "Trebizond",
+   "display_name": "Трапезунд",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4978,
+   "population": 0,
+   "town_name": "Trapezunt",
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "harbor": 1,
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [154]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 155,
+   "name": "Lisbon",
+   "display_name": "Лиссабон",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6640,
+   "population": 0,
+   "town_name": "Lisaboa",
+   "climate": "palms",
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [155]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 156,
+   "name": "Auvergne",
+   "display_name": "Овернь",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 7609,
+   "population": 0,
+   "town_name": "Clermont",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [156]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 157,
+   "name": "Pfalz",
+   "display_name": "Пфальц",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5692,
+   "population": 0,
+   "town_name": "Mainz",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [157]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 158,
+   "name": "Wurtemberg",
+   "display_name": "Вюртемберг",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 5999,
+   "population": 0,
+   "town_name": "Ulm",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [158]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 159,
+   "name": "Nassau",
+   "display_name": "Нассау",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6591,
+   "population": 0,
+   "town_name": "Aachen",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [159]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 160,
+   "name": "Kurland",
+   "display_name": "Курляндия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 10639,
+   "population": 0,
+   "town_name": "Mitau",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [160]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 161,
+   "name": "Vilnus",
+   "display_name": "Вильнюс",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 12013,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 4
+   },
+   "_source": "Maps/Europe/map/realms.ini [161]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 162,
+   "name": "Galicia",
+   "display_name": "Галиция",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6863,
+   "population": 0,
+   "town_name": "Halicz",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [162]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 163,
+   "name": "Carinthia",
+   "display_name": "Каринтия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 4943,
+   "population": 0,
+   "town_name": "Klagenfurt",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "harbor": 1,
+    "village": 5
+   },
+   "_source": "Maps/Europe/map/realms.ini [163]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 164,
+   "name": "Lviv",
+   "display_name": "Львов",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 8152,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 3,
+    "forest": 2
+   },
+   "_source": "Maps/Europe/map/realms.ini [164]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 165,
+   "name": "Karelia",
+   "display_name": "Карелия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13256,
+   "population": 0,
+   "town_name": "Kirilov",
+   "climate": "snow",
+   "religion_override": "orthodox",
+   "rural_areas": {
+    "farm": 3,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [165]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 166,
+   "name": "Syria",
+   "display_name": "Сирия",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 6063,
+   "population": 0,
+   "town_name": "Damascus",
+   "climate": "desert",
+   "religion_override": null,
+   "rural_areas": {
+    "village": 6
+   },
+   "_source": "Maps/Europe/map/realms.ini [166]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 167,
+   "name": "Skaane",
+   "display_name": "Скаане",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 13714,
+   "population": 0,
+   "town_name": "Lund",
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 4,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [167]; zones.ini; towns.ini; realms_*.ini"
+  },
+  {
+   "id": 168,
+   "name": "Hordaland",
+   "display_name": "Хордаланн",
+   "castle_type": "castle_w",
+   "castle_level": 0,
+   "start_garrison_squads": [
+    {
+     "type": 2,
+     "level": 0,
+     "count": 10
+    }
+   ],
+   "surface": 11296,
+   "population": 0,
+   "town_name": null,
+   "climate": null,
+   "religion_override": null,
+   "rural_areas": {
+    "farm": 4,
+    "harbor": 1
+   },
+   "_source": "Maps/Europe/map/realms.ini [168]; zones.ini; towns.ini; realms_*.ini"
+  }
+ ],
+ "periods": {
+  "800": {
+   "_source": "Maps/Europe/map/kingdoms_800.ini",
+   "header": {
+    "count": "65",
+    "last": "64",
+    "devlevel": "25"
+   },
+   "kingdoms": [
+    {
+     "id": 1,
+     "name": "England",
+     "display_name": "Англия",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 1,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 4,
+     "name": "Ireland",
+     "display_name": "Ирландия",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 5,
+     "name": "Spain",
+     "display_name": "Испания",
+     "capital_realm": 68,
+     "capital_name": "Catalonia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      68
+     ],
+     "realm_names": [
+      "Catalonia"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "France",
+     "display_name": "Франция",
+     "capital_realm": 10,
+     "capital_name": "Champagne",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      10,
+      34,
+      58,
+      82,
+      98,
+      156
+     ],
+     "realm_names": [
+      "Champagne",
+      "Acquitaine",
+      "Orlean",
+      "Languedoc",
+      "Anjou",
+      "Auvergne"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "Germany",
+     "display_name": "Германия",
+     "capital_realm": 4,
+     "capital_name": "Salzburg",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      4,
+      11,
+      15,
+      27,
+      30,
+      37,
+      42,
+      49,
+      83,
+      86,
+      152,
+      158,
+      159,
+      163
+     ],
+     "realm_names": [
+      "Salzburg",
+      "Brandenburg",
+      "Tyrolia",
+      "Flanders",
+      "Bavaria",
+      "Helvetia",
+      "Saxony",
+      "Austria",
+      "Frieseland",
+      "Franconia",
+      "Hannover",
+      "Wurtemberg",
+      "Nassau",
+      "Carinthia"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "Italy",
+     "display_name": "Италия",
+     "capital_realm": 12,
+     "capital_name": "Genoa",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      12,
+      41,
+      64,
+      66,
+      76,
+      77,
+      102
+     ],
+     "realm_names": [
+      "Genoa",
+      "Corsica",
+      "Tuscany",
+      "Savoy",
+      "Venice",
+      "Sardenia",
+      "Lombardy"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "Papacy",
+     "display_name": "Ватикан",
+     "capital_realm": 78,
+     "capital_name": "Rome",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      78
+     ],
+     "realm_names": [
+      "Rome"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "Danemark",
+     "display_name": "Дания",
+     "capital_realm": 167,
+     "capital_name": "Skaane",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      9,
+      52,
+      54,
+      167
+     ],
+     "realm_names": [
+      "Oslo",
+      "Zealand",
+      "Jutland",
+      "Skaane"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "Norway",
+     "display_name": "Норвегия",
+     "capital_realm": 14,
+     "capital_name": "Trondelag",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      14,
+      168
+     ],
+     "realm_names": [
+      "Trondelag",
+      "Hordaland"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "Croatia",
+     "display_name": "Хорватия",
+     "capital_realm": 17,
+     "capital_name": "Dalmatia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      17,
+      24
+     ],
+     "realm_names": [
+      "Dalmatia",
+      "Istria"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "Bulgaria",
+     "display_name": "Болгария",
+     "capital_realm": 5,
+     "capital_name": "Moesia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      5,
+      25,
+      32,
+      39,
+      90,
+      94
+     ],
+     "realm_names": [
+      "Moesia",
+      "Raska",
+      "Epirus",
+      "Karvuna",
+      "Bdin",
+      "Macedonia"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "Byzantia",
+     "display_name": "Византия",
+     "capital_realm": 13,
+     "capital_name": "Solun",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 1,
+     "realm_ids": [
+      13,
+      21,
+      28,
+      43,
+      44,
+      53,
+      74,
+      79,
+      84,
+      101,
+      120,
+      124,
+      126,
+      127,
+      128,
+      129,
+      154
+     ],
+     "realm_names": [
+      "Solun",
+      "Anatolia",
+      "Napoli",
+      "Sinope",
+      "Thrace",
+      "Crete",
+      "Appulia",
+      "Antalya",
+      "Nicaea",
+      "Hellas",
+      "Crimea",
+      "Rum",
+      "Cappadocia",
+      "Antioch",
+      "Kilikia",
+      "Cyprus",
+      "Trebizond"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "Poland",
+     "display_name": "Польша",
+     "capital_realm": 8,
+     "capital_name": "Pomerania",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      8,
+      19,
+      20,
+      38,
+      48,
+      69
+     ],
+     "realm_names": [
+      "Pomerania",
+      "Krakow",
+      "Prussia",
+      "Mazovia",
+      "Volhynia",
+      "Sylezia"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "Hungary",
+     "display_name": "Венгрия",
+     "capital_realm": 18,
+     "capital_name": "Buda",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      18,
+      23,
+      40,
+      67,
+      73,
+      153
+     ],
+     "realm_names": [
+      "Buda",
+      "Carpatia",
+      "Banat",
+      "Panonia",
+      "Transylvania",
+      "Hungaria"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "Lithuania",
+     "display_name": "Литва",
+     "capital_realm": 22,
+     "capital_name": "Samogita",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      22,
+      59,
+      148,
+      160,
+      161
+     ],
+     "realm_names": [
+      "Samogita",
+      "Livonia",
+      "Estonia",
+      "Kurland",
+      "Vilnus"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "Kiev",
+     "display_name": "Киев",
+     "capital_realm": 7,
+     "capital_name": "Podole",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      7,
+      26,
+      47,
+      51,
+      88,
+      114,
+      118,
+      162,
+      164
+     ],
+     "realm_names": [
+      "Podole",
+      "Kiev",
+      "Chernigov",
+      "Turov",
+      "Smolensk",
+      "Voronezh",
+      "Perjaslavl",
+      "Galicia",
+      "Lviv"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "Cordoba",
+     "display_name": "Кордова",
+     "capital_realm": 1,
+     "capital_name": "Granada",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      1,
+      36,
+      56,
+      63,
+      89,
+      135,
+      155
+     ],
+     "realm_names": [
+      "Granada",
+      "Toledo",
+      "Tago",
+      "Valencia",
+      "Andalucia",
+      "Tangiers",
+      "Lisbon"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "Leon",
+     "display_name": "Леон",
+     "capital_realm": 16,
+     "capital_name": "Castilia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      16,
+      93
+     ],
+     "realm_names": [
+      "Castilia",
+      "Leon"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "Fatimids",
+     "display_name": "Египет",
+     "capital_realm": 131,
+     "capital_name": "Lebanon",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      131,
+      138,
+      139,
+      141,
+      143,
+      144,
+      145,
+      146
+     ],
+     "realm_names": [
+      "Lebanon",
+      "Palestina",
+      "Benghazi",
+      "Cyrenaica",
+      "Al Alamein",
+      "Cairo",
+      "Alexandria",
+      "Sinai"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "Abassids",
+     "display_name": "Аравия",
+     "capital_realm": 72,
+     "capital_name": "Arabia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      72,
+      136,
+      166
+     ],
+     "realm_names": [
+      "Arabia",
+      "Jordan",
+      "Syria"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "Berbers",
+     "display_name": "Берберия",
+     "capital_realm": 140,
+     "capital_name": "West Sahara",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      140,
+      142
+     ],
+     "realm_names": [
+      "West Sahara",
+      "East Sahara"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "Georgia",
+     "display_name": "Грузия",
+     "capital_realm": 121,
+     "capital_name": "Georgia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      121
+     ],
+     "realm_names": [
+      "Georgia"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "Pechenegs",
+     "display_name": "Таврия",
+     "capital_realm": 55,
+     "capital_name": "Moldavia",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      55,
+      60,
+      75
+     ],
+     "realm_names": [
+      "Moldavia",
+      "Yedisan",
+      "Dacia"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "Kazan",
+     "display_name": "Казань",
+     "capital_realm": 109,
+     "capital_name": "Kazan",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      109,
+      110,
+      112,
+      113
+     ],
+     "realm_names": [
+      "Kazan",
+      "Iaroslavl",
+      "Ufa",
+      "Tambov"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "Khazars",
+     "display_name": "Хазария",
+     "capital_realm": 115,
+     "capital_name": "Saratov",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      115,
+      116,
+      117,
+      119,
+      122
+     ],
+     "realm_names": [
+      "Saratov",
+      "Volgograd",
+      "Lugansk",
+      "Azov",
+      "Kuban"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "Wessex",
+     "display_name": "Уэссекс",
+     "capital_realm": 95,
+     "capital_name": "Cornwall",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      95,
+      97
+     ],
+     "realm_names": [
+      "Cornwall",
+      "Kent"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "York",
+     "display_name": "Йорк",
+     "capital_realm": 50,
+     "capital_name": "Mercia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      50,
+      87
+     ],
+     "realm_names": [
+      "Mercia",
+      "York"
+     ]
+    },
+    {
+     "id": 39,
+     "name": "Normandy",
+     "display_name": "Нормандия",
+     "capital_realm": 70,
+     "capital_name": "Normandy",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      70
+     ],
+     "realm_names": [
+      "Normandy"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "Wales",
+     "display_name": "Уэльс",
+     "capital_realm": 71,
+     "capital_name": "Cambria",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      71
+     ],
+     "realm_names": [
+      "Cambria"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "Brittany",
+     "display_name": "Бретань",
+     "capital_realm": 104,
+     "capital_name": "Bretagne",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      104
+     ],
+     "realm_names": [
+      "Bretagne"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "Armenia",
+     "display_name": "Армения",
+     "capital_realm": 123,
+     "capital_name": "Armenia",
+     "religion_raw": "0,1",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      123,
+      125
+     ],
+     "realm_names": [
+      "Armenia",
+      "Kurdistan"
+     ]
+    },
+    {
+     "id": 43,
+     "name": "Lotharingia",
+     "display_name": "Лотарингия",
+     "capital_realm": 62,
+     "capital_name": "Lorraine",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      62,
+      100,
+      157
+     ],
+     "realm_names": [
+      "Lorraine",
+      "Alsace",
+      "Pfalz"
+     ]
+    },
+    {
+     "id": 44,
+     "name": "Pamplona",
+     "display_name": "Памплона",
+     "capital_realm": 2,
+     "capital_name": "Navarra",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      2,
+      45
+     ],
+     "realm_names": [
+      "Navarra",
+      "Saragosa"
+     ]
+    },
+    {
+     "id": 45,
+     "name": "Burgundy",
+     "display_name": "Бургундия",
+     "capital_realm": 29,
+     "capital_name": "Provence",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      29,
+      92
+     ],
+     "realm_names": [
+      "Provence",
+      "Burgundy"
+     ]
+    },
+    {
+     "id": 48,
+     "name": "Ulster",
+     "display_name": "Ольстер",
+     "capital_realm": 91,
+     "capital_name": "Ulster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      91
+     ],
+     "realm_names": [
+      "Ulster"
+     ]
+    },
+    {
+     "id": 49,
+     "name": "Lothian",
+     "display_name": "Лотиан",
+     "capital_realm": 35,
+     "capital_name": "Strathclyde",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      35
+     ],
+     "realm_names": [
+      "Strathclyde"
+     ]
+    },
+    {
+     "id": 50,
+     "name": "Highlands",
+     "display_name": "Хайленд",
+     "capital_realm": 96,
+     "capital_name": "Highlands",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      96
+     ],
+     "realm_names": [
+      "Highlands"
+     ]
+    },
+    {
+     "id": 51,
+     "name": "Sicily",
+     "display_name": "Сицилия",
+     "capital_realm": 57,
+     "capital_name": "Sicily",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      57
+     ],
+     "realm_names": [
+      "Sicily"
+     ]
+    },
+    {
+     "id": 52,
+     "name": "Bohemia",
+     "display_name": "Богемия",
+     "capital_realm": 33,
+     "capital_name": "Bohemia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      33,
+      61
+     ],
+     "realm_names": [
+      "Bohemia",
+      "Moravia"
+     ]
+    },
+    {
+     "id": 53,
+     "name": "Zeta",
+     "display_name": "Зета",
+     "capital_realm": 151,
+     "capital_name": "Zeta",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      151
+     ],
+     "realm_names": [
+      "Zeta"
+     ]
+    },
+    {
+     "id": 54,
+     "name": "Bosnia",
+     "display_name": "Босния",
+     "capital_realm": 80,
+     "capital_name": "Bosnia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      80
+     ],
+     "realm_names": [
+      "Bosnia"
+     ]
+    },
+    {
+     "id": 55,
+     "name": "Zirid",
+     "display_name": "Алжир",
+     "capital_realm": 130,
+     "capital_name": "Tunisia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      130,
+      132,
+      137
+     ],
+     "realm_names": [
+      "Tunisia",
+      "Al Djazair",
+      "Tripoli"
+     ]
+    },
+    {
+     "id": 56,
+     "name": "Zenata",
+     "display_name": "Зената",
+     "capital_realm": 133,
+     "capital_name": "Oran",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      133,
+      134,
+      147
+     ],
+     "realm_names": [
+      "Oran",
+      "Fez",
+      "Marakesh"
+     ]
+    },
+    {
+     "id": 57,
+     "name": "Anglia",
+     "display_name": "Англия",
+     "capital_realm": 81,
+     "capital_name": "Anglia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      81
+     ],
+     "realm_names": [
+      "Anglia"
+     ]
+    },
+    {
+     "id": 58,
+     "name": "Muscovy",
+     "display_name": "Москва",
+     "capital_realm": 6,
+     "capital_name": "Polotsk",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      6,
+      103,
+      111
+     ],
+     "realm_names": [
+      "Polotsk",
+      "Muscovy",
+      "Ryazan"
+     ]
+    },
+    {
+     "id": 59,
+     "name": "Novgorod",
+     "display_name": "Новгород",
+     "capital_realm": 46,
+     "capital_name": "Nyland",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      46,
+      65,
+      149
+     ],
+     "realm_names": [
+      "Nyland",
+      "Novgorod",
+      "Finland"
+     ]
+    },
+    {
+     "id": 60,
+     "name": "Suzdal",
+     "display_name": "Суздаль",
+     "capital_realm": 105,
+     "capital_name": "Arkhangelsk",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      105,
+      106,
+      107,
+      108,
+      165
+     ],
+     "realm_names": [
+      "Arkhangelsk",
+      "Olonets",
+      "Vladimir",
+      "Tver",
+      "Karelia"
+     ]
+    },
+    {
+     "id": 61,
+     "name": "Leinster",
+     "display_name": "Ленстер",
+     "capital_realm": 31,
+     "capital_name": "Leinster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      31
+     ],
+     "realm_names": [
+      "Leinster"
+     ]
+    },
+    {
+     "id": 62,
+     "name": "Munster",
+     "display_name": "Манстер",
+     "capital_realm": 99,
+     "capital_name": "Munster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      99
+     ],
+     "realm_names": [
+      "Munster"
+     ]
+    },
+    {
+     "id": 64,
+     "name": "Sweden",
+     "display_name": "Швеция",
+     "capital_realm": 85,
+     "capital_name": "Gotland",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      85,
+      150,
+      3
+     ],
+     "realm_names": [
+      "Gotland",
+      "Svealand",
+      "Norrland"
+     ]
+    }
+   ],
+   "relations_state_relation_trade_counts": [
+    [
+     [
+      "3",
+      "0",
+      "0"
+     ],
+     1224
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     1
+    ]
+   ],
+   "relations_non_default": [
+    {
+     "pair": "8,43",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "3"
+    }
+   ],
+   "vassals": {
+    "Lotharingia": "France"
+   }
+  },
+  "1000": {
+   "_source": "Maps/Europe/map/kingdoms_1000.ini",
+   "header": {
+    "count": "67",
+    "last": "66",
+    "devlevel": "50"
+   },
+   "kingdoms": [
+    {
+     "id": 1,
+     "name": "England",
+     "display_name": "Англия",
+     "capital_realm": 34,
+     "capital_name": "Acquitaine",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 1,
+     "realm_ids": [
+      97,
+      95,
+      91,
+      87,
+      81,
+      70,
+      50,
+      34
+     ],
+     "realm_names": [
+      "Kent",
+      "Cornwall",
+      "Ulster",
+      "York",
+      "Anglia",
+      "Normandy",
+      "Mercia",
+      "Acquitaine"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Scotland",
+     "display_name": "Шотландия",
+     "capital_realm": 35,
+     "capital_name": "Strathclyde",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      96,
+      35
+     ],
+     "realm_names": [
+      "Highlands",
+      "Strathclyde"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "Ireland",
+     "display_name": "Ирландия",
+     "capital_realm": 31,
+     "capital_name": "Leinster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      99,
+      31
+     ],
+     "realm_names": [
+      "Munster",
+      "Leinster"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "Castilia",
+     "display_name": "Кастилия",
+     "capital_realm": 16,
+     "capital_name": "Castilia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      45,
+      36,
+      16
+     ],
+     "realm_names": [
+      "Saragosa",
+      "Toledo",
+      "Castilia"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "Aragon",
+     "display_name": "Арагон",
+     "capital_realm": 68,
+     "capital_name": "Catalonia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      68
+     ],
+     "realm_names": [
+      "Catalonia"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "France",
+     "display_name": "Франция",
+     "capital_realm": 10,
+     "capital_name": "Champagne",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      156,
+      98,
+      92,
+      82,
+      58,
+      29,
+      10
+     ],
+     "realm_names": [
+      "Auvergne",
+      "Anjou",
+      "Burgundy",
+      "Languedoc",
+      "Orlean",
+      "Provence",
+      "Champagne"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "Germany",
+     "display_name": "Германия",
+     "capital_realm": 4,
+     "capital_name": "Salzburg",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      37,
+      163,
+      159,
+      158,
+      157,
+      152,
+      100,
+      86,
+      83,
+      62,
+      49,
+      42,
+      30,
+      27,
+      15,
+      11,
+      4
+     ],
+     "realm_names": [
+      "Helvetia",
+      "Carinthia",
+      "Nassau",
+      "Wurtemberg",
+      "Pfalz",
+      "Hannover",
+      "Alsace",
+      "Franconia",
+      "Frieseland",
+      "Lorraine",
+      "Austria",
+      "Saxony",
+      "Bavaria",
+      "Flanders",
+      "Tyrolia",
+      "Brandenburg",
+      "Salzburg"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "Italy",
+     "display_name": "Италия",
+     "capital_realm": 64,
+     "capital_name": "Tuscany",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      102,
+      77,
+      66,
+      64
+     ],
+     "realm_names": [
+      "Lombardy",
+      "Sardenia",
+      "Savoy",
+      "Tuscany"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "Papacy",
+     "display_name": "Ватикан",
+     "capital_realm": 78,
+     "capital_name": "Rome",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      78
+     ],
+     "realm_names": [
+      "Rome"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "Danemark",
+     "display_name": "Дания",
+     "capital_realm": 52,
+     "capital_name": "Zealand",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      167,
+      148,
+      54,
+      52
+     ],
+     "realm_names": [
+      "Skaane",
+      "Estonia",
+      "Jutland",
+      "Zealand"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "Norway",
+     "display_name": "Норвегия",
+     "capital_realm": 9,
+     "capital_name": "Oslo",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      168,
+      14,
+      9
+     ],
+     "realm_names": [
+      "Hordaland",
+      "Trondelag",
+      "Oslo"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "Switzerland",
+     "display_name": "Швейцария",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 16,
+     "name": "Croatia",
+     "display_name": "Хорватия",
+     "capital_realm": 17,
+     "capital_name": "Dalmatia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      24,
+      17
+     ],
+     "realm_names": [
+      "Istria",
+      "Dalmatia"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "Serbia",
+     "display_name": "Сербия",
+     "capital_realm": 25,
+     "capital_name": "Raska",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      151,
+      25
+     ],
+     "realm_names": [
+      "Zeta",
+      "Raska"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "Nicaea",
+     "display_name": "Никея",
+     "capital_realm": 21,
+     "capital_name": "Anatolia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      84,
+      79,
+      21
+     ],
+     "realm_names": [
+      "Nicaea",
+      "Antalya",
+      "Anatolia"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "Poland",
+     "display_name": "Польша",
+     "capital_realm": 19,
+     "capital_name": "Krakow",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      162,
+      69,
+      51,
+      48,
+      38,
+      19
+     ],
+     "realm_names": [
+      "Galicia",
+      "Sylezia",
+      "Turov",
+      "Volhynia",
+      "Mazovia",
+      "Krakow"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "Hungary",
+     "display_name": "Венгрия",
+     "capital_realm": 18,
+     "capital_name": "Buda",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      153,
+      80,
+      73,
+      67,
+      40,
+      23,
+      18
+     ],
+     "realm_names": [
+      "Hungaria",
+      "Bosnia",
+      "Transylvania",
+      "Panonia",
+      "Banat",
+      "Carpatia",
+      "Buda"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "Muscovy",
+     "display_name": "Москва",
+     "capital_realm": 6,
+     "capital_name": "Polotsk",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      114,
+      110,
+      108,
+      107,
+      103,
+      88,
+      47,
+      6
+     ],
+     "realm_names": [
+      "Voronezh",
+      "Iaroslavl",
+      "Tver",
+      "Vladimir",
+      "Muscovy",
+      "Smolensk",
+      "Chernigov",
+      "Polotsk"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "Kiev",
+     "display_name": "Киев",
+     "capital_realm": 7,
+     "capital_name": "Podole",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      164,
+      26,
+      7
+     ],
+     "realm_names": [
+      "Lviv",
+      "Kiev",
+      "Podole"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "Almohads",
+     "display_name": "Мавритания",
+     "capital_realm": 1,
+     "capital_name": "Granada",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      147,
+      135,
+      134,
+      133,
+      132,
+      89,
+      63,
+      1
+     ],
+     "realm_names": [
+      "Marakesh",
+      "Tangiers",
+      "Fez",
+      "Oran",
+      "Al Djazair",
+      "Andalucia",
+      "Valencia",
+      "Granada"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "Teuton order",
+     "display_name": "Ливония",
+     "capital_realm": 20,
+     "capital_name": "Prussia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      160,
+      59,
+      20
+     ],
+     "realm_names": [
+      "Kurland",
+      "Livonia",
+      "Prussia"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "Naples",
+     "display_name": "Неаполь",
+     "capital_realm": 28,
+     "capital_name": "Napoli",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      28
+     ],
+     "realm_names": [
+      "Napoli"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "Portugal",
+     "display_name": "Португалия",
+     "capital_realm": 56,
+     "capital_name": "Tago",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      155,
+      56
+     ],
+     "realm_names": [
+      "Lisbon",
+      "Tago"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "Leon",
+     "display_name": "Леон",
+     "capital_realm": 93,
+     "capital_name": "Leon",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      93
+     ],
+     "realm_names": [
+      "Leon"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "Tunisia",
+     "display_name": "Тунис",
+     "capital_realm": 130,
+     "capital_name": "Tunisia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      137,
+      130
+     ],
+     "realm_names": [
+      "Tripoli",
+      "Tunisia"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "Bulgaria",
+     "display_name": "Болгария",
+     "capital_realm": 5,
+     "capital_name": "Moesia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      94,
+      90,
+      39,
+      5
+     ],
+     "realm_names": [
+      "Macedonia",
+      "Bdin",
+      "Karvuna",
+      "Moesia"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "Berbers",
+     "display_name": "Берберия",
+     "capital_realm": 140,
+     "capital_name": "West Sahara",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      142,
+      140
+     ],
+     "realm_names": [
+      "East Sahara",
+      "West Sahara"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "Fatimids",
+     "display_name": "Египет",
+     "capital_realm": 139,
+     "capital_name": "Benghazi",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      146,
+      145,
+      144,
+      143,
+      141,
+      139
+     ],
+     "realm_names": [
+      "Sinai",
+      "Alexandria",
+      "Cairo",
+      "Al Alamein",
+      "Cyrenaica",
+      "Benghazi"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "Jerusalem",
+     "display_name": "Иерусалим",
+     "capital_realm": 138,
+     "capital_name": "Palestina",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      138
+     ],
+     "realm_names": [
+      "Palestina"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "Cyprus",
+     "display_name": "Кипр",
+     "capital_realm": 129,
+     "capital_name": "Cyprus",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      129
+     ],
+     "realm_names": [
+      "Cyprus"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "Damask",
+     "display_name": "Дамаск",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 39,
+     "name": "Antioch",
+     "display_name": "Антиохия",
+     "capital_realm": 127,
+     "capital_name": "Antioch",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      127
+     ],
+     "realm_names": [
+      "Antioch"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "Armenia",
+     "display_name": "Армения",
+     "capital_realm": 128,
+     "capital_name": "Kilikia",
+     "religion_raw": "0,1",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      128
+     ],
+     "realm_names": [
+      "Kilikia"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "Seljuks",
+     "display_name": "Анатолия",
+     "capital_realm": 123,
+     "capital_name": "Armenia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      126,
+      125,
+      124,
+      123
+     ],
+     "realm_names": [
+      "Cappadocia",
+      "Kurdistan",
+      "Rum",
+      "Armenia"
+     ]
+    },
+    {
+     "id": 43,
+     "name": "Lithuania",
+     "display_name": "Литва",
+     "capital_realm": 22,
+     "capital_name": "Samogita",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      161,
+      22
+     ],
+     "realm_names": [
+      "Vilnus",
+      "Samogita"
+     ]
+    },
+    {
+     "id": 44,
+     "name": "Novgorod",
+     "display_name": "Новгород",
+     "capital_realm": 46,
+     "capital_name": "Nyland",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      165,
+      106,
+      105,
+      65,
+      46
+     ],
+     "realm_names": [
+      "Karelia",
+      "Olonets",
+      "Arkhangelsk",
+      "Novgorod",
+      "Nyland"
+     ]
+    },
+    {
+     "id": 45,
+     "name": "Golden Horde",
+     "display_name": "Орда",
+     "capital_realm": 115,
+     "capital_name": "Saratov",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      119,
+      118,
+      117,
+      116,
+      115
+     ],
+     "realm_names": [
+      "Azov",
+      "Perjaslavl",
+      "Lugansk",
+      "Volgograd",
+      "Saratov"
+     ]
+    },
+    {
+     "id": 46,
+     "name": "Ryazan",
+     "display_name": "Рязань",
+     "capital_realm": 111,
+     "capital_name": "Ryazan",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      113,
+      112,
+      111
+     ],
+     "realm_names": [
+      "Tambov",
+      "Ufa",
+      "Ryazan"
+     ]
+    },
+    {
+     "id": 47,
+     "name": "Kazan",
+     "display_name": "Казань",
+     "capital_realm": 109,
+     "capital_name": "Kazan",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      109
+     ],
+     "realm_names": [
+      "Kazan"
+     ]
+    },
+    {
+     "id": 48,
+     "name": "Bagdad",
+     "display_name": "Багдад",
+     "capital_realm": 72,
+     "capital_name": "Arabia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      166,
+      136,
+      131,
+      72
+     ],
+     "realm_names": [
+      "Syria",
+      "Jordan",
+      "Lebanon",
+      "Arabia"
+     ]
+    },
+    {
+     "id": 49,
+     "name": "Georgia",
+     "display_name": "Грузия",
+     "capital_realm": 121,
+     "capital_name": "Georgia",
+     "religion_raw": "0,1",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      122,
+      121
+     ],
+     "realm_names": [
+      "Kuban",
+      "Georgia"
+     ]
+    },
+    {
+     "id": 50,
+     "name": "Syria",
+     "display_name": "Сирия",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 51,
+     "name": "Cumans",
+     "display_name": "Дешт-Кипчак",
+     "capital_realm": 55,
+     "capital_name": "Moldavia",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      120,
+      75,
+      60,
+      55
+     ],
+     "realm_names": [
+      "Crimea",
+      "Dacia",
+      "Yedisan",
+      "Moldavia"
+     ]
+    },
+    {
+     "id": 52,
+     "name": "Brittany",
+     "display_name": "Бретань",
+     "capital_realm": 104,
+     "capital_name": "Bretagne",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      104
+     ],
+     "realm_names": [
+      "Bretagne"
+     ]
+    },
+    {
+     "id": 53,
+     "name": "Wales",
+     "display_name": "Уэльс",
+     "capital_realm": 71,
+     "capital_name": "Cambria",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      71
+     ],
+     "realm_names": [
+      "Cambria"
+     ]
+    },
+    {
+     "id": 54,
+     "name": "Pomerania",
+     "display_name": "Померания",
+     "capital_realm": 8,
+     "capital_name": "Pomerania",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      8
+     ],
+     "realm_names": [
+      "Pomerania"
+     ]
+    },
+    {
+     "id": 55,
+     "name": "Sweden",
+     "display_name": "Швеция",
+     "capital_realm": 3,
+     "capital_name": "Norrland",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      150,
+      149,
+      85,
+      3
+     ],
+     "realm_names": [
+      "Svealand",
+      "Finland",
+      "Gotland",
+      "Norrland"
+     ]
+    },
+    {
+     "id": 56,
+     "name": "Epir",
+     "display_name": "Эпир",
+     "capital_realm": 32,
+     "capital_name": "Epirus",
+     "religion_raw": "0,1",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      32
+     ],
+     "realm_names": [
+      "Epirus"
+     ]
+    },
+    {
+     "id": 57,
+     "name": "Latins",
+     "display_name": "Романия",
+     "capital_realm": 44,
+     "capital_name": "Thrace",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      44
+     ],
+     "realm_names": [
+      "Thrace"
+     ]
+    },
+    {
+     "id": 58,
+     "name": "Saloniki",
+     "display_name": "Салоники",
+     "capital_realm": 13,
+     "capital_name": "Solun",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      13
+     ],
+     "realm_names": [
+      "Solun"
+     ]
+    },
+    {
+     "id": 59,
+     "name": "Athens",
+     "display_name": "Греция",
+     "capital_realm": 101,
+     "capital_name": "Hellas",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      101
+     ],
+     "realm_names": [
+      "Hellas"
+     ]
+    },
+    {
+     "id": 60,
+     "name": "Bohemia",
+     "display_name": "Богемия",
+     "capital_realm": 33,
+     "capital_name": "Bohemia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      61,
+      33
+     ],
+     "realm_names": [
+      "Moravia",
+      "Bohemia"
+     ]
+    },
+    {
+     "id": 61,
+     "name": "Trebizond",
+     "display_name": "Трапезунд",
+     "capital_realm": 43,
+     "capital_name": "Sinope",
+     "religion_raw": "0,1",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      154,
+      43
+     ],
+     "realm_names": [
+      "Trebizond",
+      "Sinope"
+     ]
+    },
+    {
+     "id": 62,
+     "name": "Venice",
+     "display_name": "Венеция",
+     "capital_realm": 53,
+     "capital_name": "Crete",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      76,
+      53
+     ],
+     "realm_names": [
+      "Venice",
+      "Crete"
+     ]
+    },
+    {
+     "id": 63,
+     "name": "Genoa",
+     "display_name": "Генуя",
+     "capital_realm": 12,
+     "capital_name": "Genoa",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      41,
+      12
+     ],
+     "realm_names": [
+      "Corsica",
+      "Genoa"
+     ]
+    },
+    {
+     "id": 64,
+     "name": "Sicily",
+     "display_name": "Сицилия",
+     "capital_realm": 57,
+     "capital_name": "Sicily",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      74,
+      57
+     ],
+     "realm_names": [
+      "Appulia",
+      "Sicily"
+     ]
+    },
+    {
+     "id": 65,
+     "name": "Navarra",
+     "display_name": "Наварра",
+     "capital_realm": 2,
+     "capital_name": "Navarra",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      2
+     ],
+     "realm_names": [
+      "Navarra"
+     ]
+    }
+   ],
+   "relations_state_relation_trade_counts": [
+    [
+     [
+      "3",
+      "0",
+      "0"
+     ],
+     1581
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     15
+    ]
+   ],
+   "relations_non_default": [
+    {
+     "pair": "9,10",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "4"
+    },
+    {
+     "pair": "9,15",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "0"
+    },
+    {
+     "pair": "16,22",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "3"
+    },
+    {
+     "pair": "17,33",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "3"
+    },
+    {
+     "pair": "23,45",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "3"
+    },
+    {
+     "pair": "23,46",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "7"
+    },
+    {
+     "pair": "45,46",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "3"
+    },
+    {
+     "pair": "23,47",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "2"
+    },
+    {
+     "pair": "45,47",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "0"
+    },
+    {
+     "pair": "8,52",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "1"
+    },
+    {
+     "pair": "1,53",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "2"
+    },
+    {
+     "pair": "9,54",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "2"
+    },
+    {
+     "pair": "57,58",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "1"
+    },
+    {
+     "pair": "57,59",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "0"
+    },
+    {
+     "pair": "9,60",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "4"
+    }
+   ],
+   "vassals": {
+    "Brittany": "France",
+    "Wales": "England",
+    "Pomerania": "Germany",
+    "Bohemia": "Germany",
+    "Croatia": "Hungary",
+    "Athens": "Latins",
+    "Saloniki": "Latins",
+    "Kazan": "Golden Horde",
+    "Ryazan": "Golden Horde",
+    "Muscovy": "Golden Horde",
+    "Serbia": "Bulgaria",
+    "Switzerland": "Germany",
+    "Italy": "Germany"
+   }
+  },
+  "1200": {
+   "_source": "Maps/Europe/map/kingdoms_1200.ini",
+   "header": {
+    "count": "72",
+    "last": "71",
+    "devlevel": "75"
+   },
+   "kingdoms": [
+    {
+     "id": 1,
+     "name": "England",
+     "display_name": "Англия",
+     "capital_realm": 34,
+     "capital_name": "Acquitaine",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 1,
+     "realm_ids": [
+      97,
+      95,
+      87,
+      81,
+      50,
+      34
+     ],
+     "realm_names": [
+      "Kent",
+      "Cornwall",
+      "York",
+      "Anglia",
+      "Mercia",
+      "Acquitaine"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Wales",
+     "display_name": "Уэльс",
+     "capital_realm": 71,
+     "capital_name": "Cambria",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      71
+     ],
+     "realm_names": [
+      "Cambria"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Scotland",
+     "display_name": "Шотландия",
+     "capital_realm": 35,
+     "capital_name": "Strathclyde",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      96,
+      35
+     ],
+     "realm_names": [
+      "Highlands",
+      "Strathclyde"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "Ulster",
+     "display_name": "Ольстер",
+     "capital_realm": 91,
+     "capital_name": "Ulster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      91
+     ],
+     "realm_names": [
+      "Ulster"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "Castilia",
+     "display_name": "Кастилия",
+     "capital_realm": 16,
+     "capital_name": "Castilia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      93,
+      36,
+      16,
+      89
+     ],
+     "realm_names": [
+      "Leon",
+      "Toledo",
+      "Castilia",
+      "Andalucia"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "Aragon",
+     "display_name": "Арагон",
+     "capital_realm": 45,
+     "capital_name": "Saragosa",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      68,
+      45,
+      63,
+      57,
+      77
+     ],
+     "realm_names": [
+      "Catalonia",
+      "Saragosa",
+      "Valencia",
+      "Sicily",
+      "Sardenia"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "Portugal",
+     "display_name": "Португалия",
+     "capital_realm": 56,
+     "capital_name": "Tago",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      155,
+      56
+     ],
+     "realm_names": [
+      "Lisbon",
+      "Tago"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "France",
+     "display_name": "Франция",
+     "capital_realm": 10,
+     "capital_name": "Champagne",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      98,
+      82,
+      70,
+      62,
+      58,
+      10,
+      156
+     ],
+     "realm_names": [
+      "Anjou",
+      "Languedoc",
+      "Normandy",
+      "Lorraine",
+      "Orlean",
+      "Champagne",
+      "Auvergne"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "Germany",
+     "display_name": "Германия",
+     "capital_realm": 30,
+     "capital_name": "Bavaria",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      158,
+      100,
+      86,
+      42,
+      30
+     ],
+     "realm_names": [
+      "Wurtemberg",
+      "Alsace",
+      "Franconia",
+      "Saxony",
+      "Bavaria"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "Tuscany",
+     "display_name": "Тоскана",
+     "capital_realm": 64,
+     "capital_name": "Tuscany",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      64
+     ],
+     "realm_names": [
+      "Tuscany"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "Papacy",
+     "display_name": "Ватикан",
+     "capital_realm": 78,
+     "capital_name": "Rome",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      78
+     ],
+     "realm_names": [
+      "Rome"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "Naples",
+     "display_name": "Неаполь",
+     "capital_realm": 28,
+     "capital_name": "Napoli",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      74,
+      28
+     ],
+     "realm_names": [
+      "Appulia",
+      "Napoli"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "Danemark",
+     "display_name": "Дания",
+     "capital_realm": 52,
+     "capital_name": "Zealand",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      54,
+      52
+     ],
+     "realm_names": [
+      "Jutland",
+      "Zealand"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "Norway",
+     "display_name": "Норвегия",
+     "capital_realm": 9,
+     "capital_name": "Oslo",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      14,
+      9,
+      168
+     ],
+     "realm_names": [
+      "Trondelag",
+      "Oslo",
+      "Hordaland"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "Switzerland",
+     "display_name": "Швейцария",
+     "capital_realm": 37,
+     "capital_name": "Helvetia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      37
+     ],
+     "realm_names": [
+      "Helvetia"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "Croatia",
+     "display_name": "Хорватия",
+     "capital_realm": 24,
+     "capital_name": "Istria",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      24,
+      17
+     ],
+     "realm_names": [
+      "Istria",
+      "Dalmatia"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "Serbia",
+     "display_name": "Сербия",
+     "capital_realm": 25,
+     "capital_name": "Raska",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      151,
+      94,
+      25,
+      32
+     ],
+     "realm_names": [
+      "Zeta",
+      "Macedonia",
+      "Raska",
+      "Epirus"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "Turnovo",
+     "display_name": "Тырново",
+     "capital_realm": 5,
+     "capital_name": "Moesia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      5
+     ],
+     "realm_names": [
+      "Moesia"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "Byzantia",
+     "display_name": "Византия",
+     "capital_realm": 13,
+     "capital_name": "Solun",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      84,
+      13,
+      44
+     ],
+     "realm_names": [
+      "Nicaea",
+      "Solun",
+      "Thrace"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "Poland",
+     "display_name": "Польша",
+     "capital_realm": 19,
+     "capital_name": "Krakow",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      162,
+      69,
+      48,
+      38,
+      19,
+      7
+     ],
+     "realm_names": [
+      "Galicia",
+      "Sylezia",
+      "Volhynia",
+      "Mazovia",
+      "Krakow",
+      "Podole"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "Hungary",
+     "display_name": "Венгрия",
+     "capital_realm": 18,
+     "capital_name": "Buda",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      67,
+      153,
+      73,
+      40,
+      23,
+      18,
+      80
+     ],
+     "realm_names": [
+      "Panonia",
+      "Hungaria",
+      "Transylvania",
+      "Banat",
+      "Carpatia",
+      "Buda",
+      "Bosnia"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "Muscovy",
+     "display_name": "Москва",
+     "capital_realm": 6,
+     "capital_name": "Polotsk",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      113,
+      111,
+      103,
+      6,
+      109,
+      107,
+      110,
+      112
+     ],
+     "realm_names": [
+      "Tambov",
+      "Ryazan",
+      "Muscovy",
+      "Polotsk",
+      "Kazan",
+      "Vladimir",
+      "Iaroslavl",
+      "Ufa"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "Lithuania",
+     "display_name": "Литва",
+     "capital_realm": 161,
+     "capital_name": "Vilnus",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      51,
+      161,
+      88,
+      47,
+      26,
+      164,
+      22
+     ],
+     "realm_names": [
+      "Turov",
+      "Vilnus",
+      "Smolensk",
+      "Chernigov",
+      "Kiev",
+      "Lviv",
+      "Samogita"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "Moldavia",
+     "display_name": "Молдавия",
+     "capital_realm": 55,
+     "capital_name": "Moldavia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      55
+     ],
+     "realm_names": [
+      "Moldavia"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "Wallachia",
+     "display_name": "Валахия",
+     "capital_realm": 75,
+     "capital_name": "Dacia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      75
+     ],
+     "realm_names": [
+      "Dacia"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "Teuton order",
+     "display_name": "Ливония",
+     "capital_realm": 20,
+     "capital_name": "Prussia",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [
+      160,
+      20,
+      8,
+      59,
+      148
+     ],
+     "realm_names": [
+      "Kurland",
+      "Prussia",
+      "Pomerania",
+      "Livonia",
+      "Estonia"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "Epirus",
+     "display_name": "Эпир",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 29,
+     "name": "Latins",
+     "display_name": "Романия",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 1000,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 30,
+     "name": "Navarra",
+     "display_name": "Наварра",
+     "capital_realm": 2,
+     "capital_name": "Navarra",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      2
+     ],
+     "realm_names": [
+      "Navarra"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "Granada",
+     "display_name": "Гранада",
+     "capital_realm": 1,
+     "capital_name": "Granada",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      1
+     ],
+     "realm_names": [
+      "Granada"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "Morocco",
+     "display_name": "Марокко",
+     "capital_realm": 147,
+     "capital_name": "Marakesh",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      147,
+      134,
+      135
+     ],
+     "realm_names": [
+      "Marakesh",
+      "Fez",
+      "Tangiers"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "Fez",
+     "display_name": "Фес",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 34,
+     "name": "Algeires",
+     "display_name": "Алжир",
+     "capital_realm": 132,
+     "capital_name": "Al Djazair",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      142,
+      140,
+      133,
+      132
+     ],
+     "realm_names": [
+      "East Sahara",
+      "West Sahara",
+      "Oran",
+      "Al Djazair"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "Tunisia",
+     "display_name": "Тунис",
+     "capital_realm": 130,
+     "capital_name": "Tunisia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      141,
+      137,
+      130
+     ],
+     "realm_names": [
+      "Cyrenaica",
+      "Tripoli",
+      "Tunisia"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "Mameluks",
+     "display_name": "Египет",
+     "capital_realm": 127,
+     "capital_name": "Antioch",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      146,
+      145,
+      144,
+      143,
+      139,
+      131,
+      127,
+      138
+     ],
+     "realm_names": [
+      "Sinai",
+      "Alexandria",
+      "Cairo",
+      "Al Alamein",
+      "Benghazi",
+      "Lebanon",
+      "Antioch",
+      "Palestina"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "Ilkhanids",
+     "display_name": "Персия",
+     "capital_realm": 136,
+     "capital_name": "Jordan",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      136,
+      166,
+      72
+     ],
+     "realm_names": [
+      "Jordan",
+      "Syria",
+      "Arabia"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "Cyprus",
+     "display_name": "Кипр",
+     "capital_realm": 129,
+     "capital_name": "Cyprus",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      129
+     ],
+     "realm_names": [
+      "Cyprus"
+     ]
+    },
+    {
+     "id": 39,
+     "name": "Venice",
+     "display_name": "Венеция",
+     "capital_realm": 53,
+     "capital_name": "Crete",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      163,
+      76,
+      53
+     ],
+     "realm_names": [
+      "Carinthia",
+      "Venice",
+      "Crete"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "Trebizond",
+     "display_name": "Трапезунд",
+     "capital_realm": 154,
+     "capital_name": "Trebizond",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      154
+     ],
+     "realm_names": [
+      "Trebizond"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "Karaman",
+     "display_name": "Караман",
+     "capital_realm": 128,
+     "capital_name": "Kilikia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      128
+     ],
+     "realm_names": [
+      "Kilikia"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "Ottomans",
+     "display_name": "Порта",
+     "capital_realm": 21,
+     "capital_name": "Anatolia",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      21,
+      43,
+      79,
+      126
+     ],
+     "realm_names": [
+      "Anatolia",
+      "Sinope",
+      "Antalya",
+      "Cappadocia"
+     ]
+    },
+    {
+     "id": 43,
+     "name": "Armenia",
+     "display_name": "Армения",
+     "capital_realm": 123,
+     "capital_name": "Armenia",
+     "religion_raw": "0,1",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      123
+     ],
+     "realm_names": [
+      "Armenia"
+     ]
+    },
+    {
+     "id": 44,
+     "name": "Seljuks",
+     "display_name": "Анатолия",
+     "capital_realm": 124,
+     "capital_name": "Rum",
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      125,
+      124
+     ],
+     "realm_names": [
+      "Kurdistan",
+      "Rum"
+     ]
+    },
+    {
+     "id": 45,
+     "name": "Georgia",
+     "display_name": "Грузия",
+     "capital_realm": 121,
+     "capital_name": "Georgia",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      122,
+      121
+     ],
+     "realm_names": [
+      "Kuban",
+      "Georgia"
+     ]
+    },
+    {
+     "id": 46,
+     "name": "Golden Horde",
+     "display_name": "Орда",
+     "capital_realm": 119,
+     "capital_name": "Azov",
+     "religion_raw": "3,6",
+     "religion": "pagan",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      119,
+      118,
+      117,
+      116,
+      115,
+      114,
+      60
+     ],
+     "realm_names": [
+      "Azov",
+      "Perjaslavl",
+      "Lugansk",
+      "Volgograd",
+      "Saratov",
+      "Voronezh",
+      "Yedisan"
+     ]
+    },
+    {
+     "id": 47,
+     "name": "Smolensk",
+     "display_name": "Смоленск",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 48,
+     "name": "Novgorod",
+     "display_name": "Новгород",
+     "capital_realm": 46,
+     "capital_name": "Nyland",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      165,
+      106,
+      105,
+      65,
+      46,
+      108
+     ],
+     "realm_names": [
+      "Karelia",
+      "Olonets",
+      "Arkhangelsk",
+      "Novgorod",
+      "Nyland",
+      "Tver"
+     ]
+    },
+    {
+     "id": 49,
+     "name": "Finland",
+     "display_name": "Суоми",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 50,
+     "name": "Kazan",
+     "display_name": "Казань",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 51,
+     "name": "Hannover",
+     "display_name": "Мекленбург",
+     "capital_realm": 152,
+     "capital_name": "Hannover",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      152
+     ],
+     "realm_names": [
+      "Hannover"
+     ]
+    },
+    {
+     "id": 52,
+     "name": "Brandenburg",
+     "display_name": "Бранденбург",
+     "capital_realm": 11,
+     "capital_name": "Brandenburg",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      11
+     ],
+     "realm_names": [
+      "Brandenburg"
+     ]
+    },
+    {
+     "id": 53,
+     "name": "Bohemia",
+     "display_name": "Богемия",
+     "capital_realm": 33,
+     "capital_name": "Bohemia",
+     "religion_raw": "1,1",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      61,
+      33
+     ],
+     "realm_names": [
+      "Moravia",
+      "Bohemia"
+     ]
+    },
+    {
+     "id": 54,
+     "name": "Austria",
+     "display_name": "Австрия",
+     "capital_realm": 4,
+     "capital_name": "Salzburg",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      49,
+      15,
+      4
+     ],
+     "realm_names": [
+      "Austria",
+      "Tyrolia",
+      "Salzburg"
+     ]
+    },
+    {
+     "id": 55,
+     "name": "Burgundy",
+     "display_name": "Бургундия",
+     "capital_realm": 92,
+     "capital_name": "Burgundy",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      92
+     ],
+     "realm_names": [
+      "Burgundy"
+     ]
+    },
+    {
+     "id": 56,
+     "name": "Bdin",
+     "display_name": "Бдин",
+     "capital_realm": 90,
+     "capital_name": "Bdin",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      90
+     ],
+     "realm_names": [
+      "Bdin"
+     ]
+    },
+    {
+     "id": 57,
+     "name": "Dobrudzha",
+     "display_name": "Добруджа",
+     "capital_realm": 39,
+     "capital_name": "Karvuna",
+     "religion_raw": "0,6",
+     "religion": "orthodox",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      39
+     ],
+     "realm_names": [
+      "Karvuna"
+     ]
+    },
+    {
+     "id": 58,
+     "name": "Genoa",
+     "display_name": "Генуя",
+     "capital_realm": 12,
+     "capital_name": "Genoa",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      120,
+      41,
+      12
+     ],
+     "realm_names": [
+      "Crimea",
+      "Corsica",
+      "Genoa"
+     ]
+    },
+    {
+     "id": 59,
+     "name": "Savoy",
+     "display_name": "Савой",
+     "capital_realm": 66,
+     "capital_name": "Savoy",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      66
+     ],
+     "realm_names": [
+      "Savoy"
+     ]
+    },
+    {
+     "id": 60,
+     "name": "Lombardy",
+     "display_name": "Ломбардия",
+     "capital_realm": 102,
+     "capital_name": "Lombardy",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      102
+     ],
+     "realm_names": [
+      "Lombardy"
+     ]
+    },
+    {
+     "id": 61,
+     "name": "Gelre",
+     "display_name": "Гельдерн",
+     "capital_realm": 27,
+     "capital_name": "Flanders",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      83,
+      27
+     ],
+     "realm_names": [
+      "Frieseland",
+      "Flanders"
+     ]
+    },
+    {
+     "id": 62,
+     "name": "Bosnia",
+     "display_name": "Босния",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 63,
+     "name": "Palatinat",
+     "display_name": "Палатинат",
+     "capital_realm": 157,
+     "capital_name": "Pfalz",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      159,
+      157
+     ],
+     "realm_names": [
+      "Nassau",
+      "Pfalz"
+     ]
+    },
+    {
+     "id": 64,
+     "name": "Syria",
+     "display_name": "Сирия",
+     "capital_realm": 0,
+     "capital_name": null,
+     "religion_raw": "2,6",
+     "religion": "muslim",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [],
+     "realm_names": []
+    },
+    {
+     "id": 65,
+     "name": "Brittany",
+     "display_name": "Бретань",
+     "capital_realm": 104,
+     "capital_name": "Bretagne",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      104
+     ],
+     "realm_names": [
+      "Bretagne"
+     ]
+    },
+    {
+     "id": 66,
+     "name": "Munster",
+     "display_name": "Манстер",
+     "capital_realm": 99,
+     "capital_name": "Munster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      99
+     ],
+     "realm_names": [
+      "Munster"
+     ]
+    },
+    {
+     "id": 67,
+     "name": "Leinster",
+     "display_name": "Ленстер",
+     "capital_realm": 31,
+     "capital_name": "Leinster",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      31
+     ],
+     "realm_names": [
+      "Leinster"
+     ]
+    },
+    {
+     "id": 68,
+     "name": "Sweden",
+     "display_name": "Швеция",
+     "capital_realm": 167,
+     "capital_name": "Skaane",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      167,
+      85,
+      150,
+      3,
+      149
+     ],
+     "realm_names": [
+      "Skaane",
+      "Gotland",
+      "Svealand",
+      "Norrland",
+      "Finland"
+     ]
+    },
+    {
+     "id": 69,
+     "name": "Athens",
+     "display_name": "Греция",
+     "capital_realm": 101,
+     "capital_name": "Hellas",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      101
+     ],
+     "realm_names": [
+      "Hellas"
+     ]
+    },
+    {
+     "id": 70,
+     "name": "Provance",
+     "display_name": "Прованс",
+     "capital_realm": 29,
+     "capital_name": "Provence",
+     "religion_raw": "1,6",
+     "religion": "catholic",
+     "fame": 0,
+     "human_flag": 0,
+     "realm_ids": [
+      29
+     ],
+     "realm_names": [
+      "Provence"
+     ]
+    }
+   ],
+   "relations_state_relation_trade_counts": [
+    [
+     [
+      "3",
+      "0",
+      "0"
+     ],
+     2343
+    ],
+    [
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     3
+    ]
+   ],
+   "relations_non_default": [
+    {
+     "pair": "16,22",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "3"
+    },
+    {
+     "pair": "55,61",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "0"
+    },
+    {
+     "pair": "8,70",
+     "state": "0",
+     "relation": "0",
+     "trade": "0",
+     "borders": "1"
+    }
+   ],
+   "vassals": {
+    "Provance": "France",
+    "Gelre": "Burgundy",
+    "Croatia": "Hungary",
+    "Kazan": "Golden Horde",
+    "Muscovy": "Golden Horde"
+   }
+  }
+ },
+ "map_ini": {
+  "name": "Europe",
+  "version": "1.0",
+  "world": "1",
+  "square": "1",
+  "sizepels": "28672",
+  "seed": "0",
+  "base": "maps/europe",
+  "timestamp": "64432590090154"
+ },
+ "difficulty_levels_ini": {
+  "normal": "3,4"
+ },
+ "devlevels": {
+  "800.0": {
+   "villages": [
+    80
+   ],
+   "zone_levels": [
+    80,
+    18,
+    2
+   ],
+   "castle_levels": [
+    70,
+    23,
+    5,
+    2
+   ],
+   "castle_wall": [
+    5
+   ],
+   "castle_buildings": [
+    0
+   ],
+   "castle_towers": [
+    0
+   ]
+  },
+  "800.1": {
+   "villages": [
+    70
+   ],
+   "zone_levels": [
+    80,
+    18,
+    2
+   ],
+   "castle_levels": [
+    70,
+    23,
+    5,
+    2
+   ],
+   "castle_wall": [
+    15
+   ],
+   "castle_buildings": [
+    10
+   ],
+   "castle_towers": [
+    10
+   ]
+  },
+  "800.2": {
+   "villages": [
+    60
+   ],
+   "zone_levels": [
+    80,
+    18,
+    2
+   ],
+   "castle_levels": [
+    70,
+    23,
+    5,
+    2
+   ],
+   "castle_wall": [
+    25
+   ],
+   "castle_buildings": [
+    20
+   ],
+   "castle_towers": [
+    20
+   ]
+  },
+  "800.3": {
+   "villages": [
+    50
+   ],
+   "zone_levels": [
+    80,
+    18,
+    2
+   ],
+   "castle_levels": [
+    70,
+    23,
+    5,
+    2
+   ],
+   "castle_wall": [
+    35
+   ],
+   "castle_buildings": [
+    30
+   ],
+   "castle_towers": [
+    30
+   ]
+  },
+  "1000.0": {
+   "villages": [
+    65
+   ],
+   "zone_levels": [
+    50,
+    40,
+    10
+   ],
+   "castle_levels": [
+    30,
+    40,
+    20,
+    10
+   ],
+   "castle_wall": [
+    20
+   ],
+   "castle_buildings": [
+    10
+   ],
+   "castle_towers": [
+    10
+   ]
+  },
+  "1000.1": {
+   "villages": [
+    55
+   ],
+   "zone_levels": [
+    50,
+    40,
+    10
+   ],
+   "castle_levels": [
+    30,
+    40,
+    20,
+    10
+   ],
+   "castle_wall": [
+    30
+   ],
+   "castle_buildings": [
+    20
+   ],
+   "castle_towers": [
+    20
+   ]
+  },
+  "1000.2": {
+   "villages": [
+    45
+   ],
+   "zone_levels": [
+    50,
+    40,
+    10
+   ],
+   "castle_levels": [
+    30,
+    40,
+    20,
+    10
+   ],
+   "castle_wall": [
+    40
+   ],
+   "castle_buildings": [
+    30
+   ],
+   "castle_towers": [
+    30
+   ]
+  },
+  "1000.3": {
+   "villages": [
+    35
+   ],
+   "zone_levels": [
+    50,
+    40,
+    10
+   ],
+   "castle_levels": [
+    30,
+    40,
+    20,
+    10
+   ],
+   "castle_wall": [
+    50
+   ],
+   "castle_buildings": [
+    40
+   ],
+   "castle_towers": [
+    40
+   ]
+  },
+  "1200.0": {
+   "villages": [
+    50
+   ],
+   "zone_levels": [
+    30,
+    40,
+    30
+   ],
+   "castle_levels": [
+    10,
+    20,
+    60,
+    10
+   ],
+   "castle_wall": [
+    50
+   ],
+   "castle_buildings": [
+    30
+   ],
+   "castle_towers": [
+    30
+   ]
+  },
+  "1200.1": {
+   "villages": [
+    40
+   ],
+   "zone_levels": [
+    30,
+    40,
+    30
+   ],
+   "castle_levels": [
+    10,
+    20,
+    60,
+    10
+   ],
+   "castle_wall": [
+    60
+   ],
+   "castle_buildings": [
+    60
+   ],
+   "castle_towers": [
+    40
+   ]
+  },
+  "1200.2": {
+   "villages": [
+    30
+   ],
+   "zone_levels": [
+    30,
+    40,
+    30
+   ],
+   "castle_levels": [
+    10,
+    20,
+    60,
+    10
+   ],
+   "castle_wall": [
+    70
+   ],
+   "castle_buildings": [
+    70
+   ],
+   "castle_towers": [
+    50
+   ]
+  },
+  "1200.3": {
+   "villages": [
+    20
+   ],
+   "zone_levels": [
+    30,
+    40,
+    30
+   ],
+   "castle_levels": [
+    10,
+    20,
+    60,
+    10
+   ],
+   "castle_wall": [
+    80
+   ],
+   "castle_buildings": [
+    80
+   ],
+   "castle_towers": [
+    60
+   ]
+  }
+ }
+}

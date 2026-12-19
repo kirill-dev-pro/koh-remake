@@ -1,0 +1,618 @@
+{
+ "goods": [
+  {
+   "id": "wax",
+   "name": "Воск",
+   "description": "Воск - товар, используемый для изготовления качественных свечей и полировочных материалов. Он также применяется при изготовлении снастей. Воск очищают в воскобойне.",
+   "produced_by": [
+    "wax maker"
+   ],
+   "used_by_advantages": [
+    "great cathedral",
+    "silk route",
+    "age of discoveries",
+    "crop rotation",
+    "urbanization"
+   ],
+   "_source": "Defs/economy/valuables.in2 [wax]"
+  },
+  {
+   "id": "honey",
+   "name": "Мед",
+   "description": "Мед - товар, который не портится благодаря высокому содержанию сахара. Он используется в народной медицине. Мед производят на пасеках.",
+   "produced_by": [
+    "hives"
+   ],
+   "used_by_advantages": [
+    "silk route",
+    "spring festival"
+   ],
+   "_source": "Defs/economy/valuables.in2 [honey]"
+  },
+  {
+   "id": "wine",
+   "name": "Вино",
+   "description": "Вино - товар, считавшийся в Средние века одним из самых ценных. Главным образом вино потреблялось знатью, так как вода зачастую не годилась для питья. Вино производят на винодельне.",
+   "produced_by": [
+    "winery"
+   ],
+   "used_by_advantages": [
+    "secret order",
+    "spring festival"
+   ],
+   "_source": "Defs/economy/valuables.in2 [wine]"
+  },
+  {
+   "id": "ink",
+   "name": "Чернила",
+   "description": "Чернила - товар, используемый художниками и книжниками для того, чтобы писать книги и рисовать. Чернила изготавливаются в чернильном цехе.",
+   "produced_by": [
+    "ink maker"
+   ],
+   "used_by_advantages": [
+    "secret order",
+    "age of enlightment"
+   ],
+   "_source": "Defs/economy/valuables.in2 [ink]"
+  },
+  {
+   "id": "linen",
+   "name": "Лен",
+   "description": "Лен очень прочен. В Средние века льняное полотно использовалось не только для шитья одежды, но и для изготовления щитов и гамбезонов. Производится в гильдии ткачей.",
+   "produced_by": [
+    "weaver"
+   ],
+   "used_by_advantages": [
+    "silk route",
+    "age of discoveries",
+    "urbanization"
+   ],
+   "_source": "Defs/economy/valuables.in2 [linen]"
+  },
+  {
+   "id": "salt",
+   "name": "Соль",
+   "description": "Соль когда-то была самым ценным товаром из известных человеку, главным образом из-за своих консервирующих качеств. Производится соль на солеварне.",
+   "produced_by": [
+    "brinepit mine"
+   ],
+   "used_by_advantages": [
+    "age of discoveries",
+    "crop rotation",
+    "urbanization"
+   ],
+   "_source": "Defs/economy/valuables.in2 [salt]"
+  },
+  {
+   "id": "silver",
+   "name": "Серебро",
+   "description": "Серебро - товар, используемый для изготовления украшений и утвари. Также серебро составляло основу многих денежных систем. Серебро добывается на серебряных шахтах.",
+   "produced_by": [
+    "silver mine"
+   ],
+   "used_by_advantages": [
+    "glorious conquest",
+    "secret order",
+    "great cathedral",
+    "great fortress",
+    "spring festival"
+   ],
+   "_source": "Defs/economy/valuables.in2 [silver]"
+  },
+  {
+   "id": "hides",
+   "name": "Шкуры",
+   "description": "Шкуры добывают охотники на диких животных, таких как медведи, волки и лисы; используются в качестве сырья для выделки кож. Для сбора шкур необходимы охотничьи домики.",
+   "produced_by": [
+    "hunters huts"
+   ],
+   "used_by_advantages": [
+    "silk route"
+   ],
+   "_source": "Defs/economy/valuables.in2 [hides]"
+  },
+  {
+   "id": "parchment",
+   "name": "Пергамент",
+   "description": "Пергамент - товар, изготавливаемый из телячьей и овечьей кожи; в Средние века служил материалом для изготовления книг. Производится в пергаментных цехах.",
+   "produced_by": [
+    "parchment maker"
+   ],
+   "used_by_advantages": [
+    "secret order",
+    "age of enlightment"
+   ],
+   "_source": "Defs/economy/valuables.in2 [parchment]"
+  },
+  {
+   "id": "books",
+   "name": "Книги с миниатюрами",
+   "description": "Книги с миниатюрами, в которых истории сопровождаются иллюстрациями, изготавливаются в палате книжников.",
+   "produced_by": [
+    "university"
+   ],
+   "used_by_advantages": [
+    "great cathedral",
+    "age of enlightment"
+   ],
+   "_source": "Defs/economy/valuables.in2 [books]"
+  },
+  {
+   "id": "wool",
+   "name": "Шерсть",
+   "description": "Шерсть, состригаемая с овец, отличается водостойкостью. В Средние века она была серьезным источником дохода. Производится в прядильнях.",
+   "produced_by": [
+    "spinnig-wheel"
+   ],
+   "used_by_advantages": [
+    "silk route"
+   ],
+   "_source": "Defs/economy/valuables.in2 [wool]"
+  },
+  {
+   "id": "meat",
+   "name": "Мясо",
+   "description": "Мясо в Средние века было дорогим продуктом, основным продуктом питания горожан были крупы. Продается мясо в лавке мясника.",
+   "produced_by": [
+    "cattle farm"
+   ],
+   "used_by_advantages": [
+    "age of discoveries",
+    "urbanization",
+    "spring festival"
+   ],
+   "_source": "Defs/economy/valuables.in2 [meat]"
+  },
+  {
+   "id": "leather",
+   "name": "Кожа",
+   "description": "Кожа - товар, получаемый дублением шкур. В Средние века кожа была важнейшим материалом для изготовления одежды. Выделывают кожи в дубильне.",
+   "produced_by": [
+    "tannery"
+   ],
+   "used_by_advantages": [
+    "glorious conquest",
+    "crop rotation"
+   ],
+   "_source": "Defs/economy/valuables.in2 [leather]"
+  },
+  {
+   "id": "horses",
+   "name": "Лошади",
+   "description": "Лошади в Средние века являлись самой важной составляющей мощи армии, поскольку без лошадей невозможен набор конницы. Разводят лошадей на конных заводах.",
+   "produced_by": [
+    "horse breed"
+   ],
+   "used_by_advantages": [
+    "glorious conquest",
+    "silk route",
+    "crop rotation"
+   ],
+   "_source": "Defs/economy/valuables.in2 [horses]"
+  },
+  {
+   "id": "statues",
+   "name": "Скульптуры",
+   "description": "Скульптуры помогают нам создать представление о культуре Средних веков. Их создают мастера из цеха скульпторов.",
+   "produced_by": [
+    "sculptors guild"
+   ],
+   "used_by_advantages": [
+    "great cathedral",
+    "great fortress",
+    "spring festival"
+   ],
+   "_source": "Defs/economy/valuables.in2 [statues]"
+  },
+  {
+   "id": "columns",
+   "name": "Колонны",
+   "description": "Колонны - вертикальные столбы, обычно круглые и сделанные из камня. В Средние века применялись для украшения площадей или в качестве памятников. Изготавливаются в цехе каменотесов.",
+   "produced_by": [
+    "stonemason"
+   ],
+   "used_by_advantages": [
+    "great fortress"
+   ],
+   "_source": "Defs/economy/valuables.in2 [columns]"
+  },
+  {
+   "id": "clothes",
+   "name": "Одежда",
+   "description": "Одежда - помимо всего прочего, важный символ статуса. С появлением буржуазии в средневековье увеличился спрос на более разнообразную одежду. Одежду шьют у портного.",
+   "produced_by": [
+    "tailor"
+   ],
+   "used_by_advantages": [
+    "secret order",
+    "age of discoveries",
+    "urbanization"
+   ],
+   "_source": "Defs/economy/valuables.in2 [clothes]"
+  },
+  {
+   "id": "tackling",
+   "name": "Снасти",
+   "description": "Снасти - товар, приобретающий в Средние века с ростом перевозок по морю огромное значение. Снасти изготавливаются в такелажной лавке.",
+   "produced_by": [
+    "tackling maker"
+   ],
+   "used_by_advantages": [
+    "age of discoveries"
+   ],
+   "_source": "Defs/economy/valuables.in2 [tackling]"
+  },
+  {
+   "id": "dyes",
+   "name": "Краски",
+   "description": "Краски применяются для окраски одежды. В Средние века разноцветную одежду могли себе позволить только люди благородного происхождения. Краски изготавливаются в красильне.",
+   "produced_by": [
+    "dyes workshop"
+   ],
+   "used_by_advantages": [
+    "glorious conquest",
+    "great cathedral",
+    "great fortress"
+   ],
+   "_source": "Defs/economy/valuables.in2 [dyes]"
+  }
+ ],
+ "exotics": [
+  {
+   "id": "gems",
+   "name": "Драгоценные камни",
+   "description": "Драгоценные камни - ценные минералы, ограненные и отшлифованные определенным образом. Они славятся своей красотой и совершенством.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "secret order",
+    "great cathedral"
+   ],
+   "_source": "Defs/economy/exotics.in2 [gems]"
+  },
+  {
+   "id": "silk",
+   "name": "Шелк",
+   "description": "Шелк - ткань из тонких мягких нитей, создаваемых шелковичными червями. В Раннем Средневековье шелк стал очень популярен среди знати.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "glorious conquest",
+    "silk route",
+    "age of enlightment"
+   ],
+   "_source": "Defs/economy/exotics.in2 [silk]"
+  },
+  {
+   "id": "ebony",
+   "name": "Черное дерево",
+   "description": "Черное дерево - легендарная темная древесина. В Средние века большая часть мебели, предназначавшейся для знати, изготавливалась именно из нее.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "great fortress"
+   ],
+   "_source": "Defs/economy/exotics.in2 [ebony]"
+  },
+  {
+   "id": "ivory",
+   "name": "Слоновая кость",
+   "description": "Слоновая кость - бивни слона. Твердая, белая, непрозрачная слоновая кость до изобретения пластика использовалась при изготовлении пуговиц и украшений.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "silk route",
+    "age of enlightment",
+    "great fortress"
+   ],
+   "_source": "Defs/economy/exotics.in2 [ivory]"
+  },
+  {
+   "id": "spices",
+   "name": "Пряности",
+   "description": "Пряности, привозимые из дальних стран, были одним из самых ценных товаров, если учесть, как мало они весили. Иногда они ценились дороже, чем золото.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "urbanization"
+   ],
+   "_source": "Defs/economy/exotics.in2 [spices]"
+  },
+  {
+   "id": "sugar",
+   "name": "Сахар",
+   "description": "Сахар - редкий товар, привезенный крестоносцами из похода в Святую землю.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "spring festival"
+   ],
+   "_source": "Defs/economy/exotics.in2 [sugar]"
+  },
+  {
+   "id": "amber",
+   "name": "Янтарь",
+   "description": "Янтарь - прозрачная окаменевшая смола желто-коричневого цвета. В Средние века этот материал использовался главным образом для изготовления украшений.",
+   "cost": {
+    "gold": 3000
+   },
+   "import_time_ms": 30000,
+   "requires": [
+    "admiralty"
+   ],
+   "used_by_advantages": [
+    "great cathedral"
+   ],
+   "_source": "Defs/economy/exotics.in2 [amber]"
+  }
+ ],
+ "province_features": [
+  {
+   "id": "fish",
+   "name": "Рыбные угодья",
+   "description": "Эта часть побережья богата разнообразными породами рыб. Это дает вам возможность построить здесь рыбную лавку.",
+   "enables_buildings": [
+    "fisherman"
+   ],
+   "_source": "Defs/economy/assets.in2 [fish]"
+  },
+  {
+   "id": "game",
+   "name": "Охотничьи угодья",
+   "description": "Обширные леса, населенные дичью, дают вам возможность построить в этой провинции охотничьи домики.",
+   "enables_buildings": [
+    "hunters huts"
+   ],
+   "_source": "Defs/economy/assets.in2 [game]"
+  },
+  {
+   "id": "pasture",
+   "name": "Пастбища",
+   "description": "Обширные поля, на которых могут пастись овцы и крупный рогатый скот, дают вам возможность построить в этой провинции овцеферму и скотный двор.",
+   "enables_buildings": [
+    "sheep farm",
+    "cattle farm",
+    "horse breed"
+   ],
+   "_source": "Defs/economy/assets.in2 [pasture]"
+  },
+  {
+   "id": "marble deposits",
+   "name": "Залежи мрамора",
+   "description": "Весьма ценные горные области, обладающие залежами мрамора, будут сильно способствовать развитию культуры и быта вашего народа. В провинции, имеющей залежи мрамора, можно устроить карьер.",
+   "enables_buildings": [
+    "quarry"
+   ],
+   "_source": "Defs/economy/assets.in2 [marble deposits]"
+  },
+  {
+   "id": "silver deposits",
+   "name": "Серебряная руда",
+   "description": "В этих горах имеются очень ценные залежи серебряной руды. Это дает вам возможность устроить здесь серебряную шахту.",
+   "enables_buildings": [
+    "silver mine"
+   ],
+   "_source": "Defs/economy/assets.in2 [silver deposits]"
+  },
+  {
+   "id": "sal",
+   "name": "Соль",
+   "description": "В этой местности имеется много соленых озер, не сообщающихся с морем. Концентрация соли в них велика, это дает вам возможность устроить здесь солеварню.",
+   "enables_buildings": [
+    "brinepit mine"
+   ],
+   "_source": "Defs/economy/assets.in2 [sal]"
+  },
+  {
+   "id": "fertile soil",
+   "name": "Плодородные почвы",
+   "description": "В этой местности имеется много плодородных земель, на которых можно выращивать самые разнообразные культуры. Это дает вам возможность устроить здесь пасеки, виноградники и льняные поля.",
+   "enables_buildings": [
+    "hemp field",
+    "vineyard",
+    "hives"
+   ],
+   "_source": "Defs/economy/assets.in2 [fertile soil]"
+  },
+  {
+   "id": "minerals",
+   "name": "Залежи минералов",
+   "description": "В этой местности имеются залежи многих ценных минералов. Это дает вам возможность устроить в вашей провинции красильню и чернильный цех.",
+   "enables_buildings": [
+    "dyes workshop",
+    "ink maker"
+   ],
+   "_source": "Defs/economy/assets.in2 [minerals]"
+  }
+ ],
+ "legacy_misc_design": {
+  "Defs/Misc/valuables.in2": [
+   {
+    "id": "copper",
+    "index": 0
+   },
+   {
+    "id": "tin",
+    "index": 1
+   },
+   {
+    "id": "silver",
+    "index": 2
+   },
+   {
+    "id": "salt",
+    "index": 3
+   },
+   {
+    "id": "marble",
+    "index": 4
+   },
+   {
+    "id": "hides",
+    "index": 5
+   },
+   {
+    "id": "sheep",
+    "index": 6
+   },
+   {
+    "id": "linen",
+    "index": 7
+   },
+   {
+    "id": "herbs",
+    "index": 8
+   },
+   {
+    "id": "ink",
+    "index": 9
+   },
+   {
+    "id": "parchment",
+    "index": 10
+   },
+   {
+    "id": "glass",
+    "index": 11
+   },
+   {
+    "id": "wine",
+    "index": 12
+   },
+   {
+    "id": "honey",
+    "index": 13
+   },
+   {
+    "id": "sulphur",
+    "index": 14
+   },
+   {
+    "id": "wax",
+    "index": 15
+   }
+  ],
+  "Defs/Misc/exotics.in2": [
+   {
+    "id": "gems",
+    "index": 0,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "silk",
+    "index": 1,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "ebony",
+    "index": 2,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "ivory",
+    "index": 3,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "spices",
+    "index": 4,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "sugar",
+    "index": 5,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "amber",
+    "index": 6,
+    "cost": "3000g",
+    "importtime": 30000
+   },
+   {
+    "id": "dyes",
+    "index": 7,
+    "cost": "3000g",
+    "importtime": 30000
+   }
+  ],
+  "Defs/Misc/assets.in2": [
+   {
+    "id": "iron_ore",
+    "index": 0
+   },
+   {
+    "id": "marble",
+    "index": 1
+   },
+   {
+    "id": "silver_ore",
+    "index": 2
+   },
+   {
+    "id": "copper_ore",
+    "index": 3
+   },
+   {
+    "id": "fertile_soil",
+    "index": 4
+   },
+   {
+    "id": "minerals",
+    "index": 5
+   },
+   {
+    "id": "salt",
+    "index": 6
+   },
+   {
+    "id": "fish",
+    "index": 7
+   },
+   {
+    "id": "game",
+    "index": 8
+   },
+   {
+    "id": "oasis",
+    "index": 9
+   }
+  ]
+ }
+}

@@ -1,0 +1,303 @@
+[window]
+class = CEuroMapWnd
+font = tooltips
+style = 0
+wndrectwh = 0,0,1024,768
+backimage = Images/Screens/PlayWnd/Start Europe/background.bmp
+listrectwh = 244,67,600,500
+;old_eng_12
+
+[title]
+class = CBButton
+wndrectwh = 369,2,275,30
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+font = old_eng_18
+text = start_europe;wnd_title
+[/title]
+
+[late]
+class = CBButton
+wndrectwh = 27,116,149,53
+font = old_eng_14
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID|BL_DRAWSHADOW
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+imagesize = 3,2
+image = Images/Screens/PlayWnd/Start Europe/period_button.rle
+stateorder = NRS
+textcolor = 217,189,131,255
+textpushed = 217,189,131,255
+texthigh = 217,189,131,255
+textoffset = -1,6
+text = start_europe;late
+id = 5
+[/late]
+
+[late_title]
+class = CBButton
+wndrectwh = 32,142,140,20
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+font = notices_i
+text = start_europe;map_title_2
+[/late_title]
+
+[high]
+class = CBButton
+wndrectwh = 27,199,149,53
+font = old_eng_14
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID|BL_DRAWSHADOW
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+imagesize = 3,2
+image = Images/Screens/PlayWnd/Start Europe/period_button.rle
+stateorder = NRS
+textoffset = -1,6
+textcolor = 217,189,131,255
+textpushed = 217,189,131,255
+texthigh = 217,189,131,255
+text = start_europe;high
+id = 4
+[/high]
+
+[high_title]
+class = CBButton
+wndrectwh = 32,225,140,20
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+font = notices_i
+text = start_europe;map_title_1
+[/high_title]
+
+[early]
+class = CBButton
+wndrectwh = 27,282,149,53
+font = old_eng_14
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID|BL_DRAWSHADOW
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+imagesize = 3,2
+image = Images/Screens/PlayWnd/Start Europe/period_button.rle
+stateorder = NRS
+textoffset = -1,6
+textcolor = 217,189,131,255
+textpushed = 217,189,131,255
+texthigh = 217,189,131,255
+text = start_europe;early
+id = 3
+[/early]
+
+[early_title]
+class = CBButton
+wndrectwh = 32,307,140,20
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+font = notices_i
+text = start_europe;map_title_0
+[/early_title]
+
+[view_map]
+class = CBButton
+wndrectwh = 876,226,85,85
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+imagesize = 3,2
+image = Images/Screens/PlayWnd/Start Europe/but_map.rle
+stateorder = NRS
+id = 15
+[/view_map]
+
+[view_list]
+class = CBButton
+wndrectwh = 876,132,85,85
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+imagesize = 3,2
+image = Images/Screens/PlayWnd/Start Europe/but_kingdoms.rle
+stateorder = NRS
+id = 16
+[/view_list]
+
+[difficuly]
+class = CBButton
+wndrectwh = 822,344,200,20
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+textcolor = 217,189,131,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+font = old_eng_12
+text = start_europe;difficuly
+[/difficuly]
+
+[easy]
+class = CBButton
+wndrectwh = 860,385,100,33
+textcolor = 217,189,131,255
+textpushed = 237,209,161,255
+texthigh = 237,209,161,255
+font = old_eng_12
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+image = Images/Screens/PlayWnd/Start Europe/small_radio.rle
+textoffset = 25,-3
+text = start_europe;tab_easy
+id = 6
+[/easy]
+
+[normal]
+class = CBButton
+wndrectwh = 860,425,100,33
+textcolor = 217,189,131,255
+textpushed = 237,209,161,255
+texthigh = 237,209,161,255
+font = old_eng_12
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+image = Images/Screens/PlayWnd/Start Europe/small_radio.rle
+textoffset = 25,-3
+text = start_europe;tab_normal
+id = 7
+[/normal]
+
+[hard]
+class = CBButton
+wndrectwh = 860,466,100,33
+textcolor = 217,189,131,255
+textpushed = 237,209,161,255
+texthigh = 237,209,161,255
+font = old_eng_12
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+image = Images/Screens/PlayWnd/Start Europe/small_radio.rle
+textoffset = 25,-3
+text = start_europe;tab_hard
+id = 8
+[/hard]
+
+[pause]
+class = CBButton
+wndrectwh = 793,619,200,31
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+imagesize = 1,2
+font = mon_cor_12
+image = Images/Screens/PlayWnd/Start Europe/big_radio.rle
+textoffset = 40,-1
+textcolor = 217,189,131,255
+textpushed = 237,209,161,255
+texthigh = 237,209,161,255
+text = start_europe;pause
+id = 17
+[/pause]
+
+[kingdoms_list]
+class = CHolderWnd
+wndrectwh = 236,87,240,225
+style = WL_TRANSPARENT
+textcolor = 0,0,0,255
+backcolor = 154,55,55,255
+font = mon_cor_12
+id = 9
+[/kingdoms_list]
+
+[selected_name]
+class = CBButton
+wndrectwh = 310,589,410,30
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+font = old_eng_18
+text = start_europe;selected_info
+id = 18
+[/selected_name]
+
+[left_shield]
+class = CShieldBtn
+wndrectwh = 251,625,67,83
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+id = 19
+[/left_shield]
+
+[right_shield]
+class = CShieldBtn
+wndrectwh = 719,625,67,83
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+id = 20
+[/right_shield]
+
+[info_list]
+class = CBListBox
+wndrectwh = 316,623,400,120
+font = notices
+textcolor = 217,189,131,255
+textdisabled = 217,189,131,255
+style = WL_TRANSPARENT
+id = 11
+  [child_0]
+  class = CBScrollBar
+  style = 1179665
+  textcolor = 0,0,0,0
+  backcolor = 0,0,0,0
+  btns_stateorder = NRS
+  backimage = Images/Screens/PlayWnd/Start Europe/slider.bmp
+  backoffset = 5,15
+  prev_image = Images/Screens/PlayWnd/Start Europe/arrow_up.rle
+  prev_imagesize = 3,1
+  next_image = Images/Screens/PlayWnd/Start Europe/arrow_down.rle
+  next_imagesize = 3,1
+  thumb_image = Images/Screens/PlayWnd/Start Europe/slider.rle
+  thumb_imagesize = 1,1
+  [/child_0]
+[/info_list]
+
+[political_map]
+class = CIntroPolMapWnd
+wndrectwh = 225,66,578,501
+style = WL_GRABFOCUS|WL_TRANSPARENT|WL_HIDDEN
+id = 100
+[/political_map]
+
+[play]
+class = CBButton
+wndrectwh = 861,687,126,53
+font = msg_body
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+textcolor = 0,0,0,255
+textpushed = 0,0,0,255
+texthigh = 0,0,0,255
+textdisabled = 80,80,80,255
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+imagesize = 2,1
+image = Images/Screens/PlayWnd/Start Europe/button_play.rle
+stateorder = NR
+text = start_europe;btn_play
+id = 1
+[/play]
+
+[back]
+class = CBButton
+wndrectwh = 35,687,126,53
+font = msg_body
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+shadowcolor = 180,180,180,80
+shadowoffset = 1,1
+textcolor = 0,0,0,255
+textpushed = 0,0,0,255
+texthigh = 0,0,0,255
+textdisabled = 80,80,80,255
+imagesize = 2,1
+image = Images/Screens/PlayWnd/Start Europe/button_back.rle
+stateorder = NR
+text = start_europe;btn_back
+id = 2
+[/back]
+
+[/window]

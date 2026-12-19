@@ -1,0 +1,110 @@
+[window]
+class = CMainMenuDlg
+style = WL_TRANSPARENT
+wndrectwh = -1,-1,408,510
+font = cel_gara_14
+backimage_clr = images/screens/playwnd/main/back.rle
+
+[prefs]
+class = CBButton
+wndrectwh = 74,67,267,61
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+image = images/screens/playwnd/main/button.rle
+imagesize = 3,1
+textcolor = 245,227,168,255
+textpushed = 250,250,200,255
+texthigh = 250,250,200,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+id = 1013
+text = menu_dlg_new;menu_prefs
+stateorder = NRS
+[/prefs]
+
+[save]
+class = CBButton
+wndrectwh = 74,126,267,61
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+image = images/screens/playwnd/main/button.rle
+imagesize = 3,1
+textcolor = 245,227,168,255
+textpushed = 250,250,200,255
+texthigh = 250,250,200,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+id = 1001
+text = menu_dlg_new;game_save
+stateorder = NRS
+[/save]
+
+[load]
+class = CBButton
+wndrectwh = 74,185,267,61
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+image = images/screens/playwnd/main/button.rle
+imagesize = 3,1
+textcolor = 245,227,168,255
+textpushed = 250,250,200,255
+texthigh = 250,250,200,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+id = 1002
+text = menu_dlg_new;game_load
+stateorder = NRS
+[/load]
+
+[retire]
+class = CBButton
+wndrectwh = 74,244,267,61
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+image = images/screens/playwnd/main/button.rle
+imagesize = 3,1
+textcolor = 245,227,168,255
+textpushed = 250,250,200,255
+texthigh = 250,250,200,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+id = 1008
+text = menu_dlg_new;game_retire
+stateorder = NRS
+[/retire]
+
+[back]
+class = CBButton
+wndrectwh = 118,440,180,36
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+textcolor = 245,227,168,255
+textpushed = 250,250,200,255
+texthigh = 250,250,200,255
+id = 9999
+text = menu_dlg_new;me_back
+[/back]
+
+;[restart]
+;class = CBButton
+;wndrectwh = -1,270,300,36
+;textcolor = 59,54,24,255
+;style = 65552
+;id = 1007
+;text = menu_dlg_new;game_restart
+;[/restart]
+
+;[quit_win]
+;class = CBButton
+;wndrectwh = -1,320,300,36
+;textcolor = 59,54,24,255
+;style = 65552
+;id = 1005
+;text = menu_dlg_new;game_quit_windows
+;[/quit_win]
+
+;[quit_mmenu]
+;class = CBButton
+;wndrectwh = -1,370,300,36
+;textcolor = 59,54,24,255
+;style = 65552
+;id = 1009
+;text = menu_dlg_new;game_quit_menu
+;[/quit_mmenu]
+
+[/window]

@@ -1,0 +1,8772 @@
+{
+ "_units_txt_header": [
+  "UNIT ID",
+  "HP",
+  "DFNCE (m,r)",
+  "CTK melee",
+  "CTK ranged",
+  "DMG melee",
+  "DMG ranged",
+  "ATTRN (d,a)",
+  "SQUAD SIZE",
+  "GOLD  COST",
+  "FOOD COST",
+  "EXP COST",
+  "MP  COST",
+  "RANGE",
+  "WALK SPEED",
+  "RUN SPEED",
+  "STMNA",
+  "MRL",
+  "REQUIRE",
+  "ENG. LVL",
+  "SPECIAL",
+  "Voice"
+ ],
+ "_units_txt_columns": [
+  "id",
+  "hp",
+  "defence",
+  "ctk_melee",
+  "ctk_ranged",
+  "dmg_melee",
+  "dmg_ranged",
+  "attrition",
+  "squad_size",
+  "gold",
+  "food",
+  "exp_cost",
+  "mp_cost",
+  "range",
+  "walk_speed",
+  "run_speed",
+  "stamina",
+  "morale",
+  "require",
+  "engineering_level",
+  "special",
+  "voice"
+ ],
+ "units": [
+  {
+   "id": "militia",
+   "name_units_table": null,
+   "name": "Крестьяне",
+   "description": "Крестьяне - самый дешевый и самый слабый из отрядов. Как правило, они вооружаются вилами; доспехов не носят. Принимать боевые построения не обучены, ходят нестройной толпой. Имеют минимальный боевой дух.",
+   "design_table": {
+    "id": "militia",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 20,
+    "ctk_ranged": 0,
+    "dmg_melee": 10,
+    "dmg_ranged": 0,
+    "attrition": [
+     10
+    ],
+    "squad_size": 40,
+    "gold": 50,
+    "food": 20,
+    "exp_cost": "100%",
+    "mp_cost": 100,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": -2,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": "auxilary units"
+   },
+   "army_units_in2": {
+    "slot": "unit_1",
+    "label": "units;militia",
+    "def_id": null,
+    "choices": [
+     "militia_pitchfork"
+    ],
+    "add": 50,
+    "cost": {
+     "gold": 50,
+     "food": 20
+    },
+    "require_category": null,
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [],
+   "unit_file": {
+    "file": "Defs/Units/Military/militia.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "battle_form": 5,
+    "spawn": "CUnit",
+    "name_ref": "units;militia"
+   },
+   "culture_lists": [
+    "province culture 'berber'",
+    "province culture 'caucasian'",
+    "province culture 'hi arab'",
+    "province culture 'hi baltic'",
+    "province culture 'hi brit'",
+    "province culture 'hi byz'",
+    "province culture 'hi ce'",
+    "province culture 'hi french'",
+    "province culture 'hi german'",
+    "province culture 'hi italy'",
+    "province culture 'hi nord'",
+    "province culture 'hi russ'",
+    "province culture 'hi scot'",
+    "province culture 'hi south slav'",
+    "province culture 'hi spain'",
+    "province culture 'hi turk'",
+    "province culture 'irish'",
+    "province culture 'lo baltic'",
+    "province culture 'lo ce'",
+    "province culture 'lo turk'",
+    "province culture 'low arab'",
+    "province culture 'low brit'",
+    "province culture 'low byz'",
+    "province culture 'low french'",
+    "province culture 'low german'",
+    "province culture 'low italy'",
+    "province culture 'low nord'",
+    "province culture 'low russ'",
+    "province culture 'low scot'",
+    "province culture 'low south slav'",
+    "province culture 'low spain'",
+    "province culture 'mid arab'",
+    "province culture 'mid byz'",
+    "province culture 'mid nord'",
+    "province culture 'mid russ'",
+    "province culture 'poor steppe'",
+    "province culture 'swiss'",
+    "province culture 'welsh'"
+   ],
+   "mp_groups": [
+    "French",
+    "British",
+    "Germanic",
+    "Byzantium",
+    "Balkan",
+    "Italian",
+    "Norse",
+    "Ruissian",
+    "Arabian",
+    "Spanish",
+    "Turkic",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_1]",
+    "Defs/economy/units.in2 [militia]",
+    "Defs/Units/Military/militia.unit"
+   ]
+  },
+  {
+   "id": "swordsman",
+   "name_units_table": null,
+   "name": "Меченосцы",
+   "description": "Меченосцы составляют основу любой армии. Они носят легкие доспехи и вооружены, как несложно догадаться, мечами. Обучение меченосца и его экипировка стоят достаточно дешево, что позволяет вербовать меченосцев в больших количествах.",
+   "design_table": {
+    "id": "swordsman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 60,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 300,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 200,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": "attack_hi_in_forest",
+    "voice": "melee sword"
+   },
+   "army_units_in2": {
+    "slot": "unit_2",
+    "label": "units;swordsman",
+    "def_id": "swordsman",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 200,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "swordsmith"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/swordsman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spawn": "CUnit",
+    "name_ref": "units;swordsman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Crusader'",
+    "kingdom culture 'Lithuania'",
+    "province culture 'caucasian'",
+    "province culture 'hi baltic'",
+    "province culture 'hi brit'",
+    "province culture 'hi french'",
+    "province culture 'hi german'",
+    "province culture 'hi italy'",
+    "province culture 'hi russ'",
+    "province culture 'hi scot'",
+    "province culture 'hi south slav'",
+    "province culture 'hi spain'",
+    "province culture 'hi turk'",
+    "province culture 'irish'",
+    "province culture 'lo baltic'",
+    "province culture 'lo ce'",
+    "province culture 'low brit'",
+    "province culture 'low byz'",
+    "province culture 'low french'",
+    "province culture 'low german'",
+    "province culture 'low italy'",
+    "province culture 'low spain'",
+    "province culture 'mid byz'",
+    "province culture 'mid nord'",
+    "province culture 'mid russ'",
+    "province culture 'swiss'",
+    "province culture 'welsh'"
+   ],
+   "mp_groups": [
+    "French",
+    "British",
+    "Germanic",
+    "Byzantium",
+    "Balkan",
+    "Italian",
+    "Norse",
+    "Ruissian",
+    "Spanish",
+    "Turkic",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_2]",
+    "Defs/economy/units.in2 [swordsman]",
+    "Defs/Units/Military/swordsman.unit"
+   ]
+  },
+  {
+   "id": "man at arms",
+   "name_units_table": null,
+   "name": "Дружинники",
+   "description": "Дружинниками в этой игре называются элитные меченосцы. Они носят прочную броню и вооружены хорошими мечами.",
+   "design_table": {
+    "id": "man at arms",
+    "hp": null,
+    "defence": 5,
+    "ctk_melee": 70,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 300,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "chain mail",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee sword 2"
+   },
+   "army_units_in2": {
+    "slot": "unit_3",
+    "label": "units;man at arms",
+    "def_id": "man at arms",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 200,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "chain mail",
+    "armory",
+    "swordsmith"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/man at arms.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;man at arms"
+   },
+   "culture_lists": [
+    "kingdom culture 'Czech'",
+    "kingdom culture 'English'",
+    "kingdom culture 'French'",
+    "kingdom culture 'Magyar'",
+    "kingdom culture 'Pope'",
+    "province culture 'hi ce'",
+    "province culture 'hi french'",
+    "province culture 'hi german'",
+    "province culture 'hi italy'",
+    "province culture 'hi nord'",
+    "province culture 'hi russ'",
+    "province culture 'low french'",
+    "province culture 'swiss'"
+   ],
+   "mp_groups": [
+    "French",
+    "British",
+    "Germanic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_3]",
+    "Defs/economy/units.in2 [man at arms]",
+    "Defs/Units/Military/man at arms.unit"
+   ]
+  },
+  {
+   "id": "templar",
+   "name_units_table": null,
+   "name": "Храмовники",
+   "description": "Храмовники - тяжелая пехота. Они знамениты своим искусством в обращении с мечом и представляют угрозу даже для самых опытных противников.",
+   "design_table": {
+    "id": "templar",
+    "hp": null,
+    "defence": 30,
+    "ctk_melee": 160,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     50
+    ],
+    "squad_size": 20,
+    "gold": 1000,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": 5,
+    "require": [
+     "church",
+     "chain mail",
+     "swords master"
+    ],
+    "engineering_level": null,
+    "special": "require_catholic",
+    "voice": "norman & templar"
+   },
+   "army_units_in2": {
+    "slot": "unit_4",
+    "label": "units;templar",
+    "def_id": "templar",
+    "choices": [],
+    "add": 20,
+    "cost": {
+     "gold": 300,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "church",
+    "chain mail",
+    "armory",
+    "swords master"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/templar.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;templar"
+   },
+   "culture_lists": [
+    "kingdom culture 'Crusader'"
+   ],
+   "mp_groups": [
+    "French"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_4]",
+    "Defs/economy/units.in2 [templar]",
+    "Defs/Units/Military/templar.unit"
+   ]
+  },
+  {
+   "id": "highlander",
+   "name_units_table": null,
+   "name": "Горцы",
+   "description": "Горцы являются легкой пехотой. Они сражаются знаменитыми двуручными шотландскими палашами и не носят никакой брони. Горцы очень быстро передвигаются по полю боя.",
+   "design_table": {
+    "id": "highlander",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 80,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 300,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 300,
+    "range": null,
+    "walk_speed": 40,
+    "run_speed": 70,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": "attack_hi_in_forest",
+    "voice": "highlander"
+   },
+   "army_units_in2": {
+    "slot": "unit_5",
+    "label": "units;highlander",
+    "def_id": "highlander",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 100,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "swordsmith"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/highlander.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;highlander"
+   },
+   "culture_lists": [
+    "kingdom culture 'Scottish'",
+    "province culture 'hi scot'",
+    "province culture 'low scot'"
+   ],
+   "mp_groups": [
+    "British"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_5]",
+    "Defs/economy/units.in2 [highlander]",
+    "Defs/Units/Military/highlander.unit"
+   ]
+  },
+  {
+   "id": "norman",
+   "name_units_table": null,
+   "name": "Норманны",
+   "description": "Норманны прекрасные воины. Они носят кольчужную броню и так называемые норманнские щиты, прекрасно защищающие от вражеских атак.",
+   "design_table": {
+    "id": "norman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 65,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 40,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 400,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "chain mail",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "norman & templar"
+   },
+   "army_units_in2": {
+    "slot": "unit_6",
+    "label": "units;norman",
+    "def_id": "norman",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 300,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "chain mail",
+    "swordsmith"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/norman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;norman"
+   },
+   "culture_lists": [],
+   "mp_groups": [
+    "French"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_6]",
+    "Defs/economy/units.in2 [norman]",
+    "Defs/Units/Military/norman.unit"
+   ]
+  },
+  {
+   "id": "teutonic champion",
+   "name_units_table": null,
+   "name": "Тевтонские рыцари",
+   "description": "Тевтонские рыцари, иначе известные как Орден меченосцев. Искусные фехтовальщики, надежно защищенные прекрасными пластинчатыми доспехами. Это имеет и свои недостатки, так как тяжелая броня делает тевтонских рыцарей достаточно медлительными.",
+   "design_table": {
+    "id": "teutonic champion",
+    "hp": null,
+    "defence": 40,
+    "ctk_melee": 140,
+    "ctk_ranged": 0,
+    "dmg_melee": 40,
+    "dmg_ranged": 0,
+    "attrition": [
+     50
+    ],
+    "squad_size": 25,
+    "gold": 1000,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "church",
+     "plate armor",
+     "swords master"
+    ],
+    "engineering_level": null,
+    "special": "require_catholic",
+    "voice": "teutonic champion"
+   },
+   "army_units_in2": {
+    "slot": "unit_7",
+    "label": "units;teutonic champion",
+    "def_id": "teutonic champion",
+    "choices": [],
+    "add": 20,
+    "cost": {
+     "gold": 400,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "church",
+    "plate armor",
+    "swords master"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/teutonic champion.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;teutonic champion"
+   },
+   "culture_lists": [
+    "kingdom culture 'Pope'",
+    "kingdom culture 'TO'"
+   ],
+   "mp_groups": [
+    "Germanic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_7]",
+    "Defs/economy/units.in2 [teutonic champion]",
+    "Defs/Units/Military/teutonic champion.unit"
+   ]
+  },
+  {
+   "id": "viking",
+   "name_units_table": null,
+   "name": "Викинги",
+   "description": "Викинги знамениты смертельными ударами своих топоров и безрассудной отвагой. Многие отряды побоятся противостоять викингам на поле боя.",
+   "design_table": {
+    "id": "viking",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 70,
+    "ctk_ranged": 0,
+    "dmg_melee": 40,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 300,
+    "food": 70,
+    "exp_cost": "200%",
+    "mp_cost": 300,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "axes master"
+    ],
+    "engineering_level": null,
+    "special": "attack_hi_in_forest",
+    "voice": "melee special"
+   },
+   "army_units_in2": {
+    "slot": "unit_37",
+    "label": "units;viking",
+    "def_id": "viking",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 100,
+     "food": 20
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "axes master"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/viking.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;viking"
+   },
+   "culture_lists": [
+    "kingdom culture 'Norse'",
+    "province culture 'hi nord'",
+    "province culture 'low nord'",
+    "province culture 'mid nord'"
+   ],
+   "mp_groups": [
+    "Norse"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_37]",
+    "Defs/economy/units.in2 [viking]",
+    "Defs/Units/Military/viking.unit"
+   ]
+  },
+  {
+   "id": "saracen",
+   "name_units_table": null,
+   "name": "Сарацины",
+   "description": "Сарацинами в игре называются меченосцы из арабов и некоторых других народов Ближнего Востока. Их доспехи оставляют желать лучшего, но это компенсируется высоким мастерством в обращении с мечом.",
+   "design_table": {
+    "id": "saracen",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 60,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 200,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 300,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": "require_muslim",
+    "voice": "akyndjia"
+   },
+   "army_units_in2": {
+    "slot": "unit_8",
+    "label": "units;saracen",
+    "def_id": "saracen",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 200,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "swordsmith",
+    "armory"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/saracen.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;saracen"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Arabian'",
+    "kingdom culture 'Low Arabian'",
+    "province culture 'hi arab'",
+    "province culture 'mid arab'"
+   ],
+   "mp_groups": [
+    "Arabian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_8]",
+    "Defs/economy/units.in2 [saracen]",
+    "Defs/Units/Military/saracen.unit"
+   ]
+  },
+  {
+   "id": "spearman",
+   "name_units_table": null,
+   "name": "Копейщики",
+   "description": "Копейщики - чаще всего их применяют в обороне. Фаланга копейщиков очень сильна в наступлении, но уязвима для обхода с флангов. Кроме того, копейщики могут с успехом противостоять конным отрядам.",
+   "design_table": {
+    "id": "spearman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 45,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 300,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 200,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "spear master"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee polearm"
+   },
+   "army_units_in2": {
+    "slot": "unit_9",
+    "label": "units;spearman",
+    "def_id": "spearman",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 200,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "spear master"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/spearman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spear": 1,
+    "battle_form": 2,
+    "spawn": "CUnit",
+    "name_ref": "units;spearman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Crusader'",
+    "province culture 'caucasian'",
+    "province culture 'hi baltic'",
+    "province culture 'hi brit'",
+    "province culture 'hi byz'",
+    "province culture 'hi ce'",
+    "province culture 'hi french'",
+    "province culture 'hi german'",
+    "province culture 'hi italy'",
+    "province culture 'hi nord'",
+    "province culture 'hi russ'",
+    "province culture 'hi scot'",
+    "province culture 'hi south slav'",
+    "province culture 'hi spain'",
+    "province culture 'irish'",
+    "province culture 'lo baltic'",
+    "province culture 'lo ce'",
+    "province culture 'low brit'",
+    "province culture 'low byz'",
+    "province culture 'low german'",
+    "province culture 'low italy'",
+    "province culture 'low russ'",
+    "province culture 'low south slav'",
+    "province culture 'low spain'",
+    "province culture 'mid byz'",
+    "province culture 'mid russ'",
+    "province culture 'swiss'",
+    "province culture 'welsh'"
+   ],
+   "mp_groups": [
+    "French",
+    "British",
+    "Germanic",
+    "Byzantium",
+    "Balkan",
+    "Italian",
+    "Norse",
+    "Ruissian",
+    "Spanish",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_9]",
+    "Defs/economy/units.in2 [spearman]",
+    "Defs/Units/Military/spearman.unit"
+   ]
+  },
+  {
+   "id": "halberdier",
+   "name_units_table": null,
+   "name": "Алебардщики",
+   "description": "Алебардщики - пешие воины в тяжелых доспехах. Наступление алебардщиков трудно остановить, а длинные древки делают алебарды весьма эффективным оружием против конницы.",
+   "design_table": {
+    "id": "halberdier",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 55,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     50
+    ],
+    "squad_size": 30,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 600,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "halberd master",
+     "plate armor"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee polearm"
+   },
+   "army_units_in2": {
+    "slot": "unit_10",
+    "label": "units;halberdier",
+    "def_id": "halberdier",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 300,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "halberd master"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/halberdier.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spear": 1,
+    "battle_form": 2,
+    "spawn": "CUnit",
+    "name_ref": "units;halberdier"
+   },
+   "culture_lists": [
+    "kingdom culture 'Crusader'",
+    "kingdom culture 'Pope'",
+    "kingdom culture 'Swiss'",
+    "province culture 'swiss'"
+   ],
+   "mp_groups": [
+    "Italian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_10]",
+    "Defs/economy/units.in2 [halberdier]",
+    "Defs/Units/Military/halberdier.unit"
+   ]
+  },
+  {
+   "id": "archer",
+   "name_units_table": null,
+   "name": "Стрелки",
+   "description": "В средние века вооруженные луками стрелки полностью вытеснили пращников с полей сражений. Дешевизна компенсирует их слабую броню и простое оружие.",
+   "design_table": {
+    "id": "archer",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 30,
+    "ctk_ranged": 50,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     200,
+     100
+    ],
+    "squad_size": 20,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 400,
+    "range": [
+     250,
+     700
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "ranged bow"
+   },
+   "army_units_in2": {
+    "slot": "unit_11",
+    "label": "units;archer",
+    "def_id": "archer",
+    "choices": [],
+    "add": 20,
+    "cost": {
+     "gold": 400,
+     "food": 50
+    },
+    "require_category": "archery",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "fletcher"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/archer.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;archer"
+   },
+   "culture_lists": [
+    "province culture 'caucasian'",
+    "province culture 'hi baltic'",
+    "province culture 'hi brit'",
+    "province culture 'hi byz'",
+    "province culture 'hi ce'",
+    "province culture 'hi french'",
+    "province culture 'hi german'",
+    "province culture 'hi nord'",
+    "province culture 'hi russ'",
+    "province culture 'hi scot'",
+    "province culture 'hi south slav'",
+    "province culture 'hi spain'",
+    "province culture 'hi turk'",
+    "province culture 'lo baltic'",
+    "province culture 'lo ce'",
+    "province culture 'low french'",
+    "province culture 'low german'",
+    "province culture 'low italy'",
+    "province culture 'low spain'",
+    "province culture 'mid byz'",
+    "province culture 'mid nord'",
+    "province culture 'mid russ'",
+    "province culture 'poor steppe'",
+    "province culture 'swiss'"
+   ],
+   "mp_groups": [
+    "French",
+    "British",
+    "Germanic",
+    "Byzantium",
+    "Balkan",
+    "Italian",
+    "Norse",
+    "Ruissian",
+    "Spanish",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_11]",
+    "Defs/economy/units.in2 [archer]",
+    "Defs/Units/Military/archer.unit"
+   ]
+  },
+  {
+   "id": "crossbowman",
+   "name_units_table": null,
+   "name": "Арбалетчики",
+   "description": "Арбалетчики - стрелки, которые обычно носят средние доспехи для защиты. Смертоносные выстрелы из их арбалетов способны пробивать даже самую тяжелую броню.",
+   "design_table": {
+    "id": "crossbowman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 35,
+    "ctk_ranged": 70,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     300,
+     150
+    ],
+    "squad_size": 20,
+    "gold": 800,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 600,
+    "range": [
+     200,
+     600
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher",
+     "armory"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "ranged crossbow"
+   },
+   "army_units_in2": {
+    "slot": "unit_12",
+    "label": "units;crossbowman",
+    "def_id": "crossbowman",
+    "choices": [],
+    "add": 20,
+    "cost": {
+     "gold": 500,
+     "food": 50
+    },
+    "require_category": "archery",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "fletcher",
+    "armory"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/crossbowman.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;crossbowman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Spanish'",
+    "kingdom culture 'Italian'",
+    "kingdom culture 'Lo Italian'",
+    "kingdom culture 'Lo Spanish'",
+    "kingdom culture 'TO'",
+    "province culture 'hi french'",
+    "province culture 'hi italy'",
+    "province culture 'swiss'"
+   ],
+   "mp_groups": [
+    "French",
+    "Germanic",
+    "Italian",
+    "Spanish"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_12]",
+    "Defs/economy/units.in2 [crossbowman]",
+    "Defs/Units/Military/crossbowman.unit"
+   ]
+  },
+  {
+   "id": "longbowman",
+   "name_units_table": null,
+   "name": "Валлийские лучники",
+   "description": "Валлийские лучники знамениты своей способностью поражать цели на очень большом расстоянии. Легкие доспехи делают их чрезвычайно уязвимыми в ближнем бою.",
+   "design_table": {
+    "id": "longbowman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 30,
+    "ctk_ranged": 60,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     500,
+     300
+    ],
+    "squad_size": 20,
+    "gold": 1000,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 700,
+    "range": [
+     300,
+     800
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "longbowman"
+   },
+   "army_units_in2": {
+    "slot": "unit_13",
+    "label": "units;longbowman",
+    "def_id": "longbowman",
+    "choices": [],
+    "add": 20,
+    "cost": {
+     "gold": 600,
+     "food": 50
+    },
+    "require_category": "archery",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "fletcher"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/longbowman.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;longbowman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Wales'",
+    "province culture 'welsh'"
+   ],
+   "mp_groups": [
+    "British"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_13]",
+    "Defs/economy/units.in2 [longbowman]",
+    "Defs/Units/Military/longbowman.unit"
+   ]
+  },
+  {
+   "id": "janissary",
+   "name_units_table": null,
+   "name": "Янычары",
+   "description": "Янычары - элитные бойцы, одинаково хорошо владеющие луком и мечом. Это делает их уникальным и очень опасным противником.",
+   "design_table": {
+    "id": "janissary",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 80,
+    "ctk_ranged": 50,
+    "dmg_melee": 20,
+    "dmg_ranged": 5,
+    "attrition": [
+     300,
+     200
+    ],
+    "squad_size": 30,
+    "gold": 400,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 500,
+    "range": [
+     250,
+     700
+    ],
+    "walk_speed": 40,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "janissary"
+   },
+   "army_units_in2": {
+    "slot": "unit_14",
+    "label": "units;janissary",
+    "def_id": "janissary",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 100,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "fletcher",
+    "swordsmith"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/janissary.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 1,
+    "spear": 0,
+    "siege": 0,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;janissary"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Turkish'",
+    "province culture 'hi turk'"
+   ],
+   "mp_groups": [
+    "Turkic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_14]",
+    "Defs/economy/units.in2 [janissary]",
+    "Defs/Units/Military/janissary.unit"
+   ]
+  },
+  {
+   "id": "cavalry",
+   "name_units_table": null,
+   "name": "Легкая кавалерия",
+   "description": "Легкая кавалерия является самым простым конным отрядом. Вооруженные мечами всадники очень маневренны, это делает их атаки стремительными и неожиданными.",
+   "design_table": {
+    "id": "cavalry",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 120,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     10
+    ],
+    "squad_size": 15,
+    "gold": 800,
+    "food": 100,
+    "exp_cost": "100%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted regular"
+   },
+   "army_units_in2": {
+    "slot": "unit_15",
+    "label": "units;cavalry",
+    "def_id": "cavalry",
+    "choices": [],
+    "add": 15,
+    "cost": {
+     "gold": 800,
+     "food": 100
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "horses",
+    "swordsmith"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/cavalry.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "battle_form": 3,
+    "spawn": "CUnit",
+    "name_ref": "units;cavalry"
+   },
+   "culture_lists": [
+    "kingdom culture 'Czech'",
+    "kingdom culture 'Lithuania'",
+    "kingdom culture 'Lo Spanish'",
+    "province culture 'caucasian'",
+    "province culture 'hi baltic'",
+    "province culture 'hi brit'",
+    "province culture 'hi byz'",
+    "province culture 'hi ce'",
+    "province culture 'hi french'",
+    "province culture 'hi german'",
+    "province culture 'hi italy'",
+    "province culture 'hi nord'",
+    "province culture 'hi russ'",
+    "province culture 'hi scot'",
+    "province culture 'hi south slav'",
+    "province culture 'hi turk'",
+    "province culture 'low french'",
+    "province culture 'low italy'",
+    "province culture 'low spain'",
+    "province culture 'mid byz'",
+    "province culture 'mid nord'",
+    "province culture 'mid russ'",
+    "province culture 'welsh'"
+   ],
+   "mp_groups": [
+    "French",
+    "Germanic",
+    "Balkan",
+    "Italian",
+    "Norse",
+    "Ruissian",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_15]",
+    "Defs/economy/units.in2 [cavalry]",
+    "Defs/Units/Military/cavalry.unit"
+   ]
+  },
+  {
+   "id": "hobilar",
+   "name_units_table": null,
+   "name": "Хобилары",
+   "description": "Хобилары - ирландская легкая кавалерия. Вооруженные короткими копьями стремительные всадники знамениты своими внезапными атаками с налета.",
+   "design_table": {
+    "id": "hobilar",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 140,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     10
+    ],
+    "squad_size": 15,
+    "gold": 800,
+    "food": 70,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "spear master"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "hobilar"
+   },
+   "army_units_in2": {
+    "slot": "unit_16",
+    "label": "units;hobilar",
+    "def_id": "hobilar",
+    "choices": [],
+    "add": 15,
+    "cost": {
+     "gold": 300,
+     "food": 70
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "horses",
+    "spear master",
+    "armory"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/hobilar.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;hobilar"
+   },
+   "culture_lists": [
+    "kingdom culture 'Ireland'",
+    "province culture 'irish'"
+   ],
+   "mp_groups": [
+    "British"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_16]",
+    "Defs/economy/units.in2 [hobilar]",
+    "Defs/Units/Military/hobilar.unit"
+   ]
+  },
+  {
+   "id": "mongol",
+   "name_units_table": null,
+   "name": "Монгольская конница",
+   "description": "Монголы знамениты на весь мир своей легкой кавалерией. Их всадники прекрасно держатся в седле, мастерски стреляют из лука и дерутся на саблях. Все это делает их смертельными противниками.",
+   "design_table": {
+    "id": "mongol",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 100,
+    "ctk_ranged": 65,
+    "dmg_melee": 20,
+    "dmg_ranged": 10,
+    "attrition": [
+     200,
+     80
+    ],
+    "squad_size": 20,
+    "gold": 600,
+    "food": 100,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": [
+     300,
+     700
+    ],
+    "walk_speed": 70,
+    "run_speed": 140,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "fletcher",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "desert cavalry"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/mongol.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 120,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 1,
+    "spear": 0,
+    "siege": 0,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 3,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;mongol"
+   },
+   "culture_lists": [
+    "kingdom culture 'Mongols'"
+   ],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/mongol.unit"
+   ]
+  },
+  {
+   "id": "horse archer",
+   "name_units_table": null,
+   "name": "Конные лучники",
+   "description": "Конные лучники - европейский аналог верховых стрелков Великой Степи, заметно уступающий последним. Они вооружены луками и не носят никакой брони.",
+   "design_table": {
+    "id": "horse archer",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 80,
+    "ctk_ranged": 50,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     100,
+     40
+    ],
+    "squad_size": 15,
+    "gold": 900,
+    "food": 100,
+    "exp_cost": "100%",
+    "mp_cost": 600,
+    "range": [
+     300,
+     700
+    ],
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "fletcher",
+     "horses"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted ranged units"
+   },
+   "army_units_in2": {
+    "slot": "unit_18",
+    "label": "units;horse archer",
+    "def_id": "horse archer",
+    "choices": [],
+    "add": 15,
+    "cost": {
+     "gold": 500,
+     "food": 100
+    },
+    "require_category": "stable;archery",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "fletcher",
+    "horses"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/horse archer.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 100,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;horse archer"
+   },
+   "culture_lists": [
+    "kingdom culture 'Caucas'",
+    "kingdom culture 'Magyar'",
+    "province culture 'hi russ'",
+    "province culture 'hi turk'"
+   ],
+   "mp_groups": [
+    "Spanish",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_18]",
+    "Defs/economy/units.in2 [horse archer]",
+    "Defs/Units/Military/horse archer.unit"
+   ]
+  },
+  {
+   "id": "cataphract",
+   "name_units_table": null,
+   "name": "Катафрактарии",
+   "description": "Катафрактарии - типичная конница народов Юго-Восточной Европы. Они одеты в тяжелые чешуйчатые доспехи, в известной степени замедляющие их движения. Катафрактарии вооружены длинными пиками и носят железные щиты.",
+   "design_table": {
+    "id": "cataphract",
+    "hp": null,
+    "defence": 30,
+    "ctk_melee": 240,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 10,
+    "gold": 1500,
+    "food": 200,
+    "exp_cost": "200%",
+    "mp_cost": 1000,
+    "range": null,
+    "walk_speed": 60,
+    "run_speed": 110,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "scale armor",
+     "swords master",
+     "horses",
+     "spear master"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted elite 2"
+   },
+   "army_units_in2": {
+    "slot": "unit_19",
+    "label": "units;cataphract",
+    "def_id": "cataphract",
+    "choices": [],
+    "add": 10,
+    "cost": {
+     "gold": 1200,
+     "food": 200
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "scale armor",
+    "armory",
+    "swords master",
+    "horses"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/cataphract.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "battle_form": 3,
+    "spawn": "CUnit",
+    "name_ref": "units;cataphract"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Byzantine'"
+   ],
+   "mp_groups": [
+    "Byzantium"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_19]",
+    "Defs/economy/units.in2 [cataphract]",
+    "Defs/Units/Military/cataphract.unit"
+   ]
+  },
+  {
+   "id": "feudal knight",
+   "name_units_table": null,
+   "name": "Феодальные рыцари",
+   "description": "Феодальные рыцари являются типичной тяжелой кавалерией Западной Европы. Они носят пластинчатые доспехи превосходного качества и вооружены пиками. В наступлении конные рыцари не знают себе равных, чего, увы, нельзя сказать об их дисциплине: иногда они бросаются в бой, не дожидаясь приказа командира.",
+   "design_table": {
+    "id": "feudal knight",
+    "hp": null,
+    "defence": 50,
+    "ctk_melee": 220,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     50
+    ],
+    "squad_size": 10,
+    "gold": 1800,
+    "food": 150,
+    "exp_cost": "200%",
+    "mp_cost": 1000,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "plate armor",
+     "swords master",
+     "horses",
+     "stable"
+    ],
+    "engineering_level": null,
+    "special": "autocharge,defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted elite 1"
+   },
+   "army_units_in2": {
+    "slot": "unit_20",
+    "label": "units;feudal knight",
+    "def_id": "feudal knight",
+    "choices": [],
+    "add": 10,
+    "cost": {
+     "gold": 1500,
+     "food": 150
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "plate armor",
+    "armory",
+    "swords master",
+    "horses"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/feudal knight.unit",
+    "class": "CUnitDef",
+    "walk_speed": 80,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;feudal knight"
+   },
+   "culture_lists": [
+    "kingdom culture 'French'",
+    "kingdom culture 'German'",
+    "kingdom culture 'Hi Spanish'",
+    "kingdom culture 'Italian'",
+    "kingdom culture 'Lo Italian'",
+    "kingdom culture 'Pope'",
+    "kingdom culture 'TO'"
+   ],
+   "mp_groups": [
+    "French",
+    "Germanic",
+    "Italian",
+    "Norse"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_20]",
+    "Defs/economy/units.in2 [feudal knight]",
+    "Defs/Units/Military/feudal knight.unit"
+   ]
+  },
+  {
+   "id": "boyar",
+   "name_units_table": null,
+   "name": "Бояре",
+   "description": "Бояре служат в тяжелой кавалерии русских княжеств. Они носят чешуйчатые доспехи и вооружены очень длинными копьями.",
+   "design_table": {
+    "id": "boyar",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 170,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     30
+    ],
+    "squad_size": 15,
+    "gold": 1200,
+    "food": 100,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "scale armor",
+     "armory",
+     "spear master",
+     "horses"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted elite 2"
+   },
+   "army_units_in2": {
+    "slot": "unit_21",
+    "label": "units;boyar",
+    "def_id": "boyar",
+    "choices": [],
+    "add": 15,
+    "cost": {
+     "gold": 900,
+     "food": 100
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "chain mail",
+    "armory",
+    "spear master",
+    "horses"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/boyar.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;boyar"
+   },
+   "culture_lists": [
+    "kingdom culture 'Russian'"
+   ],
+   "mp_groups": [
+    "Ruissian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_21]",
+    "Defs/economy/units.in2 [boyar]",
+    "Defs/Units/Military/boyar.unit"
+   ]
+  },
+  {
+   "id": "camel rider",
+   "name_units_table": null,
+   "name": "Наездники на верблюдах",
+   "description": "Наездники на верблюдах - воины североафриканских пустынь. Благодаря тому, что лошади боятся запаха верблюдов, даже самые отборные отряды кавалерии заслуженно опасаются этих всадников.",
+   "design_table": {
+    "id": "camel rider",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 80,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     10
+    ],
+    "squad_size": 15,
+    "gold": 700,
+    "food": 70,
+    "exp_cost": "200%",
+    "mp_cost": 600,
+    "range": null,
+    "walk_speed": 60,
+    "run_speed": 110,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "swordsmith",
+     "armory",
+     "stable"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "desert cavalry"
+   },
+   "army_units_in2": {
+    "slot": "unit_22",
+    "label": "units;camel rider",
+    "def_id": "camel rider",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 500,
+     "food": 70
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "swordsmith",
+    "armory"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/camel rider.unit",
+    "class": "CUnitDef",
+    "walk_speed": 80,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 1,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;camel rider"
+   },
+   "culture_lists": [
+    "kingdom culture 'Berberic'",
+    "province culture 'berber'"
+   ],
+   "mp_groups": [
+    "Arabian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_22]",
+    "Defs/economy/units.in2 [camel rider]",
+    "Defs/Units/Military/camel rider.unit"
+   ]
+  },
+  {
+   "id": "ladderman",
+   "name_units_table": null,
+   "name": "Приставные лестницы",
+   "description": "Лестницы - простейшее из осадных приспособлений. Их приставляют к стенам вражеских укреплений, чтобы пехота могла вскарабкаться по ним наверх и вступить в бой с защитниками.",
+   "design_table": {
+    "id": "ladderman",
+    "hp": null,
+    "defence": 80,
+    "ctk_melee": 0,
+    "ctk_ranged": 0,
+    "dmg_melee": 0,
+    "dmg_ranged": 0,
+    "attrition": [
+     0
+    ],
+    "squad_size": 8,
+    "gold": 800,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 100,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 50,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "siege workshop"
+    ],
+    "engineering_level": 0,
+    "special": null,
+    "voice": "laddermen"
+   },
+   "army_units_in2": {
+    "slot": "unit_29",
+    "label": "units;ladderman",
+    "def_id": null,
+    "choices": [
+     "ladderman"
+    ],
+    "add": 8,
+    "cost": {
+     "gold": 60,
+     "food": 50
+    },
+    "require_category": "siege workshop",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/ladderman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "attackable": 1,
+    "groundonly": 1,
+    "nomorale": 1,
+    "siege": 1,
+    "battle_pos": 2,
+    "kill_with_map": 1,
+    "spawn": "CLadderMan",
+    "name_ref": "units;ladderman"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_29]",
+    "Defs/Units/Military/ladderman.unit"
+   ]
+  },
+  {
+   "id": "castle guard",
+   "name_units_table": null,
+   "name": "Городские дружинники",
+   "description": "Городские дружины формируются из горожан и проходят достаточную подготовку, чтобы эффективно оборонять город в случае войны. Это опытные солдаты, с которыми приходится считаться.",
+   "design_table": {
+    "id": "castle guard",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 120,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     0
+    ],
+    "squad_size": 20,
+    "gold": 0,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": null,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee elite"
+   },
+   "army_units_in2": {
+    "slot": "unit_30",
+    "label": "units;castle guard",
+    "def_id": null,
+    "choices": [
+     "castle guard"
+    ],
+    "add": 20,
+    "cost": {},
+    "require_category": null,
+    "list_in_ui": 0
+   },
+   "economy_units_in2_req": [
+    "town watch"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/castle_guard.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 1,
+    "siege": 0,
+    "kill_with_map": 1,
+    "spawn": "CUnit",
+    "name_ref": "units;castle guard"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_30]",
+    "Defs/economy/units.in2 [castle guard]",
+    "Defs/Units/Military/castle_guard.unit"
+   ]
+  },
+  {
+   "id": "knight guard",
+   "name_units_table": null,
+   "name": "Ошибка",
+   "description": "Ни в коем случае не читайте это сообщение, оно выведено по ошибке!",
+   "design_table": {
+    "id": "knight guard",
+    "hp": null,
+    "defence": 30,
+    "ctk_melee": 250,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     0
+    ],
+    "squad_size": 10,
+    "gold": 0,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": null,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": "knight"
+   },
+   "army_units_in2": {
+    "slot": "unit_31",
+    "label": "units;knight guard",
+    "def_id": null,
+    "choices": [
+     "knight guard"
+    ],
+    "add": 10,
+    "cost": {},
+    "require_category": null,
+    "list_in_ui": 0
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/knight guard.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "noplace": 1,
+    "battle_form": 3,
+    "spawn": "CUnit",
+    "name_ref": "units;knight guard"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_31]",
+    "Defs/Units/Military/knight guard.unit"
+   ]
+  },
+  {
+   "id": "knight",
+   "name_units_table": null,
+   "name": "Рыцари",
+   "description": "Рыцари - профессиональные, превосходно обученные воины. Они носят крепкую броню и вооружены прекрасными мечами. Атака рыцарской конницы может смять даже самых серьезных противников.",
+   "design_table": {
+    "id": "knight",
+    "hp": null,
+    "defence": 30,
+    "ctk_melee": 250,
+    "ctk_ranged": 0,
+    "dmg_melee": 40,
+    "dmg_ranged": 0,
+    "attrition": [
+     0
+    ],
+    "squad_size": 10,
+    "gold": 0,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": null,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": 5,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": "knight"
+   },
+   "army_units_in2": {
+    "slot": "unit_32",
+    "label": "units;knight",
+    "def_id": null,
+    "choices": [
+     "knight1",
+     "knight2",
+     "knight3",
+     "knight4",
+     "king"
+    ],
+    "add": 10,
+    "cost": {},
+    "require_category": "inn",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/knight1.unit",
+    "class": "CNobleDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "battle_form": 3,
+    "battle_pos": 3,
+    "spawn": "CNoble",
+    "name_ref": "units;knight"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_32]",
+    "Defs/Units/Military/knight1.unit"
+   ]
+  },
+  {
+   "id": "ballista",
+   "name_units_table": null,
+   "name": "Баллисты",
+   "description": "Баллисты способны пускать в цель огромные стрелы на высокой скорости. При прямом попадании уровень смертности составляет примерно 100%.",
+   "design_table": {
+    "id": "ballista",
+    "hp": 600,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 700,
+    "dmg_melee": 0,
+    "dmg_ranged": 40,
+    "attrition": [
+     100,
+     80
+    ],
+    "squad_size": 1,
+    "gold": 1200,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": 500,
+    "range": [
+     300,
+     700
+    ],
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "siege workshop"
+    ],
+    "engineering_level": 1,
+    "special": null,
+    "voice": "siege units"
+   },
+   "army_units_in2": {
+    "slot": "unit_23",
+    "label": "units;ballista",
+    "def_id": "ballista",
+    "choices": [],
+    "add": 1,
+    "cost": {
+     "gold": 300
+    },
+    "require_category": "workshop",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/ballista.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "capture": 1,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 1,
+    "nomorale": 1,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 1,
+    "archer": 0,
+    "spear": 0,
+    "siege": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 16,
+    "projectileid": "arrow_ballista",
+    "battle_pos": 2,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;ballista"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_23]",
+    "Defs/Units/Military/ballista.unit"
+   ]
+  },
+  {
+   "id": "catapult",
+   "name_units_table": null,
+   "name": "Катапульта",
+   "description": "Катапульты являются передвижными осадными машинами. Их используют для того, чтобы метать каменные ядра, способные обрушить стены замка или пробить брешь в городских укреплениях.",
+   "design_table": {
+    "id": "catapult",
+    "hp": 1000,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 400,
+    "dmg_melee": 0,
+    "dmg_ranged": 20,
+    "attrition": [
+     200,
+     300
+    ],
+    "squad_size": 1,
+    "gold": 2000,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": 500,
+    "range": [
+     400,
+     850
+    ],
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "siege workshop"
+    ],
+    "engineering_level": 2,
+    "special": null,
+    "voice": "siege units"
+   },
+   "army_units_in2": {
+    "slot": "unit_24",
+    "label": "units;catapult",
+    "def_id": null,
+    "choices": [
+     "catapult"
+    ],
+    "add": 1,
+    "cost": {
+     "gold": 300
+    },
+    "require_category": "siege workshop",
+    "list_in_ui": 0
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/catapult_siege.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 30,
+    "capture": 1,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 1,
+    "nomorale": 1,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 1,
+    "archer": 0,
+    "spear": 0,
+    "siege": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_treb",
+    "battle_pos": 2,
+    "spawn": "CTrebuchet",
+    "name_ref": "units;catapult"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_24]",
+    "Defs/Units/Military/catapult_siege.unit"
+   ]
+  },
+  {
+   "id": "trebuchet",
+   "name_units_table": null,
+   "name": "Требюше",
+   "description": "Требюше - огромные, стационарные осадные машины. Будучи собранным, требюше остается на том же месте до конца сражения. Их используют для того, чтобы метать каменные ядра, способные обрушить стены замка или пробить брешь в городских укреплениях.",
+   "design_table": {
+    "id": "trebuchet",
+    "hp": 2000,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 200,
+    "dmg_melee": 0,
+    "dmg_ranged": 50,
+    "attrition": [
+     500,
+     800
+    ],
+    "squad_size": 1,
+    "gold": 5000,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": 800,
+    "range": [
+     400,
+     1100
+    ],
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "siege workshop"
+    ],
+    "engineering_level": 3,
+    "special": null,
+    "voice": "siege units"
+   },
+   "army_units_in2": {
+    "slot": "unit_25",
+    "label": "units;trebuchet",
+    "def_id": null,
+    "choices": [
+     "trebuchet"
+    ],
+    "add": 1,
+    "cost": {
+     "gold": 2000
+    },
+    "require_category": "siege workshop",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/trebuchet.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 30,
+    "capture": 1,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 1,
+    "nomorale": 1,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 1,
+    "archer": 0,
+    "spear": 0,
+    "siege": 1,
+    "minrange": 128,
+    "maxrange": 1024,
+    "maxforce": 128,
+    "shootdispersion": 64,
+    "projectileid": "treb_projectile",
+    "fire_projectileid": "treb_fire_proj",
+    "battle_pos": 2,
+    "spawn": "CTrebuchet",
+    "name_ref": "units;trebuchet"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_25]",
+    "Defs/Units/Military/trebuchet.unit"
+   ]
+  },
+  {
+   "id": "catapult tower",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": {
+    "id": "catapult tower",
+    "hp": 2000,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 800,
+    "dmg_melee": 0,
+    "dmg_ranged": 70,
+    "attrition": [
+     0
+    ],
+    "squad_size": 1,
+    "gold": 0,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": null,
+    "range": null,
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": null
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/catapult.unit",
+    "class": "CRangedUnitDef",
+    "canattack": 1,
+    "attackable": 0,
+    "nocommand": 1,
+    "noplace": 1,
+    "hashealth": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_treb",
+    "min_projectiles": 3,
+    "max_projectiles": 6,
+    "spawn": "CTowerUnit",
+    "name_ref": "units;catapult tower"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/catapult.unit"
+   ]
+  },
+  {
+   "id": "battering ram",
+   "name_units_table": null,
+   "name": "Таран",
+   "description": "Таран используется для того, чтобы сломать ворота замка и открыть дорогу для осаждающих. Из-за большого веса таран медленно двигается и очень уязвим в ближнем бою.",
+   "design_table": {
+    "id": "battering ram",
+    "hp": 4000,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 0,
+    "dmg_melee": 500,
+    "dmg_ranged": 0,
+    "attrition": [
+     0
+    ],
+    "squad_size": 1,
+    "gold": 1000,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": 300,
+    "range": null,
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "siege workshop"
+    ],
+    "engineering_level": 1,
+    "special": null,
+    "voice": "battering ram"
+   },
+   "army_units_in2": {
+    "slot": "unit_27",
+    "label": "units;battering ram",
+    "def_id": "battering ram",
+    "choices": [],
+    "add": 1,
+    "cost": {
+     "gold": 300
+    },
+    "require_category": "siege workshop",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/battering ram.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 1,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 1,
+    "nomorale": 1,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 1,
+    "archer": 0,
+    "spear": 0,
+    "siege": 1,
+    "battle_pos": 2,
+    "spawn": "CUnit",
+    "name_ref": "units;battering ram"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_27]",
+    "Defs/Units/Military/battering ram.unit"
+   ]
+  },
+  {
+   "id": "ballista tower",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": {
+    "id": "ballista tower",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 600,
+    "dmg_melee": 0,
+    "dmg_ranged": 20,
+    "attrition": [
+     0
+    ],
+    "squad_size": 1,
+    "gold": 0,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": null,
+    "range": [
+     300,
+     900
+    ],
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": null
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/tower.unit",
+    "class": "CRangedUnitDef",
+    "canattack": 1,
+    "nocommand": 1,
+    "noselect": 1,
+    "noplace": 1,
+    "hashealth": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 16,
+    "projectileid": "arrow_ballista",
+    "spawn": "CTowerUnit",
+    "name_ref": "units;ballista tower"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/tower.unit"
+   ]
+  },
+  {
+   "id": "guard_towerunit",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": {
+    "id": "guard_towerunit",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 0,
+    "ctk_ranged": 600,
+    "dmg_melee": 0,
+    "dmg_ranged": 50,
+    "attrition": [
+     0
+    ],
+    "squad_size": 1,
+    "gold": 0,
+    "food": 0,
+    "exp_cost": "100%",
+    "mp_cost": null,
+    "range": [
+     300,
+     700
+    ],
+    "walk_speed": null,
+    "run_speed": null,
+    "stamina": null,
+    "morale": null,
+    "require": [],
+    "engineering_level": null,
+    "special": null,
+    "voice": null
+   },
+   "army_units_in2": {
+    "slot": "unit_38",
+    "label": "units;guard_towerunit",
+    "def_id": null,
+    "choices": [
+     "guard_towerunit"
+    ],
+    "add": 1,
+    "cost": {},
+    "require_category": null,
+    "list_in_ui": 0
+   },
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/guard_tower.unit",
+    "class": "CRangedUnitDef",
+    "canattack": 1,
+    "nocommand": 1,
+    "noselect": 1,
+    "noplace": 1,
+    "hashealth": 1,
+    "minrange": 300,
+    "maxrange": 900,
+    "maxforce": 128,
+    "shootdispersion": 16,
+    "projectileid": "arrow_ballista",
+    "spawn": "CTowerUnit",
+    "name_ref": "units;guard_towerunit"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_38]",
+    "Defs/Units/Military/guard_tower.unit"
+   ]
+  },
+  {
+   "id": "desert archer",
+   "name_units_table": null,
+   "name": "Лучники пустыни",
+   "description": "Лучники пустыни - обычный стрелковый отряд. Их низкая стоимость компенсирует как отсутствие какой-либо брони, так и их простое оружие.",
+   "design_table": {
+    "id": "desert archer",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 30,
+    "ctk_ranged": 50,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     200,
+     150
+    ],
+    "squad_size": 20,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 300,
+    "range": [
+     250,
+     700
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "arabic ranged bow"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "fletcher"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/desert archer.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;desert archer"
+   },
+   "culture_lists": [
+    "kingdom culture 'Berberic'",
+    "kingdom culture 'Hi Arabian'",
+    "kingdom culture 'Low Arabian'",
+    "province culture 'hi arab'",
+    "province culture 'mid arab'"
+   ],
+   "mp_groups": [
+    "Arabian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/economy/units.in2 [desert archer]",
+    "Defs/Units/Military/desert archer.unit"
+   ]
+  },
+  {
+   "id": "desert cavalry",
+   "name_units_table": null,
+   "name": "Всадники пустыни",
+   "description": "Всадники пустыни - легкая конница арабских песков. Эти наездники очень быстрые, они прекрасно владеют оружием, но слабая броня делает их уязвимыми.",
+   "design_table": {
+    "id": "desert cavalry",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 120,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     30
+    ],
+    "squad_size": 20,
+    "gold": 700,
+    "food": 100,
+    "exp_cost": "100%",
+    "mp_cost": 500,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 140,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "spear master",
+     "armory"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "desert cavalry"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "horses",
+    "spear master",
+    "armory"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/desert cavalry.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;deseret cavalry"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Arabian'",
+    "kingdom culture 'Low Arabian'",
+    "province culture 'hi arab'"
+   ],
+   "mp_groups": [
+    "Arabian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/economy/units.in2 [desert cavalry]",
+    "Defs/Units/Military/desert cavalry.unit"
+   ]
+  },
+  {
+   "id": "varangian",
+   "name_units_table": null,
+   "name": "Варяги",
+   "description": "Варяги являются отдаленными потомками викингов, переселившихся в Юго-Восточную Европу и получивших почетную должность элитных стражей Константинополя. Варяги носят большие железные щиты и кольчуги, а вооружены грозными боевыми топорами.",
+   "design_table": {
+    "id": "varangian",
+    "hp": null,
+    "defence": 40,
+    "ctk_melee": 100,
+    "ctk_ranged": 0,
+    "dmg_melee": 40,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 25,
+    "gold": 800,
+    "food": 100,
+    "exp_cost": "200%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "town watch",
+     "chain mail",
+     "axes master"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee sword"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "town watch",
+    "chain mail",
+    "armory",
+    "axes master"
+   ],
+   "unit_file": {
+    "file": "Defs/Units/Military/varangian.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;varangian"
+   },
+   "culture_lists": [],
+   "mp_groups": [
+    "Byzantium",
+    "Norse"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/economy/units.in2 [varangian]",
+    "Defs/Units/Military/varangian.unit"
+   ]
+  },
+  {
+   "id": "pronoi",
+   "name_units_table": null,
+   "name": "Прониары",
+   "description": "Прониары - военное сословие, аналогичное западноевропейскому рыцарству, окончательно сформировавшееся после установления в Византии феодальных отношений. Прониары сражаются верхом, вооружаются длинными пиками и носят надежные, но относительно легкие доспехи.",
+   "design_table": {
+    "id": "pronoi",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 150,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     40
+    ],
+    "squad_size": 15,
+    "gold": 900,
+    "food": 70,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "scale armor",
+     "spear master"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted elite 1"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "horses",
+    "scale armor",
+    "armory",
+    "swordsmith"
+   ],
+   "economy_units_in2_id": "pronoi cavalry",
+   "unit_file": {
+    "file": "Defs/Units/Military/pronoi.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;pronoi"
+   },
+   "culture_lists": [
+    "kingdom culture 'Balkans'",
+    "kingdom culture 'Caucas'",
+    "kingdom culture 'Hi Byzantine'",
+    "kingdom culture 'Lo Byzantine'",
+    "province culture 'hi byz'"
+   ],
+   "mp_groups": [
+    "Byzantium",
+    "Balkan"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/economy/units.in2 [pronoi cavalry]",
+    "Defs/Units/Military/pronoi.unit"
+   ]
+  },
+  {
+   "id": "steppe cavalry",
+   "name_units_table": null,
+   "name": "Степная конница",
+   "description": "Знаменитая степная конница долгое время угрожала всей Европе. Словно родившиеся в седле, искусно стреляющие из лука, кочевые племена Азии создали самые грозные армии эпохи Великого переселения народов. Степные всадники очень быстрые, но почти не носят брони.",
+   "design_table": {
+    "id": "steppe cavalry",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 120,
+    "ctk_ranged": 60,
+    "dmg_melee": 20,
+    "dmg_ranged": 10,
+    "attrition": [
+     200,
+     120
+    ],
+    "squad_size": 20,
+    "gold": 800,
+    "food": 100,
+    "exp_cost": "200%",
+    "mp_cost": 900,
+    "range": [
+     250,
+     700
+    ],
+    "walk_speed": 70,
+    "run_speed": 140,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "fletcher",
+     "swordsmith",
+     "chain mail"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted regular"
+   },
+   "army_units_in2": {
+    "slot": "unit_17",
+    "label": "units;steppe horseman",
+    "def_id": "steppe horseman",
+    "choices": [],
+    "add": 20,
+    "cost": {
+     "gold": 400,
+     "food": 100
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "horses",
+    "fletcher",
+    "swordsmith"
+   ],
+   "economy_units_in2_id": "steppe horseman",
+   "unit_file": {
+    "file": "Defs/Units/Military/steppe cavalry.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 120,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 1,
+    "spear": 0,
+    "siege": 0,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 3,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;steppe cavalry"
+   },
+   "culture_lists": [
+    "kingdom culture 'Mongols'",
+    "kingdom culture 'Steppe'"
+   ],
+   "mp_groups": [
+    "Balkan",
+    "Ruissian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/army_units.in2 [unit_17]",
+    "Defs/economy/units.in2 [steppe horseman]",
+    "Defs/Units/Military/steppe cavalry.unit"
+   ]
+  },
+  {
+   "id": "ghulam cavalry",
+   "name_units_table": null,
+   "name": "Гулямская конница",
+   "description": "Гулямы - тяжелая кавалерия, обязанная своим происхождением системе рабовладения, заведенной при династии Газневидов. Они носят надежную броню и вооружены длинными копьями. Гулямы знамениты своими стремительными атаками с налета.",
+   "design_table": {
+    "id": "ghulam cavalry",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 200,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 5,
+    "attrition": [
+     20
+    ],
+    "squad_size": 10,
+    "gold": 1000,
+    "food": 200,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "scale armor",
+     "halberd master",
+     "horses"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "desert cavalry"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/ghulam cavalry.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;ghulam cavalry"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Turkish'"
+   ],
+   "mp_groups": [
+    "Turkic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/ghulam cavalry.unit"
+   ]
+  },
+  {
+   "id": "desert spearman",
+   "name_units_table": null,
+   "name": "Копейщики пустыни",
+   "description": "Копейщики пустыни - вооруженные длинными копьями пешие воины. На поле боя строй копейщиков очень хорош в наступлении, а также может с успехом противостоять конным отрядам.",
+   "design_table": {
+    "id": "desert spearman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 45,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 300,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 200,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "spear master"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "desert spearman"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/desert spearman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spear": 1,
+    "battle_form": 2,
+    "spawn": "CUnit",
+    "name_ref": "units;desert spearman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Berberic'",
+    "kingdom culture 'Hi Arabian'",
+    "kingdom culture 'Low Arabian'",
+    "province culture 'hi arab'",
+    "province culture 'mid arab'"
+   ],
+   "mp_groups": [
+    "Arabian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/desert spearman.unit"
+   ]
+  },
+  {
+   "id": "slav bowman",
+   "name_units_table": null,
+   "name": "Славянские лучники",
+   "description": "Славянские лучники - стрелки, вооруженные простыми в изготовлении луками.",
+   "design_table": {
+    "id": "slav bowman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 30,
+    "ctk_ranged": 30,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     200,
+     200
+    ],
+    "squad_size": 30,
+    "gold": 80,
+    "food": 20,
+    "exp_cost": "100%",
+    "mp_cost": 100,
+    "range": [
+     250,
+     600
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": -2,
+    "require": [
+     "fletcher"
+    ],
+    "engineering_level": null,
+    "special": "defence_hi_in_forest",
+    "voice": "ranged bow"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/slav bowman.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;slav bowman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Poland'",
+    "province culture 'hi south slav'",
+    "province culture 'lo ce'",
+    "province culture 'low russ'",
+    "province culture 'low south slav'",
+    "province culture 'mid russ'",
+    "province culture 'poor steppe'"
+   ],
+   "mp_groups": [
+    "Balkan",
+    "Ruissian",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/slav bowman.unit"
+   ]
+  },
+  {
+   "id": "slav axeman",
+   "name_units_table": null,
+   "name": "Славянское ополчение",
+   "description": "Славянское ополчение - практически необученные крестьяне, наспех вооруженные дубьем и топорами.",
+   "design_table": {
+    "id": "slav axeman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 50,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     30
+    ],
+    "squad_size": 30,
+    "gold": 100,
+    "food": 20,
+    "exp_cost": "100%",
+    "mp_cost": 100,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": -2,
+    "require": [
+     "axes master"
+    ],
+    "engineering_level": null,
+    "special": "attack_hi_in_forest,defence_hi_in_forest",
+    "voice": "auxilary units"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/slav axeman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;slav axeman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Poland'",
+    "province culture 'hi ce'",
+    "province culture 'hi south slav'",
+    "province culture 'lo ce'",
+    "province culture 'low russ'",
+    "province culture 'low south slav'",
+    "province culture 'mid russ'",
+    "province culture 'poor steppe'"
+   ],
+   "mp_groups": [
+    "Balkan",
+    "Ruissian",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/slav axeman.unit"
+   ]
+  },
+  {
+   "id": "roman infantry",
+   "name_units_table": null,
+   "name": "Ромейская пехота",
+   "description": "Ромейская пехота была сформирована в ранней Византии по образцу знаменитых римских легионов. Воины носят кольчуги и характерные большие щиты, вооружены мечами.",
+   "design_table": {
+    "id": "roman infantry",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 60,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 40,
+    "gold": 600,
+    "food": 70,
+    "exp_cost": "200%",
+    "mp_cost": 500,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "chain mail",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee special"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/roman infantry.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;roman infantry"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Byzantine'",
+    "kingdom culture 'Lo Byzantine'",
+    "province culture 'hi byz'"
+   ],
+   "mp_groups": [
+    "Byzantium"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/roman infantry.unit"
+   ]
+  },
+  {
+   "id": "heavy crossbow",
+   "name_units_table": null,
+   "name": "Тяжелые арбалетчики",
+   "description": "Тяжелые арбалетчики - пешие стрелки, защищенные надежными доспехами. Вооруженные самым совершенным оружием, стреляющие без промаха, они представляют смертельную опасность даже для одетых в прочную броню ветеранов.",
+   "design_table": {
+    "id": "heavy crossbow",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 35,
+    "ctk_ranged": 70,
+    "dmg_melee": 20,
+    "dmg_ranged": 10,
+    "attrition": [
+     400,
+     100
+    ],
+    "squad_size": 20,
+    "gold": 800,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": [
+     200,
+     600
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher",
+     "plate armor"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "ranged crossbow"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/heavy crossbow.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;heavy crossbow"
+   },
+   "culture_lists": [
+    "kingdom culture 'Crusader'",
+    "kingdom culture 'Italian'",
+    "kingdom culture 'Pope'"
+   ],
+   "mp_groups": [
+    "Italian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/heavy crossbow.unit"
+   ]
+  },
+  {
+   "id": "jinetes",
+   "name_units_table": null,
+   "name": "Хинеты",
+   "description": "Хинеты, буквально \"всадники\": средняя кавалерия, впервые появившаяся на полях Андалусии. Они носят легкую броню, но высокая подвижность позволяет им легко уходить от вражеских контратак.",
+   "design_table": {
+    "id": "jinetes",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 140,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 15,
+    "gold": 900,
+    "food": 70,
+    "exp_cost": "200%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "horses",
+     "spear master",
+     "armory"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "jinete"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/jinetes.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;jinetes"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Spanish'",
+    "kingdom culture 'Lo Spanish'",
+    "province culture 'hi spain'"
+   ],
+   "mp_groups": [
+    "Spanish"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/jinetes.unit"
+   ]
+  },
+  {
+   "id": "heavy archer",
+   "name_units_table": null,
+   "name": "Тяжелые лучники",
+   "description": "Тяжелые лучники - пешие стрелки, одетые в среднюю броню, обычно кольчуги. Применяются преимущественно в армиях Западной Европы.",
+   "design_table": {
+    "id": "heavy archer",
+    "hp": null,
+    "defence": 5,
+    "ctk_melee": 30,
+    "ctk_ranged": 60,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     400,
+     300
+    ],
+    "squad_size": 20,
+    "gold": 700,
+    "food": 50,
+    "exp_cost": "150%",
+    "mp_cost": 500,
+    "range": [
+     250,
+     700
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "fletcher",
+     "chain mail"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "ranged bow"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/heavy archer.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;heavy archer"
+   },
+   "culture_lists": [
+    "kingdom culture 'German'",
+    "province culture 'hi italy'"
+   ],
+   "mp_groups": [
+    "Byzantium",
+    "Spanish"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/heavy archer.unit"
+   ]
+  },
+  {
+   "id": "heavy swordsman",
+   "name_units_table": null,
+   "name": "Тяжелые меченосцы",
+   "description": "Тяжелые меченосцы - пешие воины, вооруженные мечами и одетые в среднюю броню, обычно кольчуги. Их можно встретить во всех армиях Европы.",
+   "design_table": {
+    "id": "heavy swordsman",
+    "hp": null,
+    "defence": 5,
+    "ctk_melee": 65,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "150%",
+    "mp_cost": 500,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "chain mail",
+     "swordsmith"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee sword 2"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/heavy swordsman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spawn": "CUnit",
+    "name_ref": "units;heavy swordsman"
+   },
+   "culture_lists": [
+    "kingdom culture 'German'",
+    "province culture 'hi french'"
+   ],
+   "mp_groups": [
+    "Spanish",
+    "Central European"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/heavy swordsman.unit"
+   ]
+  },
+  {
+   "id": "spahia",
+   "name_units_table": null,
+   "name": "Сипахи",
+   "description": "Сипахи - средняя конница из тимаров Оттоманской Порты, вооруженная пиками и луками. Сипахи тренированные бойцы, способные воевать как числом, так и умением.",
+   "design_table": {
+    "id": "spahia",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 160,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 5,
+    "attrition": [
+     20
+    ],
+    "squad_size": 15,
+    "gold": 800,
+    "food": 200,
+    "exp_cost": "200%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "chain mail",
+     "spear master",
+     "horses"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted regular"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "horses",
+    "spear master",
+    "armory",
+    "chain mail"
+   ],
+   "economy_units_in2_id": "sipahi",
+   "unit_file": {
+    "file": "Defs/Units/Military/spahia.unit",
+    "class": "CUnitDef",
+    "walk_speed": 100,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;spahia"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Turkish'",
+    "kingdom culture 'Lo Turkish'",
+    "province culture 'hi turk'",
+    "province culture 'lo turk'"
+   ],
+   "mp_groups": [
+    "Turkic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/economy/units.in2 [sipahi]",
+    "Defs/Units/Military/spahia.unit"
+   ]
+  },
+  {
+   "id": "akyndjia",
+   "name_units_table": null,
+   "name": "Акинджи",
+   "description": "Акинджи - дешевые, недисциплинированные вспомогательные войска, появившиеся в Оттоманской Порте в период установления феодальных отношений. Они не носят брони, вооружены простыми копьями. Обычно их используют при рейдах вглубь вражеской территории: при грабежах они значительно увеличивают количество добычи.",
+   "design_table": {
+    "id": "akyndjia",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 30,
+    "ctk_ranged": 0,
+    "dmg_melee": 20,
+    "dmg_ranged": 0,
+    "attrition": [
+     20
+    ],
+    "squad_size": 30,
+    "gold": 300,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 200,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "spear master"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "akyndjia"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/akyndjia.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spear": 1,
+    "battle_form": 2,
+    "spawn": "CUnit",
+    "name_ref": "units;akyndjia"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Turkish'",
+    "kingdom culture 'Lo Turkish'",
+    "province culture 'hi turk'",
+    "province culture 'lo turk'"
+   ],
+   "mp_groups": [
+    "Turkic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/akyndjia.unit"
+   ]
+  },
+  {
+   "id": "bowman",
+   "name_units_table": null,
+   "name": "Лучники",
+   "description": "Лучники - самый распространенный стрелковый отряд. Вооружены простым в изготовлении луком.",
+   "design_table": {
+    "id": "bowman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 30,
+    "ctk_ranged": 30,
+    "dmg_melee": 15,
+    "dmg_ranged": 5,
+    "attrition": [
+     200,
+     200
+    ],
+    "squad_size": 20,
+    "gold": 80,
+    "food": 20,
+    "exp_cost": "100%",
+    "mp_cost": 100,
+    "range": [
+     250,
+     600
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": -2,
+    "require": [
+     "fletcher"
+    ],
+    "engineering_level": null,
+    "special": "defence_hi_in_forest",
+    "voice": "ranged bow"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/bowman.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units; bowman"
+   },
+   "culture_lists": [
+    "province culture 'berber'",
+    "province culture 'hi spain'",
+    "province culture 'irish'",
+    "province culture 'lo turk'",
+    "province culture 'low arab'",
+    "province culture 'low brit'",
+    "province culture 'low byz'",
+    "province culture 'low nord'",
+    "province culture 'low scot'"
+   ],
+   "mp_groups": [
+    "Arabian",
+    "Turkic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/bowman.unit"
+   ]
+  },
+  {
+   "id": "axeman",
+   "name_units_table": null,
+   "name": "Ополченцы",
+   "description": "Ополченцы - плохо обученная и плохо вооруженная пехота.",
+   "design_table": {
+    "id": "axeman",
+    "hp": null,
+    "defence": null,
+    "ctk_melee": 50,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     30
+    ],
+    "squad_size": 20,
+    "gold": 100,
+    "food": 20,
+    "exp_cost": "100%",
+    "mp_cost": 100,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": -2,
+    "require": [
+     "axes master"
+    ],
+    "engineering_level": null,
+    "special": "attack_hi_in_forest,defence_hi_in_forest",
+    "voice": "auxilary units"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/axeman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units; axeman"
+   },
+   "culture_lists": [
+    "kingdom culture 'Berberic'",
+    "kingdom culture 'Norse'",
+    "province culture 'berber'",
+    "province culture 'hi baltic'",
+    "province culture 'lo baltic'",
+    "province culture 'lo turk'",
+    "province culture 'low arab'",
+    "province culture 'low nord'",
+    "province culture 'low scot'"
+   ],
+   "mp_groups": [
+    "Norse",
+    "Turkic"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/axeman.unit"
+   ]
+  },
+  {
+   "id": "crusader cavalry",
+   "name_units_table": null,
+   "name": "Крестоносная кавалерия",
+   "description": "Крестоносная кавалерия состоит из феодальных рыцарей, давших клятву сражаться против врагов веры. Они закованы в лучшие пластинчатые доспехи и вооружены острыми пиками.",
+   "design_table": {
+    "id": "crusader cavalry",
+    "hp": null,
+    "defence": 30,
+    "ctk_melee": 240,
+    "ctk_ranged": 0,
+    "dmg_melee": 30,
+    "dmg_ranged": 0,
+    "attrition": [
+     60
+    ],
+    "squad_size": 15,
+    "gold": 2000,
+    "food": 150,
+    "exp_cost": "200%",
+    "mp_cost": 1000,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "plate armor",
+     "swords master",
+     "horses",
+     "stable"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "mounted elite 2"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/crusader cavalry.unit",
+    "class": "CUnitDef",
+    "walk_speed": 80,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;crusader cavalry"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/crusader cavalry.unit"
+   ]
+  },
+  {
+   "id": "crusader infantry",
+   "name_units_table": null,
+   "name": "Крестоносная пехота",
+   "description": "Крестоносная пехота - облаченные в тяжелую броню воины, прекрасно владеющие мечом. Это профессиональные бойцы, способные разгромить любого врага.",
+   "design_table": {
+    "id": "crusader infantry",
+    "hp": null,
+    "defence": 10,
+    "ctk_melee": 120,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     80
+    ],
+    "squad_size": 20,
+    "gold": 1000,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 800,
+    "range": null,
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "church",
+     "chain mail",
+     "swords master"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "melee elite"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/crusader infantry.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;crusader infantry"
+   },
+   "culture_lists": [
+    "kingdom culture 'Crusader'"
+   ],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/crusader infantry.unit"
+   ]
+  },
+  {
+   "id": "crusader crossbow",
+   "name_units_table": null,
+   "name": "Крестоносные арбалетчики",
+   "description": "Арбалетчики армии крестоносцев – пешие стрелки, защищенные надежными доспехами. Вооруженные самым совершенным оружием, стреляющие без промаха, они представляют смертельную опасность даже для одетых в тяжелую броню ветеранов.",
+   "design_table": {
+    "id": "crusader crossbow",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 35,
+    "ctk_ranged": 80,
+    "dmg_melee": 20,
+    "dmg_ranged": 10,
+    "attrition": [
+     500,
+     400
+    ],
+    "squad_size": 20,
+    "gold": 800,
+    "food": 50,
+    "exp_cost": "200%",
+    "mp_cost": 1000,
+    "range": [
+     200,
+     700
+    ],
+    "walk_speed": 30,
+    "run_speed": 60,
+    "stamina": null,
+    "morale": 3,
+    "require": [
+     "fletcher",
+     "chain mail"
+    ],
+    "engineering_level": null,
+    "special": null,
+    "voice": "ranged crossbow"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/crusader crossbow.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;crusader crossbow"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/crusader crossbow.unit"
+   ]
+  },
+  {
+   "id": "mameluk",
+   "name_units_table": null,
+   "name": "Мамелюки",
+   "description": "Мамелюки - набираемые из рабов конные воины, едва ли не лучшая легкая кавалерия своего времени. Впервые они появились в арабском Египте, но вскоре аналогичные мамелюкам подразделения были созданы во всех мусульманских армиях.",
+   "design_table": {
+    "id": "mameluk",
+    "hp": null,
+    "defence": 20,
+    "ctk_melee": 140,
+    "ctk_ranged": 0,
+    "dmg_melee": 15,
+    "dmg_ranged": 0,
+    "attrition": [
+     60
+    ],
+    "squad_size": 15,
+    "gold": 500,
+    "food": 50,
+    "exp_cost": "100%",
+    "mp_cost": 700,
+    "range": null,
+    "walk_speed": 70,
+    "run_speed": 120,
+    "stamina": null,
+    "morale": null,
+    "require": [
+     "stable",
+     "chain mail",
+     "horses",
+     "swords master"
+    ],
+    "engineering_level": null,
+    "special": "defence_low_in_forest,attack_low_in_forest",
+    "voice": "desert cavalry"
+   },
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/mameluk.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 1,
+    "groundonly": 1,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "spawn": "CUnit",
+    "name_ref": "units;mameluk"
+   },
+   "culture_lists": [
+    "kingdom culture 'Hi Arabian'"
+   ],
+   "mp_groups": [
+    "Arabian"
+   ],
+   "_source": [
+    "Defs/Units/Military/Units.txt",
+    "Defs/Units/Military/mameluk.unit"
+   ]
+  },
+  {
+   "id": "mangonel",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": {
+    "slot": "unit_26",
+    "label": "units;mangonel",
+    "def_id": "mangonel",
+    "choices": [],
+    "add": 1,
+    "cost": {
+     "gold": 300
+    },
+    "require_category": "siege workshop",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": null,
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/army_units.in2 [unit_26]"
+   ]
+  },
+  {
+   "id": "siege tower",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": {
+    "slot": "unit_28",
+    "label": "units;siege tower",
+    "def_id": "siege tower",
+    "choices": [],
+    "add": 1,
+    "cost": {
+     "gold": 300
+    },
+    "require_category": "siege workshop",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": null,
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/army_units.in2 [unit_28]"
+   ]
+  },
+  {
+   "id": "arab_archer",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": {
+    "slot": "unit_39",
+    "label": "units;arab_archer",
+    "def_id": "arab_archer",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 200,
+     "food": 50
+    },
+    "require_category": "archery",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": null,
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/army_units.in2 [unit_39]"
+   ]
+  },
+  {
+   "id": "arab_spearman",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": {
+    "slot": "unit_40",
+    "label": "units;arab_spearman",
+    "def_id": "arab_spearman",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 200,
+     "food": 50
+    },
+    "require_category": "barracks",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": null,
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/army_units.in2 [unit_40]"
+   ]
+  },
+  {
+   "id": "arab_horseman",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": {
+    "slot": "unit_41",
+    "label": "units;arab_horseman",
+    "def_id": "arab_horseman",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 300,
+     "food": 200
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": null,
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/army_units.in2 [unit_41]"
+   ]
+  },
+  {
+   "id": "arab_ghazavid",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": {
+    "slot": "unit_42",
+    "label": "units;arab_ghazavid",
+    "def_id": "arab_ghazavid",
+    "choices": [],
+    "add": 30,
+    "cost": {
+     "gold": 300,
+     "food": 200
+    },
+    "require_category": "stable",
+    "list_in_ui": null
+   },
+   "economy_units_in2_req": null,
+   "unit_file": null,
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/army_units.in2 [unit_42]"
+   ]
+  },
+  {
+   "id": "militia_club&shield",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/psntarm_club&shield.unit",
+    "class": "CUnitDef",
+    "walk_speed": 30,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "battle_form": 5,
+    "spawn": "CUnit",
+    "name_ref": "units;militia"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/psntarm_club&shield.unit"
+   ]
+  },
+  {
+   "id": "militia_club",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/psntarm_club.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "battle_form": 5,
+    "spawn": "CUnit",
+    "name_ref": "units;militia"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/psntarm_club.unit"
+   ]
+  },
+  {
+   "id": "militia_sword&shield",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/psntarm_sword&shield.unit",
+    "class": "CUnitDef",
+    "walk_speed": 30,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "battle_form": 5,
+    "spawn": "CUnit",
+    "name_ref": "units;militia"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/psntarm_sword&shield.unit"
+   ]
+  },
+  {
+   "id": "militia_sword",
+   "name_units_table": null,
+   "name": null,
+   "description": null,
+   "design_table": null,
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/psntarm_sword.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "capture": 0,
+    "canattack": 1,
+    "attackable": 1,
+    "mounted": 0,
+    "groundonly": 0,
+    "nomorale": 0,
+    "nocommand": 0,
+    "noselect": 0,
+    "noplace": 0,
+    "hashealth": 0,
+    "archer": 0,
+    "spear": 0,
+    "siege": 0,
+    "battle_form": 5,
+    "spawn": "CUnit",
+    "name_ref": "units;militia"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/psntarm_sword.unit"
+   ]
+  },
+  {
+   "id": "turkic archer",
+   "name_units_table": null,
+   "name": "Тюркские лучники",
+   "description": "Тюркские лучники передают свое мастерство из поколения в поколение. Они не носят доспехов, но вблизи их стрелы бьют насмерть.",
+   "design_table": null,
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/turkic archer.unit",
+    "class": "CRangedUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "archer": 1,
+    "minrange": 300,
+    "maxrange": 800,
+    "maxforce": 128,
+    "shootdispersion": 32,
+    "projectileid": "arrow_archer",
+    "fire_projectileid": "arrow_archer_fire",
+    "battle_form": 2,
+    "battle_pos": 1,
+    "spawn": "CRangedUnit",
+    "name_ref": "units;turkic archer"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/turkic archer.unit"
+   ]
+  },
+  {
+   "id": "turkic swordsman",
+   "name_units_table": null,
+   "name": "Тюркская пехота",
+   "description": "Тюркская пехота не имеет никакого защитного вооружения, но мастерски владеет острыми саблями. Это опасный противник для любой легкой пехоты.",
+   "design_table": null,
+   "army_units_in2": null,
+   "economy_units_in2_req": null,
+   "unit_file": {
+    "file": "Defs/Units/Military/turkic swordsman.unit",
+    "class": "CUnitDef",
+    "walk_speed": 40,
+    "canattack": 1,
+    "attackable": 1,
+    "spawn": "CUnit",
+    "name_ref": "units;turkic swordsman"
+   },
+   "culture_lists": [],
+   "mp_groups": [],
+   "_source": [
+    "Defs/Units/Military/turkic swordsman.unit"
+   ]
+  },
+  {
+   "id": "cuman rider",
+   "name": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "stable",
+    "horses",
+    "fletcher",
+    "swordsmith",
+    "armory",
+    "chain mail"
+   ],
+   "note": "only in Defs/economy/units.in2",
+   "_source": [
+    "Defs/economy/units.in2 [cuman rider]"
+   ]
+  },
+  {
+   "id": "jihad warrior",
+   "name": null,
+   "economy_units_in2_req": [
+    "training grounds",
+    "swordsmith"
+   ],
+   "note": "only in Defs/economy/units.in2",
+   "_source": [
+    "Defs/economy/units.in2 [jihad warrior]"
+   ]
+  }
+ ],
+ "unit_groups": {
+  "InfMelee": "MELEE * INFANTRY",
+  "Knights": "knight, knight guard",
+  "Cavalry": "MOUNTED - Knights",
+  "InfMeleeNoSpear": "InfMelee - SPEAR",
+  "InfNoSpear": "INFANTRY - SPEAR",
+  "HeavyArmor": "feudal knight, teutonic champion, cataphract, knight, knight guard, castle guard",
+  "Bolt": "crossbowman, heavy crossbow",
+  "RealArrow": "ARROW - Bolt",
+  "MP_SIEGE": "ballista, catapult, trebuchet, battering ram, ladderman",
+  "Ballista": "ballista",
+  "Ram": "battering ram",
+  "Camel": "camel rider"
+ },
+ "bonuses": [
+  {
+   "attacker_group": "SPEAR",
+   "target_group": "Cavalry",
+   "percent": 200,
+   "kind": "melee",
+   "_source": "Defs/Units/Military/bonuses.ini [SPEAR]"
+  },
+  {
+   "attacker_group": "InfMeleeNoSpear",
+   "target_group": "spearman",
+   "percent": 150,
+   "kind": "melee",
+   "_source": "Defs/Units/Military/bonuses.ini [InfMeleeNoSpear]"
+  },
+  {
+   "attacker_group": "InfMeleeNoSpear",
+   "target_group": "halberdier",
+   "percent": 100,
+   "kind": "melee",
+   "_source": "Defs/Units/Military/bonuses.ini [InfMeleeNoSpear]"
+  },
+  {
+   "attacker_group": "Camel",
+   "target_group": "Cavalry",
+   "percent": 300,
+   "kind": "melee",
+   "_source": "Defs/Units/Military/bonuses.ini [Camel]"
+  },
+  {
+   "attacker_group": "Bolt",
+   "target_group": "HeavyArmor",
+   "percent": 150,
+   "kind": "ranged",
+   "_source": "Defs/Units/Military/bonuses.ini [Bolt]"
+  },
+  {
+   "attacker_group": "RealArrow",
+   "target_group": "HeavyArmor",
+   "percent": -50,
+   "kind": "ranged",
+   "_source": "Defs/Units/Military/bonuses.ini [RealArrow]"
+  },
+  {
+   "attacker_group": "MOUNTED",
+   "target_group": "InfNoSpear",
+   "percent": 150,
+   "kind": "melee",
+   "_source": "Defs/Units/Military/bonuses.ini [MOUNTED]"
+  },
+  {
+   "attacker_group": "Ballista",
+   "target_group": "BUILDINGS",
+   "percent": -100,
+   "kind": "ranged",
+   "_source": "Defs/Units/Military/bonuses.ini [Ballista]"
+  },
+  {
+   "attacker_group": "ARROW",
+   "target_group": "Ram",
+   "percent": -80,
+   "kind": "ranged",
+   "_source": "Defs/Units/Military/bonuses.ini [ARROW]"
+  }
+ ],
+ "mp_groups": {
+  "mp_metagroups.ini": {
+   "French": [
+    "militia",
+    "norman",
+    "man at arms",
+    "swordsman",
+    "archer",
+    "cavalry",
+    "templar",
+    "feudal knight",
+    "crossbowman",
+    "spearman",
+    "MP_SIEGE"
+   ],
+   "British": [
+    "militia",
+    "swordsman",
+    "man at arms",
+    "archer",
+    "longbowman",
+    "hobilar",
+    "spearman",
+    "highlander",
+    "MP_SIEGE"
+   ],
+   "Germanic": [
+    "militia",
+    "man at arms",
+    "swordsman",
+    "archer",
+    "cavalry",
+    "teutonic champion",
+    "crossbowman",
+    "spearman",
+    "feudal knight",
+    "MP_SIEGE"
+   ],
+   "Byzantium": [
+    "militia",
+    "varangian",
+    "roman infantry",
+    "archer",
+    "pronoi",
+    "cataphract",
+    "swordsman",
+    "spearman",
+    "heavy archer",
+    "MP_SIEGE"
+   ],
+   "Balkan": [
+    "militia",
+    "slav axeman",
+    "slav bowman",
+    "steppe cavalry",
+    "pronoi",
+    "cavalry",
+    "spearman",
+    "archer",
+    "swordsman",
+    "MP_SIEGE"
+   ],
+   "Italian": [
+    "militia",
+    "swordsman",
+    "archer",
+    "cavalry",
+    "feudal knight",
+    "crossbowman",
+    "spearman",
+    "halberdier",
+    "heavy crossbow",
+    "MP_SIEGE"
+   ],
+   "Norse": [
+    "militia",
+    "axeman",
+    "archer",
+    "swordsman",
+    "viking",
+    "cavalry",
+    "spearman",
+    "feudal knight",
+    "varangian",
+    "MP_SIEGE"
+   ],
+   "Ruissian": [
+    "militia",
+    "slav axeman",
+    "slav bowman",
+    "swordsman",
+    "archer",
+    "cavalry",
+    "steppe cavalry",
+    "spearman",
+    "boyar",
+    "MP_SIEGE"
+   ],
+   "Arabian": [
+    "militia",
+    "saracen",
+    "bowman",
+    "desert archer",
+    "desert cavalry",
+    "mameluk",
+    "desert spearman",
+    "camel rider",
+    "MP_SIEGE"
+   ],
+   "Spanish": [
+    "militia",
+    "swordsman",
+    "archer",
+    "spearman",
+    "jinetes",
+    "horse archer",
+    "crossbowman",
+    "heavy swordsman",
+    "heavy archer",
+    "MP_SIEGE"
+   ],
+   "Turkic": [
+    "militia",
+    "bowman",
+    "swordsman",
+    "akyndjia",
+    "spahia",
+    "janissary",
+    "ghulam cavalry",
+    "axeman",
+    "MP_SIEGE"
+   ],
+   "Central European": [
+    "militia",
+    "slav axeman",
+    "slav bowman",
+    "swordsman",
+    "archer",
+    "cavalry",
+    "horse archer",
+    "spearman",
+    "heavy swordsman",
+    "MP_SIEGE"
+   ]
+  }
+ },
+ "train_units": {
+  "_source": "Maps/Europe/map/TrainUnits.txt",
+  "kingdom_cultures": {
+   "Wales": {
+    "units": [
+     "longbowman"
+    ]
+   },
+   "Scottish": {
+    "units": [
+     "highlander"
+    ]
+   },
+   "French": {
+    "units": [
+     "man at arms",
+     "feudal knight"
+    ]
+   },
+   "Lo Italian": {
+    "units": [
+     "feudal knight",
+     "crossbowman"
+    ]
+   },
+   "Italian": {
+    "units": [
+     "feudal knight",
+     "crossbowman",
+     "heavy crossbow"
+    ]
+   },
+   "German": {
+    "units": [
+     "heavy swordsman",
+     "heavy archer",
+     "feudal knight"
+    ]
+   },
+   "Lo Byzantine": {
+    "units": [
+     "pronoi",
+     "roman infantry"
+    ]
+   },
+   "Hi Byzantine": {
+    "units": [
+     "pronoi",
+     "roman infantry",
+     "cataphract"
+    ]
+   },
+   "Low Arabian": {
+    "units": [
+     "desert archer",
+     "desert spearman",
+     "saracen",
+     "desert cavalry"
+    ]
+   },
+   "Hi Arabian": {
+    "units": [
+     "desert archer",
+     "desert spearman",
+     "saracen",
+     "desert cavalry",
+     "mameluk"
+    ]
+   },
+   "Balkans": {
+    "units": [
+     "pronoi"
+    ]
+   },
+   "Swiss": {
+    "units": [
+     "halberdier"
+    ]
+   },
+   "Russian": {
+    "units": [
+     "boyar"
+    ]
+   },
+   "Norse": {
+    "units": [
+     "axeman",
+     "viking"
+    ]
+   },
+   "Ireland": {
+    "units": [
+     "hobilar"
+    ]
+   },
+   "English": {
+    "units": [
+     "man at arms"
+    ]
+   },
+   "Steppe": {
+    "units": [
+     "steppe cavalry"
+    ]
+   },
+   "Caucas": {
+    "units": [
+     "horse archer",
+     "pronoi"
+    ]
+   },
+   "Mongols": {
+    "units": [
+     "steppe cavalry",
+     "mongol"
+    ]
+   },
+   "Lithuania": {
+    "units": [
+     "swordsman",
+     "cavalry"
+    ]
+   },
+   "Poland": {
+    "units": [
+     "slav axeman",
+     "slav bowman"
+    ]
+   },
+   "Czech": {
+    "units": [
+     "cavalry",
+     "man at arms"
+    ]
+   },
+   "Magyar": {
+    "units": [
+     "man at arms",
+     "horse archer"
+    ]
+   },
+   "Berberic": {
+    "units": [
+     "axeman",
+     "desert archer",
+     "desert spearman",
+     "camel rider"
+    ]
+   },
+   "Pope": {
+    "units": [
+     "feudal knight",
+     "halberdier",
+     "heavy crossbow",
+     "teutonic champion",
+     "man at arms"
+    ]
+   },
+   "Lo Spanish": {
+    "units": [
+     "cavalry",
+     "crossbowman",
+     "jinetes"
+    ]
+   },
+   "Hi Spanish": {
+    "units": [
+     "jinetes",
+     "crossbowman",
+     "feudal knight"
+    ]
+   },
+   "TO": {
+    "units": [
+     "feudal knight",
+     "crossbowman",
+     "teutonic champion"
+    ]
+   },
+   "Hi Turkish": {
+    "units": [
+     "ghulam cavalry",
+     "spahia",
+     "akyndjia",
+     "janissary"
+    ]
+   },
+   "Lo Turkish": {
+    "units": [
+     "akyndjia",
+     "spahia"
+    ]
+   },
+   "Crusader": {
+    "units": [
+     "crusader infantry",
+     "spearman",
+     "swordsman",
+     "halberdier",
+     "templar",
+     "heavy crossbow"
+    ]
+   }
+  },
+  "province_cultures": {
+   "low russ": {
+    "units": [
+     "militia",
+     "slav axeman",
+     "slav bowman",
+     "spearman"
+    ]
+   },
+   "mid russ": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry",
+     "slav axeman",
+     "slav bowman"
+    ]
+   },
+   "hi russ": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry",
+     "man at arms",
+     "horse archer"
+    ]
+   },
+   "low nord": {
+    "units": [
+     "militia",
+     "axeman",
+     "bowman",
+     "viking"
+    ]
+   },
+   "mid nord": {
+    "units": [
+     "militia",
+     "viking",
+     "archer",
+     "swordsman",
+     "cavalry"
+    ]
+   },
+   "hi nord": {
+    "units": [
+     "militia",
+     "viking",
+     "archer",
+     "spearman",
+     "cavalry",
+     "man at arms"
+    ]
+   },
+   "low scot": {
+    "units": [
+     "militia",
+     "highlander",
+     "bowman",
+     "axeman"
+    ]
+   },
+   "hi scot": {
+    "units": [
+     "militia",
+     "highlander",
+     "archer",
+     "swordsman",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "irish": {
+    "units": [
+     "militia",
+     "swordsman",
+     "bowman",
+     "spearman",
+     "hobilar"
+    ]
+   },
+   "low brit": {
+    "units": [
+     "militia",
+     "swordsman",
+     "bowman",
+     "spearman"
+    ]
+   },
+   "hi brit": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "welsh": {
+    "units": [
+     "militia",
+     "swordsman",
+     "longbowman",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "low south slav": {
+    "units": [
+     "militia",
+     "slav axeman",
+     "slav bowman",
+     "spearman"
+    ]
+   },
+   "hi south slav": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry",
+     "slav bowman",
+     "slav axeman"
+    ]
+   },
+   "poor steppe": {
+    "units": [
+     "militia",
+     "slav axeman",
+     "archer",
+     "slav bowman"
+    ]
+   },
+   "caucasian": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "hi baltic": {
+    "units": [
+     "militia",
+     "axeman",
+     "swordsman",
+     "archer",
+     "cavalry",
+     "spearman"
+    ]
+   },
+   "lo baltic": {
+    "units": [
+     "militia",
+     "axeman",
+     "swordsman",
+     "archer",
+     "spearman"
+    ]
+   },
+   "lo ce": {
+    "units": [
+     "militia",
+     "slav axeman",
+     "slav bowman",
+     "archer",
+     "swordsman",
+     "spearman"
+    ]
+   },
+   "hi ce": {
+    "units": [
+     "militia",
+     "archer",
+     "man at arms",
+     "slav axeman",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "swiss": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "halberdier",
+     "crossbowman",
+     "man at arms"
+    ]
+   },
+   "low byz": {
+    "units": [
+     "militia",
+     "swordsman",
+     "bowman",
+     "spearman"
+    ]
+   },
+   "mid byz": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "hi byz": {
+    "units": [
+     "militia",
+     "roman infantry",
+     "archer",
+     "spearman",
+     "cavalry",
+     "pronoi"
+    ]
+   },
+   "low arab": {
+    "units": [
+     "militia",
+     "axeman",
+     "bowman"
+    ]
+   },
+   "mid arab": {
+    "units": [
+     "militia",
+     "saracen",
+     "desert archer",
+     "desert spearman"
+    ]
+   },
+   "hi arab": {
+    "units": [
+     "militia",
+     "saracen",
+     "desert archer",
+     "desert spearman",
+     "desert cavalry"
+    ]
+   },
+   "berber": {
+    "units": [
+     "militia",
+     "axeman",
+     "bowman",
+     "camel rider"
+    ]
+   },
+   "low italy": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry",
+     "archer"
+    ]
+   },
+   "hi italy": {
+    "units": [
+     "militia",
+     "man at arms",
+     "crossbowman",
+     "spearman",
+     "cavalry",
+     "swordsman",
+     "heavy archer"
+    ]
+   },
+   "low french": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "man at arms",
+     "cavalry"
+    ]
+   },
+   "hi french": {
+    "units": [
+     "militia",
+     "man at arms",
+     "crossbowman",
+     "spearman",
+     "cavalry",
+     "swordsman",
+     "archer",
+     "heavy swordsman"
+    ]
+   },
+   "low spain": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "cavalry"
+    ]
+   },
+   "hi spain": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "bowman",
+     "jinetes"
+    ]
+   },
+   "low german": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman"
+    ]
+   },
+   "hi german": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "spearman",
+     "man at arms",
+     "cavalry"
+    ]
+   },
+   "hi turk": {
+    "units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "akyndjia",
+     "spahia",
+     "horse archer",
+     "cavalry",
+     "janissary"
+    ]
+   },
+   "lo turk": {
+    "units": [
+     "militia",
+     "axeman",
+     "bowman",
+     "akyndjia",
+     "spahia"
+    ]
+   }
+  },
+  "kingdoms": {
+   "Abassids": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Abassids",
+     "1000": "Abassids",
+     "1200": "Abassids"
+    }
+   },
+   "Aleppo": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Aleppo",
+     "1000": "Aleppo",
+     "1200": "Aleppo"
+    }
+   },
+   "Algeires": {
+    "culture": "Low Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Algeires",
+     "1000": "Algeires",
+     "1200": "Algeires"
+    }
+   },
+   "Almohads": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Almohads",
+     "1000": "Almohads",
+     "1200": "Almohads"
+    }
+   },
+   "Anglia": {
+    "culture": "English",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Anglia",
+     "1000": "Anglia",
+     "1200": "Anglia"
+    }
+   },
+   "Antioch": {
+    "culture": "Lo Byzantine",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Anglia",
+     "1000": "Anglia",
+     "1200": "Anglia"
+    }
+   },
+   "Aragon": {
+    "culture": "Hi Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Aragon",
+     "1000": "Aragon",
+     "1200": "Aragon"
+    }
+   },
+   "Armenia": {
+    "culture": "Caucas",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Armenia",
+     "1000": "Armenia",
+     "1200": "Armenia"
+    }
+   },
+   "Athens": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Athens",
+     "1000": "Athens",
+     "1200": "Athens"
+    }
+   },
+   "Austria": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Austria",
+     "1000": "Austria",
+     "1200": "Austria"
+    }
+   },
+   "Bagdad": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Bagdad",
+     "1000": "Bagdad",
+     "1200": "Bagdad"
+    }
+   },
+   "Bdin": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Bdin",
+     "1000": "Bdin",
+     "1200": "Bdin"
+    }
+   },
+   "Berbers": {
+    "culture": "Berberic",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Berbers",
+     "1000": "Berbers",
+     "1200": "Berbers"
+    }
+   },
+   "Bohemia": {
+    "culture": "Czech",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Bohemia",
+     "1000": "Bohemia",
+     "1200": "Bohemia"
+    }
+   },
+   "Bosnia": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Bosnia",
+     "1000": "Bosnia",
+     "1200": "Bosnia"
+    }
+   },
+   "Brandenburg": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Branderburg",
+     "1000": "Branderburg",
+     "1200": "Branderburg"
+    }
+   },
+   "Brittany": {
+    "culture": "Ireland",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Brittany",
+     "1000": "Brittany",
+     "1200": "Brittany"
+    }
+   },
+   "Bulgaria": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Bulgaria",
+     "1000": "Bulgaria",
+     "1200": "Bulgaria"
+    }
+   },
+   "Burgundy": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Burgundy",
+     "1000": "Burgundy",
+     "1200": "Burgundy"
+    }
+   },
+   "Byzantia": {
+    "culture": "Hi Byzantine",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Byzantia",
+     "1000": "Byzantia",
+     "1200": "Byzantia"
+    }
+   },
+   "Castilia": {
+    "culture": "Hi Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Castilia",
+     "1000": "Castilia",
+     "1200": "Castilia"
+    }
+   },
+   "Cordoba": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Cordoba",
+     "1000": "Cordoba",
+     "1200": "Cordoba"
+    }
+   },
+   "Cork": {
+    "culture": "English",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Cork",
+     "1000": "Cork",
+     "1200": "Cork"
+    }
+   },
+   "Croatia": {
+    "culture": "",
+    "extra_units": [
+     "man at arms"
+    ],
+    "row_tag": null,
+    "periods": {
+     "800": "Croatia",
+     "1000": "Croatia",
+     "1200": "Croatia"
+    }
+   },
+   "Cumans": {
+    "culture": "Steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Cumans",
+     "1000": "Cumans",
+     "1200": "Cumans"
+    }
+   },
+   "Cyprus": {
+    "culture": "",
+    "extra_units": [
+     "man at arms"
+    ],
+    "row_tag": null,
+    "periods": {
+     "800": "Cyprus",
+     "1000": "Cyprus",
+     "1200": "Cyprus"
+    }
+   },
+   "Damask": {
+    "culture": "Low Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Damask",
+     "1000": "Damask",
+     "1200": "Damask"
+    }
+   },
+   "Danemark": {
+    "culture": "Norse",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Danemark",
+     "1000": "Danemark",
+     "1200": "Danemark"
+    }
+   },
+   "Dobrudzha": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Dobrudzha",
+     "1000": "Dobrudzha",
+     "1200": "Dobrudzha"
+    }
+   },
+   "England": {
+    "culture": "English",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Epir": {
+    "culture": "Lo Byzantine",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Epir",
+     "1000": "Epir",
+     "1200": "Epir"
+    }
+   },
+   "Fatimids": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Fatimids"
+    }
+   },
+   "France": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "France",
+     "1000": "France",
+     "1200": "France"
+    }
+   },
+   "Gelre": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Gelre",
+     "1000": "Gelre",
+     "1200": "Gelre"
+    }
+   },
+   "Genoa": {
+    "culture": "Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Genoa",
+     "1000": "Genoa",
+     "1200": "Genoa"
+    }
+   },
+   "Georgia": {
+    "culture": "Caucas",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Georgia",
+     "1000": "Georgia",
+     "1200": "Georgia"
+    }
+   },
+   "Germany": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Germany"
+    }
+   },
+   "Golden Horde": {
+    "culture": "Mongols",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Golden Horde",
+     "1000": "Golden Horde",
+     "1200": "Golden Horde"
+    }
+   },
+   "Granada": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Granada",
+     "1000": "Granada",
+     "1200": "Granada"
+    }
+   },
+   "Hannover": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Hannover",
+     "1000": "Hannover",
+     "1200": "Hannover"
+    }
+   },
+   "Highlands": {
+    "culture": "Scottish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Highlands",
+     "1000": "Highlands",
+     "1200": "Highlands"
+    }
+   },
+   "Hungary": {
+    "culture": "Magyar",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Ilkhanids": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Ilkhanids",
+     "1000": "Ilkhanids",
+     "1200": "Ilkhanids"
+    }
+   },
+   "Ireland": {
+    "culture": "Ireland",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "",
+     "1000": "Ireland",
+     "1200": ""
+    }
+   },
+   "Italy": {
+    "culture": "Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Italy",
+     "1000": "Italy",
+     "1200": "Italy"
+    }
+   },
+   "Jerusalem": {
+    "culture": "",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Jerusalem",
+     "1000": "Jerusalem",
+     "1200": "Jerusalem"
+    }
+   },
+   "Karaman": {
+    "culture": "Lo Turkish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Karaman",
+     "1000": "Karaman",
+     "1200": "Karaman"
+    }
+   },
+   "Kazan": {
+    "culture": "Steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Kazan",
+     "1000": "Kazan",
+     "1200": "Kazan"
+    }
+   },
+   "Khazars": {
+    "culture": "Steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Khazars",
+     "1000": "Khazars",
+     "1200": "Khazars"
+    }
+   },
+   "Kiev": {
+    "culture": "Russian",
+    "extra_units": [
+     "varangian"
+    ],
+    "row_tag": null,
+    "periods": {
+     "800": "Kiev",
+     "1000": "Kiev",
+     "1200": "Kiev"
+    }
+   },
+   "Latins": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Latins",
+     "1000": "Latins",
+     "1200": "Latins"
+    }
+   },
+   "Leinster": {
+    "culture": "Ireland",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Leinster",
+     "1000": "Leinster",
+     "1200": "Leinster"
+    }
+   },
+   "Leon": {
+    "culture": "Lo Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Leon",
+     "1000": "Leon",
+     "1200": "Leon"
+    }
+   },
+   "Lithuania": {
+    "culture": "Lithuania",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Lithuania",
+     "1000": "Lithuania",
+     "1200": "Lithuania"
+    }
+   },
+   "Lombardy": {
+    "culture": "Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Lombardy",
+     "1000": "Lombardy",
+     "1200": "Lombardy"
+    }
+   },
+   "Lotharingia": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Lotharingia",
+     "1000": "Lotharingia",
+     "1200": "Lotharingia"
+    }
+   },
+   "Lothian": {
+    "culture": "Scottish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Lothian",
+     "1000": "Lothian",
+     "1200": "Lothian"
+    }
+   },
+   "Mameluks": {
+    "culture": "Hi Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Mameluks",
+     "1000": "Mameluks",
+     "1200": "Mameluks"
+    }
+   },
+   "Moldavia": {
+    "culture": "Russian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Moldavia",
+     "1000": "Moldavia",
+     "1200": "Moldavia"
+    }
+   },
+   "Morocco": {
+    "culture": "Low Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Morocco",
+     "1000": "Morocco",
+     "1200": "Morocco"
+    }
+   },
+   "Munster": {
+    "culture": "Ireland",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Munster",
+     "1000": "Munster",
+     "1200": "Munster"
+    }
+   },
+   "Muscovy": {
+    "culture": "Russian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Muscovy",
+     "1000": "Muscovy",
+     "1200": "Muscovy"
+    }
+   },
+   "Naples": {
+    "culture": "Lo Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Naples",
+     "1000": "Naples",
+     "1200": "Naples"
+    }
+   },
+   "Navarra": {
+    "culture": "Lo Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Navarra",
+     "1000": "Navarra",
+     "1200": "Navarra"
+    }
+   },
+   "Nicaea": {
+    "culture": "Hi Byzantine",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Nicaea",
+     "1000": "Nicaea",
+     "1200": "Nicaea"
+    }
+   },
+   "Normandy": {
+    "culture": "",
+    "extra_units": [
+     "cavalry",
+     "axeman",
+     "norman"
+    ],
+    "row_tag": null,
+    "periods": {
+     "800": "Normandy",
+     "1000": "Normandy",
+     "1200": "Normandy"
+    }
+   },
+   "Norway": {
+    "culture": "Norse",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Norway",
+     "1000": "Norway",
+     "1200": "Norway"
+    }
+   },
+   "Novgorod": {
+    "culture": "Russian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Novgorod",
+     "1000": "Novgorod",
+     "1200": "Novgorod"
+    }
+   },
+   "Ottomans": {
+    "culture": "Hi Turkish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Ottomans",
+     "1000": "Ottomans",
+     "1200": "Ottomans"
+    }
+   },
+   "Pamplona": {
+    "culture": "Lo Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Pamplona",
+     "1000": "Pamplona",
+     "1200": "Pamplona"
+    }
+   },
+   "Papacy": {
+    "culture": "Pope",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Papacy",
+     "1000": "Papacy",
+     "1200": "Papacy"
+    }
+   },
+   "Pechenegs": {
+    "culture": "Steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Pechenegs",
+     "1000": "Pechenegs",
+     "1200": "Pechenegs"
+    }
+   },
+   "Poland": {
+    "culture": "Poland",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Poland",
+     "1000": "Poland",
+     "1200": "Poland"
+    }
+   },
+   "Pomerania": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Pomerania",
+     "1000": "Pomerania",
+     "1200": "Pomerania"
+    }
+   },
+   "Portugal": {
+    "culture": "Lo Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Portugal",
+     "1000": "Portugal",
+     "1200": "Portugal"
+    }
+   },
+   "Provance": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Provance",
+     "1000": "Provance",
+     "1200": "Provance"
+    }
+   },
+   "Ryazan": {
+    "culture": "Russian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Ryazan",
+     "1000": "Ryazan",
+     "1200": "Ryazan"
+    }
+   },
+   "Saloniki": {
+    "culture": "French",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Saloniki",
+     "1000": "Saloniki",
+     "1200": "Saloniki"
+    }
+   },
+   "Savoy": {
+    "culture": "Lo Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Savoy",
+     "1000": "Savoy",
+     "1200": "Savoy"
+    }
+   },
+   "Scotland": {
+    "culture": "Scottish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "",
+     "1000": "Scotland",
+     "1200": "Scotland"
+    }
+   },
+   "Seljuks": {
+    "culture": "Lo Turkish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Seljuks",
+     "1000": "Seljuks",
+     "1200": "Seljuks"
+    }
+   },
+   "Serbia": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Serbia",
+     "1000": "Serbia",
+     "1200": "Serbia"
+    }
+   },
+   "Sicily": {
+    "culture": "Lo Italian",
+    "extra_units": [
+     "axeman",
+     "norman"
+    ],
+    "row_tag": "B",
+    "periods": {
+     "800": "Sicily",
+     "1000": "Sicily",
+     "1200": "Sicily"
+    }
+   },
+   "Spain": {
+    "culture": "Hi Spanish",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Spain",
+     "1000": "Spain",
+     "1200": "Spain"
+    }
+   },
+   "Suzdal": {
+    "culture": "Russian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Suzdal",
+     "1000": "Suzdal",
+     "1200": "Suzdal"
+    }
+   },
+   "Sweden": {
+    "culture": "Norse",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Sweden",
+     "1000": "Sweden",
+     "1200": "Sweden"
+    }
+   },
+   "Switzerland": {
+    "culture": "Swiss",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Switzerland",
+     "1000": "Switzerland",
+     "1200": "Switzerland"
+    }
+   },
+   "Teuton Order": {
+    "culture": "TO",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Teuton Order",
+     "1000": "Teuton Order",
+     "1200": "Teuton Order"
+    }
+   },
+   "The Palatinat": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "The Palatinat",
+     "1000": "The Palatinat",
+     "1200": "The Palatinat"
+    }
+   },
+   "Palatinat": {
+    "culture": "German",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "The Palatinat",
+     "1000": "The Palatinat",
+     "1200": "The Palatinat"
+    }
+   },
+   "Trebizond": {
+    "culture": "Lo Byzantine",
+    "extra_units": [
+     "heavy archer"
+    ],
+    "row_tag": null,
+    "periods": {
+     "800": "Trebizond",
+     "1000": "Trebizond",
+     "1200": "Trebizond"
+    }
+   },
+   "Tunisia": {
+    "culture": "Low Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Tunisia",
+     "1000": "Tunisia",
+     "1200": "Tunisia"
+    }
+   },
+   "Turnovo": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Turnovo",
+     "1000": "Turnovo",
+     "1200": "Turnovo"
+    }
+   },
+   "Tuscany": {
+    "culture": "Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Tuscany",
+     "1000": "Tuscany",
+     "1200": "Tuscany"
+    }
+   },
+   "Ukraine": {
+    "culture": "Russian",
+    "extra_units": [
+     "varangian"
+    ],
+    "row_tag": null,
+    "periods": {
+     "800": "Ukraine",
+     "1000": "Ukraine",
+     "1200": "Ukraine"
+    }
+   },
+   "Ulster": {
+    "culture": "Ireland",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Ulster",
+     "1000": "Ulster",
+     "1200": "Ulster"
+    }
+   },
+   "Venetia": {
+    "culture": "Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Venetia",
+     "1000": "Venetia",
+     "1200": "Venetia"
+    }
+   },
+   "Venice": {
+    "culture": "Italian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Venice",
+     "1000": "Venice",
+     "1200": "Venice"
+    }
+   },
+   "Wales": {
+    "culture": "Wales",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Wales",
+     "1000": "Wales",
+     "1200": "Wales"
+    }
+   },
+   "Wallachia": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Wallachia",
+     "1000": "Wallachia",
+     "1200": "Wallachia"
+    }
+   },
+   "Wessex": {
+    "culture": "English",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Wessex",
+     "1000": "Wessex",
+     "1200": "Wessex"
+    }
+   },
+   "York": {
+    "culture": "English",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "",
+     "1000": "",
+     "1200": ""
+    }
+   },
+   "Zenata": {
+    "culture": "Low Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Zenata",
+     "1000": "Zenata",
+     "1200": "Zenata"
+    }
+   },
+   "Zeta": {
+    "culture": "Balkans",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Zeta",
+     "1000": "Zeta",
+     "1200": "Zeta"
+    }
+   },
+   "Zirid": {
+    "culture": "Low Arabian",
+    "extra_units": [],
+    "row_tag": null,
+    "periods": {
+     "800": "Zirid",
+     "1000": "Zirid",
+     "1200": "Zirid"
+    }
+   }
+  },
+  "provinces": {
+   "Acquitaine": {
+    "culture": "low french",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "France",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Al Alamein": {
+    "culture": "mid arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Mameluks"
+    }
+   },
+   "Al Djazair": {
+    "culture": "low arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zirid",
+     "1000": "Almohads",
+     "1200": "Algeires"
+    }
+   },
+   "Alexandria": {
+    "culture": "hi arab",
+    "extra_units": [
+     "camel rider",
+     "mameluk"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Mameluks"
+    }
+   },
+   "Alsace": {
+    "culture": "hi french",
+    "extra_units": [
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lotharingia",
+     "1000": "Germany",
+     "1200": "Germany"
+    }
+   },
+   "Anatolia": {
+    "culture": "hi turk",
+    "extra_units": [],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Nicaea",
+     "1200": "Ottomans"
+    }
+   },
+   "Andalucia": {
+    "culture": "hi spain",
+    "extra_units": [
+     "horse archer"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Almohads",
+     "1200": "Castilia"
+    }
+   },
+   "Anglia": {
+    "culture": "hi brit",
+    "extra_units": [
+     "hobilar",
+     "longbowman",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Anglia",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Anjou": {
+    "culture": "hi french",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "France",
+     "1000": "France",
+     "1200": "France"
+    }
+   },
+   "Antalya": {
+    "culture": "lo turk",
+    "extra_units": [
+     "saracen"
+    ],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Nicaea",
+     "1200": "Ottomans"
+    }
+   },
+   "Antioch": {
+    "culture": "mid byz",
+    "extra_units": [
+     "saracen"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Aleppo",
+     "1200": "Mameluks"
+    }
+   },
+   "Appulia": {
+    "culture": "low byz",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Sicily",
+     "1200": "Naples"
+    }
+   },
+   "Arabia": {
+    "culture": "hi arab",
+    "extra_units": [
+     "camel rider",
+     "mameluk"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Abassids",
+     "1000": "Bagdad",
+     "1200": "Ilkhanids"
+    }
+   },
+   "Arkhangelsk": {
+    "culture": "low russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Suzdal",
+     "1000": "Novgorod",
+     "1200": "Novgorod"
+    }
+   },
+   "Armenia": {
+    "culture": "caucasian",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Armenia",
+     "1000": "Seljuks",
+     "1200": "Armenia"
+    }
+   },
+   "Austria": {
+    "culture": "low german",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Austria"
+    }
+   },
+   "Auvergne": {
+    "culture": "hi french",
+    "extra_units": [
+     "crossbowman",
+     "feudal knight",
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "France",
+     "1000": "France",
+     "1200": "France"
+    }
+   },
+   "Azov": {
+    "culture": "poor steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Khazars",
+     "1000": "Golden Horde",
+     "1200": "Golden Horde"
+    }
+   },
+   "Banat": {
+    "culture": "lo ce",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Bavaria": {
+    "culture": "hi german",
+    "extra_units": [
+     "crossbowman",
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Germany"
+    }
+   },
+   "Bdin": {
+    "culture": "hi south slav",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bulgaria",
+     "1000": "Bulgaria",
+     "1200": "Bdin"
+    }
+   },
+   "Benghazi": {
+    "culture": "mid arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Mameluks"
+    }
+   },
+   "Bohemia": {
+    "culture": "hi ce",
+    "extra_units": [
+     "teutonic champion",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bohemia",
+     "1000": "Bohemia",
+     "1200": "Bohemia"
+    }
+   },
+   "Bosnia": {
+    "culture": "low south slav",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bosnia",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Brandenburg": {
+    "culture": "hi german",
+    "extra_units": [
+     "crossbowman",
+     "teutonic champion"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Branderburg"
+    }
+   },
+   "Bretagne": {
+    "culture": "low french",
+    "extra_units": [
+     "hobilar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Brittany",
+     "1000": "Brittany",
+     "1200": "Brittany"
+    }
+   },
+   "Buda": {
+    "culture": "hi ce",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Burgundy": {
+    "culture": "",
+    "extra_units": [
+     "militia",
+     "swordsman",
+     "man at arms",
+     "archer",
+     "spearman",
+     "halberdier",
+     "crossbowman",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Burgundy",
+     "1000": "France",
+     "1200": "Burgundy"
+    }
+   },
+   "Cairo": {
+    "culture": "hi arab",
+    "extra_units": [
+     "mameluk"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Mameluks"
+    }
+   },
+   "Cambria": {
+    "culture": "welsh",
+    "extra_units": [
+     "hobilar",
+     "longbowman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Wales",
+     "1000": "Wales",
+     "1200": "Wales"
+    }
+   },
+   "Cappadocia": {
+    "culture": "lo turk",
+    "extra_units": [
+     "saracen"
+    ],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Seljuks",
+     "1200": "Ottomans"
+    }
+   },
+   "Carinthia": {
+    "culture": "hi ce",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Venetia"
+    }
+   },
+   "Carpatia": {
+    "culture": "lo ce",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Castilia": {
+    "culture": "low spain",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Leon",
+     "1000": "Castilia",
+     "1200": "Castilia"
+    }
+   },
+   "Catalonia": {
+    "culture": "hi spain",
+    "extra_units": [
+     "feudal knight",
+     "heavy crossbow"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Spain",
+     "1000": "Aragon",
+     "1200": "Aragon"
+    }
+   },
+   "Champagne": {
+    "culture": "low french",
+    "extra_units": [
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "France",
+     "1000": "France",
+     "1200": "France"
+    }
+   },
+   "Chernigov": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Muscovy",
+     "1200": "Lithuania"
+    }
+   },
+   "Cornwall": {
+    "culture": "low brit",
+    "extra_units": [
+     "hobilar",
+     "longbowman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Wessex",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Corsica": {
+    "culture": "low italy",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Genoa",
+     "1200": "Genoa"
+    }
+   },
+   "Crete": {
+    "culture": "mid byz",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Venice",
+     "1200": "Venetia"
+    }
+   },
+   "Crimea": {
+    "culture": "poor steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Cumans",
+     "1200": "Genoa"
+    }
+   },
+   "Cyprus": {
+    "culture": "mid byz",
+    "extra_units": [
+     "desert cavalry",
+     "saracen"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Cyprus",
+     "1200": "Cyprus"
+    }
+   },
+   "Cyrenaica": {
+    "culture": "low arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Tunisia"
+    }
+   },
+   "Dacia": {
+    "culture": "low south slav",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Pechenegs",
+     "1000": "Cumans",
+     "1200": "Wallachia"
+    }
+   },
+   "Dalmatia": {
+    "culture": "hi south slav",
+    "extra_units": [
+     "man at arms"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Croatia",
+     "1000": "Croatia",
+     "1200": "Croatia"
+    }
+   },
+   "East Sahara": {
+    "culture": "berber",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Berbers",
+     "1000": "Berbers",
+     "1200": "Algeires"
+    }
+   },
+   "Epirus": {
+    "culture": "low south slav",
+    "extra_units": [
+     "pronoi"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bulgaria",
+     "1000": "Epir",
+     "1200": "Serbia"
+    }
+   },
+   "Estonia": {
+    "culture": "lo baltic",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lithuania",
+     "1000": "Danemark",
+     "1200": "Teuton Order"
+    }
+   },
+   "Fez": {
+    "culture": "mid arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zenata",
+     "1000": "Almohads",
+     "1200": "Morocco"
+    }
+   },
+   "Finland": {
+    "culture": "low nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Novgorod",
+     "1000": "Sweden",
+     "1200": "Sweden"
+    }
+   },
+   "Flanders": {
+    "culture": "low french",
+    "extra_units": [
+     "axeman",
+     "bowman",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Gelre"
+    }
+   },
+   "Franconia": {
+    "culture": "hi german",
+    "extra_units": [
+     "teutonic champion"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Germany"
+    }
+   },
+   "Frieseland": {
+    "culture": "hi french",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Gelre"
+    }
+   },
+   "Galicia": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Poland",
+     "1200": "Poland"
+    }
+   },
+   "Genoa": {
+    "culture": "hi italy",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Genoa",
+     "1200": "Genoa"
+    }
+   },
+   "Georgia": {
+    "culture": "caucasian",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Georgia",
+     "1000": "Georgia",
+     "1200": "Georgia"
+    }
+   },
+   "Gotland": {
+    "culture": "hi nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Sweden",
+     "1200": "Sweden"
+    }
+   },
+   "Granada": {
+    "culture": "low spain",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Almohads",
+     "1200": "Granada"
+    }
+   },
+   "Hannover": {
+    "culture": "low german",
+    "extra_units": [
+     "man at arms"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Hannover"
+    }
+   },
+   "Hellas": {
+    "culture": "mid byz",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Athens",
+     "1200": "Athens"
+    }
+   },
+   "Helvetia": {
+    "culture": "swiss",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Switzerland",
+     "1200": "Switzerland"
+    }
+   },
+   "Highlands": {
+    "culture": "low scot",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Highlands",
+     "1000": "Scotland",
+     "1200": "Scotland"
+    }
+   },
+   "Hordaland": {
+    "culture": "hi nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Norway",
+     "1000": "Norway",
+     "1200": "Norway"
+    }
+   },
+   "Hungaria": {
+    "culture": "hi ce",
+    "extra_units": [
+     "horse archer",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Iaroslavl": {
+    "culture": "low russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kazan",
+     "1000": "Muscovy",
+     "1200": "Muscovy"
+    }
+   },
+   "Istria": {
+    "culture": "hi south slav",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Croatia",
+     "1000": "Croatia",
+     "1200": "Croatia"
+    }
+   },
+   "Jordan": {
+    "culture": "mid arab",
+    "extra_units": [
+     "ghulam cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Abassids",
+     "1000": "Bagdad",
+     "1200": "Ilkhanids"
+    }
+   },
+   "Jutland": {
+    "culture": "hi nord",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Danemark",
+     "1200": "Danemark"
+    }
+   },
+   "Karelia": {
+    "culture": "low russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Suzdal",
+     "1000": "Novgorod",
+     "1200": "Novgorod"
+    }
+   },
+   "Karvuna": {
+    "culture": "low south slav",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bulgaria",
+     "1000": "Bulgaria",
+     "1200": "Dobrudzha"
+    }
+   },
+   "Kazan": {
+    "culture": "hi russ",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kazan",
+     "1000": "Kazan",
+     "1200": "Muscovy"
+    }
+   },
+   "Kent": {
+    "culture": "hi brit",
+    "extra_units": [
+     "hobilar",
+     "longbowman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Wessex",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Kiev": {
+    "culture": "hi russ",
+    "extra_units": [],
+    "row_tag": "C",
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Ukraine",
+     "1200": "Lithuania"
+    }
+   },
+   "Kilikia": {
+    "culture": "lo turk",
+    "extra_units": [],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Armenia",
+     "1200": "Karaman"
+    }
+   },
+   "Krakow": {
+    "culture": "hi ce",
+    "extra_units": [
+     "horse archer"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Poland",
+     "1000": "Poland",
+     "1200": "Poland"
+    }
+   },
+   "Kuban": {
+    "culture": "caucasian",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Khazars",
+     "1000": "Georgia",
+     "1200": "Georgia"
+    }
+   },
+   "Kurdistan": {
+    "culture": "lo turk",
+    "extra_units": [
+     "horse archer"
+    ],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Armenia",
+     "1000": "Seljuks",
+     "1200": "Seljuks"
+    }
+   },
+   "Kurland": {
+    "culture": "hi baltic",
+    "extra_units": [
+     "crossbowman",
+     "teutonic champion"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lithuania",
+     "1000": "Teuton Order",
+     "1200": "Teuton Order"
+    }
+   },
+   "Languedoc": {
+    "culture": "low french",
+    "extra_units": [
+     "heavy archer",
+     "heavy swordman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "France",
+     "1000": "France",
+     "1200": "France"
+    }
+   },
+   "Lebanon": {
+    "culture": "low arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Damask",
+     "1200": "Mameluks"
+    }
+   },
+   "Leinster": {
+    "culture": "irish",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Leinster",
+     "1000": "Ireland",
+     "1200": "Leinster"
+    }
+   },
+   "Leon": {
+    "culture": "hi spain",
+    "extra_units": [
+     "crossbowman",
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Leon",
+     "1000": "Leon",
+     "1200": "Castilia"
+    }
+   },
+   "Lisbon": {
+    "culture": "hi spain",
+    "extra_units": [
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Portugal",
+     "1200": "Portugal"
+    }
+   },
+   "Livonia": {
+    "culture": "lo baltic",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lithuania",
+     "1000": "Teuton Order",
+     "1200": "Teuton Order"
+    }
+   },
+   "Lombardy": {
+    "culture": "low italy",
+    "extra_units": [
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Italy",
+     "1200": "Lombardy"
+    }
+   },
+   "Lorraine": {
+    "culture": "low french",
+    "extra_units": [
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lotharingia",
+     "1000": "Germany",
+     "1200": "France"
+    }
+   },
+   "Lugansk": {
+    "culture": "poor steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Khazars",
+     "1000": "Golden Horde",
+     "1200": "Golden Horde"
+    }
+   },
+   "Lviv": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Ukraine",
+     "1200": "Lithuania"
+    }
+   },
+   "Macedonia": {
+    "culture": "hi south slav",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bulgaria",
+     "1000": "Bulgaria",
+     "1200": "Serbia"
+    }
+   },
+   "Marakesh": {
+    "culture": "low arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zenata",
+     "1000": "Almohads",
+     "1200": "Morocco"
+    }
+   },
+   "Mazovia": {
+    "culture": "lo ce",
+    "extra_units": [
+     "man at arms",
+     "horse archer"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Poland",
+     "1000": "Poland",
+     "1200": "Poland"
+    }
+   },
+   "Mercia": {
+    "culture": "low brit",
+    "extra_units": [
+     "hobilar",
+     "longbowman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cork",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Moesia": {
+    "culture": "hi south slav",
+    "extra_units": [
+     "steppe cavalry",
+     "cataphract"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bulgaria",
+     "1000": "Bulgaria",
+     "1200": "Turnovo"
+    }
+   },
+   "Moldavia": {
+    "culture": "hi south slav",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Pechenegs",
+     "1000": "Cumans",
+     "1200": "Moldavia"
+    }
+   },
+   "Moravia": {
+    "culture": "lo ce",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bohemia",
+     "1000": "Bohemia",
+     "1200": "Bohemia"
+    }
+   },
+   "Munster": {
+    "culture": "irish",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Munster",
+     "1000": "Ireland",
+     "1200": "Munster"
+    }
+   },
+   "Muscovy": {
+    "culture": "hi russ",
+    "extra_units": [
+     "boyar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Muscovy",
+     "1000": "Muscovy",
+     "1200": "Muscovy"
+    }
+   },
+   "Napoli": {
+    "culture": "hi italy",
+    "extra_units": [],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Naples",
+     "1200": "Naples"
+    }
+   },
+   "Nassau": {
+    "culture": "hi german",
+    "extra_units": [
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "The Palatinat"
+    }
+   },
+   "Navarra": {
+    "culture": "hi spain",
+    "extra_units": [
+     "crossbowman",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Pamplona",
+     "1000": "Navarra",
+     "1200": "Navarra"
+    }
+   },
+   "Nicaea": {
+    "culture": "hi byz",
+    "extra_units": [
+     "varangian",
+     "cataphract"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Nicaea",
+     "1200": "Byzantia"
+    }
+   },
+   "Normandy": {
+    "culture": "low french",
+    "extra_units": [
+     "feudal knight",
+     "norman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Normandy",
+     "1000": "England",
+     "1200": "France"
+    }
+   },
+   "Norrland": {
+    "culture": "low nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Sweden",
+     "1200": "Sweden"
+    }
+   },
+   "Novgorod": {
+    "culture": "hi russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Novgorod",
+     "1000": "Novgorod",
+     "1200": "Novgorod"
+    }
+   },
+   "Nyland": {
+    "culture": "low nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Novgorod",
+     "1000": "Novgorod",
+     "1200": "Novgorod"
+    }
+   },
+   "Olonets": {
+    "culture": "low russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Suzdal",
+     "1000": "Novgorod",
+     "1200": "Novgorod"
+    }
+   },
+   "Oran": {
+    "culture": "mid arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zenata",
+     "1000": "Almohads",
+     "1200": "Algeires"
+    }
+   },
+   "Orlean": {
+    "culture": "hi french",
+    "extra_units": [
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "France",
+     "1000": "France",
+     "1200": "France"
+    }
+   },
+   "Oslo": {
+    "culture": "hi nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Norway",
+     "1200": "Norway"
+    }
+   },
+   "Palestina": {
+    "culture": "low arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Jerusalem",
+     "1200": "Mameluks"
+    }
+   },
+   "Panonia": {
+    "culture": "hi ce",
+    "extra_units": [
+     "horse archer"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Perjaslavl": {
+    "culture": "mid russ",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Golden Horde",
+     "1200": "Golden Horde"
+    }
+   },
+   "Pfalz": {
+    "culture": "hi german",
+    "extra_units": [
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lotharingia",
+     "1000": "Germany",
+     "1200": "The Palatinat"
+    }
+   },
+   "Podole": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Ukraine",
+     "1200": "Poland"
+    }
+   },
+   "Polotsk": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Muscovy",
+     "1000": "Muscovy",
+     "1200": "Muscovy"
+    }
+   },
+   "Pomerania": {
+    "culture": "hi ce",
+    "extra_units": [
+     "feudal knight",
+     "teutonic champion"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Pomerania",
+     "1200": "Teuton Order"
+    }
+   },
+   "Provence": {
+    "culture": "low french",
+    "extra_units": [
+     "crossbowman",
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Burgundy",
+     "1000": "France",
+     "1200": "Provance"
+    }
+   },
+   "Prussia": {
+    "culture": "hi ce",
+    "extra_units": [
+     "crossbowman",
+     "teutonic champion"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Teuton Order",
+     "1200": "Teuton Order"
+    }
+   },
+   "Raska": {
+    "culture": "hi south slav",
+    "extra_units": [
+     "pronoi"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Bulgaria",
+     "1000": "Serbia",
+     "1200": "Serbia"
+    }
+   },
+   "Rome": {
+    "culture": "",
+    "extra_units": [
+     "militia",
+     "swordsman",
+     "archer",
+     "crossbowman",
+     "spearman",
+     "halberdier",
+     "feudal knight",
+     "heavy crossbow"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Papacy",
+     "1000": "Papacy",
+     "1200": "Papacy"
+    }
+   },
+   "Rum": {
+    "culture": "hi turk",
+    "extra_units": [
+     "saracen"
+    ],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Seljuks",
+     "1200": "Seljuks"
+    }
+   },
+   "Ryazan": {
+    "culture": "hi russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Muscovy",
+     "1000": "Ryazan",
+     "1200": "Muscovy"
+    }
+   },
+   "Salzburg": {
+    "culture": "low german",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Austria"
+    }
+   },
+   "Samogita": {
+    "culture": "hi baltic",
+    "extra_units": [
+     "horse archer",
+     "boyar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lithuania",
+     "1000": "Lithuania",
+     "1200": "Lithuania"
+    }
+   },
+   "Saragosa": {
+    "culture": "low spain",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Pamplona",
+     "1000": "Castilia",
+     "1200": "Aragon"
+    }
+   },
+   "Saratov": {
+    "culture": "mid russ",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Khazars",
+     "1000": "Golden Horde",
+     "1200": "Golden Horde"
+    }
+   },
+   "Sardenia": {
+    "culture": "low italy",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Italy",
+     "1200": "Aragon"
+    }
+   },
+   "Savoy": {
+    "culture": "low italy",
+    "extra_units": [
+     "feudal knight",
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Italy",
+     "1200": "Savoy"
+    }
+   },
+   "Saxony": {
+    "culture": "hi german",
+    "extra_units": [
+     "heavy swordsman",
+     "axeman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Germany"
+    }
+   },
+   "Sicily": {
+    "culture": "hi italy",
+    "extra_units": [
+     "axeman",
+     "norman"
+    ],
+    "row_tag": "B",
+    "owner_by_period": {
+     "800": "Sicily",
+     "1000": "Sicily",
+     "1200": "Aragon"
+    }
+   },
+   "Sinai": {
+    "culture": "mid arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Fatimids",
+     "1000": "Fatimids",
+     "1200": "Mameluks"
+    }
+   },
+   "Sinope": {
+    "culture": "hi turk",
+    "extra_units": [],
+    "row_tag": "BC",
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Trebizond",
+     "1200": "Ottomans"
+    }
+   },
+   "Skaane": {
+    "culture": "low nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Danemark",
+     "1200": "Sweden"
+    }
+   },
+   "Smolensk": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Muscovy",
+     "1200": "Lithuania"
+    }
+   },
+   "Solun": {
+    "culture": "hi byz",
+    "extra_units": [
+     "cataphract"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Saloniki",
+     "1200": "Byzantia"
+    }
+   },
+   "Strathclyde": {
+    "culture": "hi scot",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lothian",
+     "1000": "Scotland",
+     "1200": "Scotland"
+    }
+   },
+   "Svealand": {
+    "culture": "low nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Sweden",
+     "1200": "Sweden"
+    }
+   },
+   "Sylezia": {
+    "culture": "hi ce",
+    "extra_units": [
+     "teutonic champion"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Poland",
+     "1000": "Poland",
+     "1200": "Poland"
+    }
+   },
+   "Syria": {
+    "culture": "hi arab",
+    "extra_units": [
+     "ghulam cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Abassids",
+     "1000": "Bagdad",
+     "1200": "Ilkhanids"
+    }
+   },
+   "Tago": {
+    "culture": "low spain",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Portugal",
+     "1200": "Portugal"
+    }
+   },
+   "Tambov": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kazan",
+     "1000": "Ryazan",
+     "1200": "Muscovy"
+    }
+   },
+   "Tangiers": {
+    "culture": "hi arab",
+    "extra_units": [
+     "desert cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Almohads",
+     "1200": "Morocco"
+    }
+   },
+   "Thrace": {
+    "culture": "hi byz",
+    "extra_units": [
+     "varangian",
+     "cataphract"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Latins",
+     "1200": "Byzantia"
+    }
+   },
+   "Toledo": {
+    "culture": "hi spain",
+    "extra_units": [
+     "feudal knight",
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Castilia",
+     "1200": "Castilia"
+    }
+   },
+   "Transylvania": {
+    "culture": "lo ce",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Hungary",
+     "1000": "Hungary",
+     "1200": "Hungary"
+    }
+   },
+   "Trebizond": {
+    "culture": "hi byz",
+    "extra_units": [
+     "heavy archer"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Byzantia",
+     "1000": "Trebizond",
+     "1200": "Trebizond"
+    }
+   },
+   "Tripoli": {
+    "culture": "mid arab",
+    "extra_units": [
+     "mameluk"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zirid",
+     "1000": "Tunisia",
+     "1200": "Tunisia"
+    }
+   },
+   "Trondelag": {
+    "culture": "low nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Norway",
+     "1000": "Norway",
+     "1200": "Norway"
+    }
+   },
+   "Tunisia": {
+    "culture": "mid arab",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zirid",
+     "1000": "Tunisia",
+     "1200": "Tunisia"
+    }
+   },
+   "Turov": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Poland",
+     "1200": "Lithuania"
+    }
+   },
+   "Tuscany": {
+    "culture": "hi italy",
+    "extra_units": [
+     "heavy crossbow"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Italy",
+     "1200": "Tuscany"
+    }
+   },
+   "Tver": {
+    "culture": "hi russ",
+    "extra_units": [
+     "boyar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Suzdal",
+     "1000": "Muscovy",
+     "1200": "Novgorod"
+    }
+   },
+   "Tyrolia": {
+    "culture": "low german",
+    "extra_units": [
+     "halberdier"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Austria"
+    }
+   },
+   "Ufa": {
+    "culture": "low russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kazan",
+     "1000": "Ryazan",
+     "1200": "Muscovy"
+    }
+   },
+   "Ulster": {
+    "culture": "irish",
+    "extra_units": [
+     "longbowman"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Ulster",
+     "1000": "England",
+     "1200": "Ulster"
+    }
+   },
+   "Valencia": {
+    "culture": "hi spain",
+    "extra_units": [
+     "templar"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cordoba",
+     "1000": "Almohads",
+     "1200": "Aragon"
+    }
+   },
+   "Venice": {
+    "culture": "hi italy",
+    "extra_units": [
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Italy",
+     "1000": "Venice",
+     "1200": "Venetia"
+    }
+   },
+   "Vilnus": {
+    "culture": "hi baltic",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Lithuania",
+     "1000": "Lithuania",
+     "1200": "Lithuania"
+    }
+   },
+   "Vladimir": {
+    "culture": "mid russ",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Suzdal",
+     "1000": "Muscovy",
+     "1200": "Muscovy"
+    }
+   },
+   "Volgograd": {
+    "culture": "poor steppe",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Khazars",
+     "1000": "Golden Horde",
+     "1200": "Golden Horde"
+    }
+   },
+   "Volhynia": {
+    "culture": "lo ce",
+    "extra_units": [
+     "horse archer"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Poland",
+     "1000": "Poland",
+     "1200": "Poland"
+    }
+   },
+   "Voronezh": {
+    "culture": "low russ",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Kiev",
+     "1000": "Muscovy",
+     "1200": "Golden Horde"
+    }
+   },
+   "West Sahara": {
+    "culture": "berber",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Berbers",
+     "1000": "Berbers",
+     "1200": "Algeires"
+    }
+   },
+   "Wurtemberg": {
+    "culture": "low german",
+    "extra_units": [
+     "man at arms"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Germany",
+     "1000": "Germany",
+     "1200": "Germany"
+    }
+   },
+   "Yedisan": {
+    "culture": "poor steppe",
+    "extra_units": [
+     "steppe cavalry"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Pechenegs",
+     "1000": "Cumans",
+     "1200": "Golden Horde"
+    }
+   },
+   "York": {
+    "culture": "hi brit",
+    "extra_units": [
+     "hobilar",
+     "longbowman",
+     "feudal knight"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Cork",
+     "1000": "England",
+     "1200": "England"
+    }
+   },
+   "Zealand": {
+    "culture": "hi nord",
+    "extra_units": [],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Danemark",
+     "1000": "Danemark",
+     "1200": "Danemark"
+    }
+   },
+   "Zeta": {
+    "culture": "low south slav",
+    "extra_units": [
+     "pronoi"
+    ],
+    "row_tag": null,
+    "owner_by_period": {
+     "800": "Zeta",
+     "1000": "Serbia",
+     "1200": "Serbia"
+    }
+   }
+  }
+ }
+}

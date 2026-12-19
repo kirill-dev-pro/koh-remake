@@ -1,0 +1,67 @@
+[window]
+class = CMessageDlg
+font = toolbar
+style = WL_TRANSPARENT
+wndrectwh = -1,-1,613,430
+backimage = Images/Screens/PlayWnd/advantagescomplete/back.rle
+backimage2 = Images/Screens/PlayWnd/Dipl/peace resolution/sheet.rle
+dragrect = 0,0,-1,30
+
+[dlg_title]
+  class = CBButton
+  wndrectwh = 0,1,613,40
+
+  textcolor = 0,0,0,255
+
+  font = old_eng_14
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+  shadowoffset = 1,1
+  shadowcolor = 180,180,180,80
+  shadowoffset = 1,1
+  id = 4
+  text = advantagescomplete;title
+[/dlg_title]
+
+[text]
+  class = CBButton
+  wndrectwh = 0,88,613,100
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_CENTERALIGN|BL_MULTILINE|WL_NOMOUSETARGET
+  ;BL_DRAWSHADOW
+  font = old_eng_16
+  textoffset = -1,-1
+  textcolor = 230,200,150,255
+  shadowcolor = 180,180,180,80
+  shadowoffset = 1,1
+	
+  text = advantagescomplete;text
+  id = 9001
+[/text]
+
+
+;decline
+[decline]
+  class = CBButton
+  wndrectwh = 416,360,183,31
+  stateorder = NRSD
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 81
+  font = mon_cor_14b
+  text = advantagescomplete;decline
+  textoffset = -2,-1
+[/decline]
+
+
+;accept
+[accept]
+  class = CBButton
+  wndrectwh = 416,385,183,31
+  stateorder = NRSD
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 80
+  font = mon_cor_14b
+  text = advantagescomplete;accept
+  textoffset = -2,-1
+[/accept]
+
+
+[/window]

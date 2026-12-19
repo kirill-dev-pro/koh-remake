@@ -1,0 +1,256 @@
+[window]
+class = CBuildingsHolder
+wndrectwh = 0,51,250,588
+style = 16
+font = toolbar
+backimage = Images/Screens/PlayWnd/economy/ui/buildings/back.rle
+titlefont = knights_title        
+
+Blddx = -10
+Blddy = 4
+Bldrows = 6
+Bldcols = 3
+;Bldrows = 1
+;Bldcols = 1
+
+
+Assdx = 11
+Assdy = 0
+Assrows = 1
+Asscols = 3
+
+upgrade_btn = Images/Screens/PlayWnd/economy/ui/buildings/upg.rle
+demolish_btn = Images/Screens/PlayWnd/economy/ui/buildings/x.rle
+btnhighlight = Images/Screens/PlayWnd/economy/ui/eui/sel_frame.rle
+
+lastchildid = 70
+
+[title]
+  class = CBButton
+  wndrectwh = 0,12,250,30
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+  font = happy_1
+  textoffset = -1,-1
+  textcolor = 0,0,0,255
+  shadowcolor = 180,180,180,80
+  shadowoffset = 1,1
+  id = 9000
+[/title]
+
+[building]
+  class = CRealmIconsImgHolder
+  wndrectwh = 11,147,80,47
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 11000
+  slots = 10
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;back
+  [child_0]
+    class = CHighLightButton
+    wndrectwh = 9,0,66,42
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    font = happy_2
+    id = 10000
+  [/child_0]
+
+  ;percentage button
+  [percentage]
+    class = CBButton
+    wndrectwh = 9,24,66,18
+    style = WL_TRANSPARENT|WL_NOMOUSETARGET|BL_NOAUTOBACK|BL_DRAWSHADOW
+    textoffset = -1,-1
+    font = adv_13b
+    shadowoffset = 1,1
+    shadowcolor = 0, 0, 0, 255
+    id = 10001
+  [/percentage]
+
+
+  ;todo: add more buttons here!
+
+  ;upgrade button
+  [upgrade]
+    class = CRelyBButton
+    wndrectwh = 6,25,19,19
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = happy_2
+    id = 10008
+  [/upgrade]
+
+  ;demolish button
+  [demolish]
+    class = CRelyBButton
+    wndrectwh = 58,25,19,19
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = happy_2
+    id = 10009
+  [/demolish]
+
+[/building]
+
+
+;Assets
+[asset]
+  class = CRealmIconsImgHolder
+  wndrectwh = 25,60,58,58
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 13000
+  slots = 2
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;Building icon
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,58,58
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    font = happy_2
+    id = 10000
+  [/child_0]
+
+[/asset]
+
+[progress]
+  class = CProgressBar
+  wndrectwh = 4,516,254,55
+  style = WL_TRANSPARENT
+  drawpos = 43,15
+  id = 12000
+[/progress]
+
+
+;Progress icons (icon of building, texts, icons, etc)
+
+[progress_icons]
+  class = CRealmIconsImgHolder
+  wndrectwh = 0,466,250,112
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 14000
+  slots = 7
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;building
+  [child_0]
+    class = CBButton
+    wndrectwh = 78,5,89,56
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+    font = happy_2
+    id = 10000
+    helpid = happinesswnd_progress_building_icon
+  [/child_0]
+
+  ;building text
+  [building_txt]
+    class = CBButton
+    wndrectwh = 0,90,90,18
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_DISABLED
+    textoffset = -2,-1
+    textcolor = 220,250,85,255
+    textdisabled = 220,250,85,255
+    shadowcolor = 0,0,0,255
+    shadowoffset = 1,1
+    font = dipl_title
+    id = 10001
+    helpid = happinesswnd_progress_building_text
+  [/building_txt]
+
+  ;building name
+  [building_name]
+    class = CBButton
+    wndrectwh = 94,90,140,19
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_DISABLED
+    textdisabled = 255,255,255,255
+    textoffset = 0,-1
+    font = rebels
+    shadowcolor = 0,0,0,255
+    shadowoffset = 1,1
+    id = 10002
+    helpid = happinesswnd_progress_building_text
+  [/building_name]
+
+  ;surfs text (+8)
+  [surfs_txt]
+    class = CBButton
+    wndrectwh = 8,44,25,18
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_DISABLED
+    textoffset = -2,-1
+    font = mon_cor_10
+    shadowoffset = 1,1
+    shadowcolor = 0, 0, 0, 255
+    textdisabled = 255,255,255,255
+    id = 10003
+    helpid = worldviewbottom_ri_surfs
+  [/surfs_txt]
+
+  ;surfs icon
+  [surfs_icon]
+    class = CBButton
+    wndrectwh = 35,43,24,18
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_DISABLED
+    textoffset = 0,-1
+    textdisabled = 255,255,255,255
+    font = happy_2
+    id = 10004
+    helpid = worldviewbottom_ri_surfs
+  [/surfs_icon]
+
+  ;surfs text 2 (24/120)
+  [surfs_txt2]
+    class = CBButton
+    wndrectwh = 150,44,70,18
+    style = WL_TRANSPARENT|BL_DRAWSHADOW|BL_NOAUTOBACK
+    textoffset = -2,-1
+    font = mon_cor_10
+    textdisabled = 255,255,255,255
+    id = 10005
+    shadowoffset = 1,1
+    shadowcolor = 0, 0, 0, 255
+    helpid = happinesswnd_progress_building_serfs
+  [/surfs_txt2]
+
+  ;surfs icon 2 
+  [surfs_icon2]
+    class = CBButton
+    wndrectwh = 220,43,24,18
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textdisabled = 255,255,255,255
+    textoffset = 0,-1
+    shadowoffset = 1,1
+    shadowcolor = 0, 0, 0, 255
+    font = happy_2
+    id = 10006
+    helpid = happinesswnd_progress_building_serfs
+  [/surfs_icon2]
+
+[/progress_icons]
+
+;cancel
+[cancel]
+  class = CBButton
+  wndrectwh = 7,528,43,31
+  stateorder = NRSD
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  id = 15000
+  image = Images/Screens/PlayWnd/economy/ui/buildings/cancel.rle
+  imagesize = 2,1
+[/cancel]
+
+
+;buy
+[buy]
+  class = CBButton
+  wndrectwh = 201,528,43,31
+  stateorder = NRSD
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  id = 16000
+  image = Images/Screens/PlayWnd/economy/ui/buildings/buy.rle
+  imagesize = 2,1
+[/buy]
+
+
+[/window]

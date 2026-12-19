@@ -1,0 +1,1080 @@
+[window]
+class = CKingdomInfoDlg
+wndrectwh = 212,82,594,504
+style = WL_TRANSPARENT
+backimage = Images/Screens/PlayWnd/KingdomInfo/back.rle
+
+[tab_piety]
+class = CBButton
+wndrectwh = 5,32,194,46
+style = WL_TRANSPARENT
+imagesize = 3,2
+image = Images\Screens\PlayWnd\KingdomInfo\but_religion.bmp
+stateorder = NRS
+id = 100
+[/tab_piety]
+
+[tab_books]
+class = CBButton
+wndrectwh = 197,32,194,46
+style = WL_TRANSPARENT
+imagesize = 3,2
+image = Images\Screens\PlayWnd\KingdomInfo\but_books.bmp
+stateorder = NRS
+id = 101
+[/tab_books]
+
+[tab_taxes]
+class = CBButton
+wndrectwh = 393,32,194,46
+style = WL_TRANSPARENT
+imagesize = 3,2
+image = Images\Screens\PlayWnd\KingdomInfo\but_gold.bmp
+stateorder = NRS
+id = 102
+[/tab_taxes]
+
+;//////////////////////////////////////////////////////////////////////////////
+; PIETY WND
+;//////////////////////////////////////////////////////////////////////////////
+[piety_wnd]
+class = CPietyHolder
+wndrectwh = 5,78,582,407
+style = WL_TRANSPARENT|WL_NOMOUSETARGET|WL_HIDDEN
+backimage = Images/Screens/PlayWnd/Piety/back.bmp
+titlefont = knights_title        
+id = 1000
+
+Pietydx = 0
+Pietydy = -3
+Pietyrows = 6
+Pietycols = 1
+
+npaganback = Images/Screens/PlayWnd/Piety/back.bmp
+paganback = Images/Screens/PlayWnd/Piety/backpagan.bmp
+
+;rects (3 religions)
+rect1 = 35,168,58,58
+rect2 = 88,168,58,58
+rect3 = 141,168,58,58
+
+;rects (3 religions - non pagan)
+rect4 = 35,333,58,58
+rect5 = 88,333,58,58
+rect6 = 141,333,58,58
+
+;rect (special button)
+rect7 = 36,123,180,153
+
+
+[title]
+  class = CBButton
+  wndrectwh = 250,26,300,36
+  textcolor = 0,0,0,255                                       
+  font = dipl_state
+  textoffset = -1,-1
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+  id = 8
+[/title]
+
+[action_1]
+  class = CBButton
+  wndrectwh = 83,46,83,100
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  id = 100
+  imagesize = 4,2
+[/action_1]
+
+[action_2]
+  class = CBButton
+  wndrectwh = 83,156,83,100
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  id = 101
+  imagesize = 4,2
+[/action_2]
+
+[action_3]
+  class = CBButton
+  wndrectwh = 83,266,83,100
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  id = 102
+  imagesize = 4,2
+[/action_3]
+
+
+[action_4]
+  class = CBButton
+  wndrectwh = 83,266,83,100
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  id = 103
+  imagesize = 4,1
+[/action_4]
+
+
+[income]
+  class = CPietyImgHolder
+  wndrectwh = 262,77,290,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9000
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,290,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 162,1,63,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 240,-1,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/income]
+
+;First Income
+[first_income]
+  class = CPietyImgHolder
+  wndrectwh = 270,117,295,27
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 10000
+  smallicon = 1
+  slots = 7
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh =0,0,295,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 196,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh =232,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+  ;In case of religion
+  ;religion icon
+  [child_3]
+    class = CBButton
+    wndrectwh =0,0,21,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10003
+    imagesize = 2,1
+  [/child_3]
+
+  ;religion text
+  [child_4]
+    class = CBButton
+    wndrectwh =21,0,255,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10004
+    ;samall icon
+  [/child_4]
+
+  ;quantity
+  [child_5]
+    class = CBButton
+    wndrectwh = 196,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10005
+  [/child_5]
+
+  ;icon
+  [child_6]
+    class = CBButton
+    wndrectwh =232,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10006
+    imagesize = 2,1
+  [/child_6]
+
+[/first_income]
+
+
+;Total in treasury
+[totalintreasury]
+  class = CPietyImgHolder
+;  wndrectwh = 100,292,270,40
+  wndrectwh = 260,270,272,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9001
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,260,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = happy_1
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 166,1,60,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = happy_1
+    textcolor = 32,96,3,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 243,-1,29,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/totalintreasury]
+
+[special]
+  class = CBButton
+  wndrectwh = 260,297,210,20
+  textcolor = 61,46,25,255
+  textoffset = 0,-1
+  font = dipl_btns
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 55
+[/special]
+
+[special2]
+  class = CBButton
+  wndrectwh = 260,315,210,20
+  textcolor = 61,46,25,255
+  textoffset = 0,-1
+  font = dipl_btns
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 56
+[/special2]
+
+[special3]
+  class = CBButton
+  wndrectwh = 260,332,210,20
+  textcolor = 61,46,25,255
+  textoffset = 0,-1
+  font = dipl_btns
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 57
+[/special3]
+[/piety_wnd]
+
+;//////////////////////////////////////////////////////////////////////////////
+; BOOKS WND
+;//////////////////////////////////////////////////////////////////////////////
+[books_wnd]
+class = CBooksHolder
+wndrectwh = 5,78,582,407
+style = WL_TRANSPARENT|WL_NOMOUSETARGET|WL_HIDDEN
+backimage = Images/Screens/PlayWnd/Books/back.bmp
+titlefont = knights_title        
+id = 1001
+
+Booksdx = 0
+Booksdy = -3
+Booksrows = 5
+Bookscols = 1
+
+[title]
+  class = CBButton
+  wndrectwh = 250,26,300,36
+  textcolor = 0,0,0,255                                       
+  font = dipl_state
+  textoffset = -1,-1
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+  id = 8
+[/title]
+
+[income]
+  class = CBooksImgHolder
+  wndrectwh = 262,87,290,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9000
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,290,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 162,1,63,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 240,-1,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/income]
+
+[first_income]
+  class = CBooksImgHolder
+  wndrectwh = 270,127,295,25
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 10000
+  smallicon = 1
+  slots = 7
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh =0,0,295,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 196,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh =232,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+  ;In case of religion
+  ;religion icon
+  [child_3]
+    class = CBButton
+    wndrectwh =0,0,21,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10003
+    imagesize = 2,1
+  [/child_3]
+
+  ;religion text
+  [child_4]
+    class = CBButton
+    wndrectwh =21,0,255,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10004
+    ;samall icon
+  [/child_4]
+
+  ;quantity
+  [child_5]
+    class = CBButton
+    wndrectwh = 196,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10005
+  [/child_5]
+
+  ;icon
+  [child_6]
+    class = CBButton
+    wndrectwh =232,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10006
+    imagesize = 2,1
+  [/child_6]
+
+[/first_income]
+
+
+;Total in treasury
+[totalintreasury]
+  class = CBooksImgHolder
+  wndrectwh = 260,280,272,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9001
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,260,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = happy_1
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 166,1,60,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = happy_1
+    textcolor = 32,96,3,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 243,-1,29,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/totalintreasury]
+[/books_wnd]
+
+;//////////////////////////////////////////////////////////////////////////////
+; TAXES WND
+;//////////////////////////////////////////////////////////////////////////////
+[taxes_wnd]
+class = CTaxesHolder
+wndrectwh = 0,80,603,426
+style = WL_TRANSPARENT|WL_NOMOUSETARGET|WL_HIDDEN
+;backimage = Images/Screens/PlayWnd/Taxes/back.rle
+titlefont = knights_title        
+id = 1002
+
+Taxdx = 0
+Taxdy = -5
+Taxrows = 8
+Taxcols = 1
+
+[title]
+  class = CBButton
+  wndrectwh = 0,20,603,36
+  textcolor = 0,0,0,255                                       
+  font = dipl_state
+  textoffset = -1,-1
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+  id = 8
+[/child_3]
+
+[notaxes]
+  class = CImgButton
+  wndrectwh = 43,310,53,56
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  imagesize = 3,2
+  image = Images/Screens/PlayWnd/Taxes/tax_notax.rle
+  id = 10
+[/notaxes]
+
+[nortaxes]
+  class = CImgButton
+  wndrectwh = 121,319,48,52
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  imagesize = 3,2
+  image = Images/Screens/PlayWnd/Taxes/tax_normal.rle
+  id = 11
+[/nortaxes]
+
+[tyrtaxes]
+  class = CImgButton
+  wndrectwh = 197,314,74,68
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  imagesize = 3,2
+  image = Images/Screens/PlayWnd/Taxes/tax_double.rle
+  id = 12
+[/tyrtaxes]
+
+[wartaxes]
+  class = CImgButton
+  wndrectwh = 341,299,173,78
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+  imagesize = 4,1
+  image = Images/Screens/PlayWnd/Taxes/tax_wartax.rle
+  stateorder = NRSD
+  id = 13
+[/wartaxes]
+
+[progress]
+class = CProgressBar
+wndrectwh = 337,372,183,13
+style = WL_TRANSPARENT|WL_HIDDEN
+backimage = Images/Screens/PlayWnd/Taxes/pbar_back.rle
+fullimage = Images/Screens/PlayWnd/Taxes/pbar_full.bmp
+emptyimage = Images/Screens/PlayWnd/Taxes/pbar_empty.bmp
+drawpos = 4,4
+id = 20
+[/progress]
+
+;Total Income
+[total_income]
+  class = CTaxesImgHolder
+  wndrectwh = 318,246,230,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9000
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,250,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = happy_1
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 124,1,63,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = happy_1
+    textcolor = 92,15,15,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 200,-1,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/total_income]
+
+
+;income
+[income]
+  class = CTaxesImgHolder
+  wndrectwh = 45,54,230,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9001
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,250,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 124,1,63,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 200,-1,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/income]
+
+;First Income
+[first_income]
+  class = CTaxesImgHolder
+  wndrectwh = 53,81,220,25
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 10000
+  smallicon = 1
+  slots = 7
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh =0,0,255,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 150,0,35,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh =192,0,25,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+  ;In case of religion
+  ;religion icon
+  [child_3]
+    class = CBButton
+    wndrectwh =0,0,21,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10003
+    imagesize = 2,1
+  [/child_3]
+
+  ;religion text
+  [child_4]
+    class = CBButton
+    wndrectwh =21,0,255,25
+    style = WL_TRANSPARENT|WL_NOMOUSETARGET|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10004
+    ;samall icon
+  [/child_4]
+
+  ;quantity
+  [child_5]
+    class = CBButton
+    wndrectwh = 150,0,35,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10005
+  [/child_5]
+
+  ;icon
+  [child_6]
+    class = CBButton
+    wndrectwh =192,0,29,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10006
+    imagesize = 2,1
+  [/child_6]
+
+[/first_income]
+
+
+;Expence 
+[expenses]
+  class = CTaxesImgHolder
+  wndrectwh = 318,54,230,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9002
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,250,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 124,1,63,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 200,-1,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/total_expenses]
+
+;First Expense
+[first_expense]
+  class = CTaxesImgHolder
+  wndrectwh = 325,81,220,25
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 12000
+  smallicon = 1
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh =0,0,255,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = tax_13
+    textcolor = 61,46,25,255
+    texthigh = 61,46,25,255
+    textpushed = 61,46,25,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 150,0,40,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -1,-1
+    font = tax_13
+    ;textcolor = 0,0,0,255
+    ;textcolor = 32,96,3,255
+    textcolor = 61,46,25,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh =192,0,25,25
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = tax_13
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/first_expense]
+
+
+;Parichka
+[child_57]
+  class = CImgButton
+  ;wndrectwh = 393,450,41,36
+  ;wndrectwh = 272,443,41,36
+  wndrectwh = 15,252,41,36
+  id = 60000
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  imagesize = 1,1
+  image = Images/Screens/PlayWnd/taxes/gold.rle
+[/child_57]
+
+
+;Total in treasury
+[totalintreasury]
+  class = CTaxesImgHolder
+;  wndrectwh = 438,292,270,40
+;  wndrectwh = 443,452,220,40
+;  wndrectwh = 443,452,220,40
+  wndrectwh = 44,252,220,40
+  style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+  id = 9003
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,220,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = happy_1
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 129,1,60,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = happy_1
+    textcolor = 32,96,3,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 195,-1,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/totalintreasury]
+
+
+;war taxes
+[collectwartaxes]
+  class = CTaxesImgHolder
+  ;wndrectwh = 318,283,250,33
+  wndrectwh = 318,275,250,33
+  style = WL_TRANSPARENT|BL_NOAUTOBACK
+  id = 9004
+  smallicon = 0
+  slots = 4
+  slot_minofs = 2
+  slot_maxofs = 6
+
+  ;text
+  [child_0]
+    class = CBButton
+    wndrectwh = 0,0,250,33
+    style = WL_TRANSPARENT|BL_NOAUTOBACK
+    textoffset = 0,-1
+    font = proposal
+    textcolor = 92,15,15,255
+    texthigh = 92,15,15,255
+    textpushed = 92,15,15,255
+
+    id = 10000
+    ;samall icon
+  [/child_0]
+
+  ;quantity
+  [child_1]
+    class = CBButton
+    wndrectwh = 124,1,63,30
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    textoffset = -2,-1
+    font = proposal
+    textcolor = 61,46,25,255
+    id = 10001
+  [/child_1]
+
+  ;icon
+  [child_2]
+    class = CBButton
+    wndrectwh = 200,6,27,28
+    style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+    font = proposal
+    textcolor = 92,15,15,255
+    id = 10002
+    imagesize = 2,1
+  [/child_2]
+
+[/collectwartaxes]
+[/taxes_wnd]
+
+[title]
+class = CBButton                                               
+wndrectwh = -1,6,350,30               
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,120
+shadowoffset = 1,1
+font = old_eng_14
+text = kingdominfodlg;title
+[/title]
+
+[close]
+class = CBButton
+wndrectwh = 556,473,29,29
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = images/screens/playwnd/castle interface/last/buy_army/close.rle
+imagesize = 3,1
+stateorder = NRSD
+id = 103
+[/close]
+
+[/window]

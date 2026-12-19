@@ -1,0 +1,180 @@
+[window]
+class = CHolderWnd
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+wndrectwh = 0,600,1024,200
+font = toolbar
+lastchildid = 100
+
+[back]
+class = CBButton
+wndrectwh = 0,109,789,59
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+imagesize = 1,1
+image = Images/Screens/PlayWnd/Main menu/back.rle
+[/back]
+
+[menu]
+class = CBButton
+wndrectwh = 5,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/menu.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;menu
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 1000
+[/menu]
+
+[help]
+class = CBButton
+wndrectwh = 95,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/help.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;help
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16005
+[/help]
+
+[dynasty]
+class = CBButton
+wndrectwh = 183,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/dynasty.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;dynasty
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16000
+[/dynasty]
+                                           
+[economy]
+class = CBButton
+wndrectwh = 273,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/economy.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;economy
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16001
+[/economy]
+
+;[empty]
+;class = CBButton
+;wndrectwh = 362,112,59,57
+;;style = WL_TRANSPARENT|WL_NOMOUSETARGET
+;stateorder = NRS
+;imagesize = 3,1
+;image = Images/Screens/PlayWnd/Main menu/empty button.rle
+;tt_font = knights_kingdom
+;tt_position = up
+;tt_animate = 0
+;tt_color = 239,207,146,255
+;tt_color_shad = 0,0,0,255
+;tt_shad_offset = 1,1
+;tt_text = main_game_toolbar;religion
+;tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+;id = 16002
+;[/empty]
+
+[advantages]
+class = CBButton
+wndrectwh = 451,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/advantages.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;advantages
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16003
+[/advantages]
+
+[realms]
+class = CBButton
+wndrectwh = 541,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/realms.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;realms
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16007
+[/realms]
+
+[ranking]
+class = CBButton
+wndrectwh = 630,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/ranking.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;ranking
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16004
+[/ranking]
+
+[polit_map]
+class = CBButton
+wndrectwh = 717,112,59,57
+style = WL_TRANSPARENT
+stateorder = NRS
+imagesize = 3,1
+image = Images/Screens/PlayWnd/Main menu/polit map.rle
+tt_font = knights_kingdom
+tt_position = up
+tt_animate = 0
+tt_color = 239,207,146,255
+tt_color_shad = 0,0,0,255
+tt_shad_offset = 1,1
+tt_text = main_game_toolbar;pol_map
+tt_back = Images/Screens/PlayWnd/Main menu/tooltip_back.rle
+id = 16006
+[/polit_map]
+
+
+[/window]
+

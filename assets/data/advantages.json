@@ -1,0 +1,359 @@
+{
+ "advantages": [
+  {
+   "id": "glorious conquest",
+   "name": "Великое завоевание",
+   "description": "Великое завоевание укрепит вашу военную мощь. Все ваши отряды будут драться отважнее, их боевой дух повысится (+3%).",
+   "requires": [
+    "leather",
+    "horses",
+    "silver",
+    "dyes",
+    "silk"
+   ],
+   "params": [
+    3
+   ],
+   "designer_comment": "army morale bonus",
+   "_source": "Defs/economy/advantages.in2 [glorious conquest]"
+  },
+  {
+   "id": "secret order",
+   "name": "Тайный орден",
+   "description": "Состоящие в тайном ордене шпионы проходят специальную подготовку. Шансы на успех проводимых вами тайных операций возрастут на 10%.",
+   "requires": [
+    "silver",
+    "parchment",
+    "ink",
+    "wine",
+    "clothes",
+    "gems"
+   ],
+   "params": [
+    10
+   ],
+   "designer_comment": "Espionage chances to success += %",
+   "_source": "Defs/economy/advantages.in2 [secret order]"
+  },
+  {
+   "id": "great cathedral",
+   "name": "Великолепный собор",
+   "description": "Великолепный собор укрепит веру в вашем государстве. Посетившие его прихожане будут приходить в священный трепет, и их благочестие удвоится против прежнего.",
+   "requires": [
+    "books",
+    "statues",
+    "silver",
+    "wax",
+    "dyes",
+    "amber",
+    "gems"
+   ],
+   "params": [
+    200
+   ],
+   "designer_comment": "Cathedral bonuses doubled (in %)",
+   "_source": "Defs/economy/advantages.in2 [great cathedral]"
+  },
+  {
+   "id": "silk route",
+   "name": "Шелковый путь",
+   "description": "Обнаружение знаменитого Шелкового пути даст вам доступ к прежде неведомым драгоценным товарам. Спрос на эти товары так высок, что доходы всех ваших купцов удвоятся.",
+   "requires": [
+    "horses",
+    "wool",
+    "hides",
+    "honey",
+    "wax",
+    "linen",
+    "silk",
+    "ivory"
+   ],
+   "params": [
+    200
+   ],
+   "designer_comment": "Trade profit doubled in %",
+   "_source": "Defs/economy/advantages.in2 [silk route]"
+  },
+  {
+   "id": "age of discoveries",
+   "name": "Эпоха открытий",
+   "description": "Вступление в эпоху великих географических открытий даст вам доступ к невиданным богатствам. Все ваши прибрежные деревушки будут получать больше золота(+5%).",
+   "requires": [
+    "meat",
+    "salt",
+    "tackling",
+    "linen",
+    "wax",
+    "clothes"
+   ],
+   "params": [
+    5
+   ],
+   "designer_comment": "Harbors +5 gold",
+   "_source": "Defs/economy/advantages.in2 [age of discoveries]"
+  },
+  {
+   "id": "age of enlightment",
+   "name": "Просвещение",
+   "description": "Эпоха просвещения привлечет в ваши университеты самых уважаемых ученых, врачей и философов. Книг в университетах будет создаваться вдвое больше обычного.",
+   "requires": [
+    "books",
+    "ink",
+    "parchment",
+    "ivory",
+    "silk"
+   ],
+   "params": [
+    200
+   ],
+   "designer_comment": "Universities bonus doubled (in %)",
+   "_source": "Defs/economy/advantages.in2 [age of enlightment]"
+  },
+  {
+   "id": "great fortress",
+   "name": "Крепость",
+   "description": "Постройка неприступной крепости позволит вашим подданным чувствовать себя более защищенными. Во время осады защита города будет надежнее на 30%.",
+   "requires": [
+    "columns",
+    "statues",
+    "silver",
+    "dyes",
+    "ebony",
+    "ivory"
+   ],
+   "params": [
+    130
+   ],
+   "designer_comment": "Siege times when defending +30%",
+   "_source": "Defs/economy/advantages.in2 [great fortress]"
+  },
+  {
+   "id": "crop rotation",
+   "name": "Севооборот",
+   "description": "Севооборот позволит вашим крестьянам использовать землю эффективнее. Ваши урожаи возрастут (+1%), а в городах появятся дополнительные площади для хранения продовольствия (+100%).",
+   "requires": [
+    "leather",
+    "wax",
+    "salt",
+    "horses"
+   ],
+   "params": [
+    1,
+    100
+   ],
+   "designer_comment": "+1 food all farms; +100 food storage",
+   "_source": "Defs/economy/advantages.in2 [crop rotation]"
+  },
+  {
+   "id": "urbanization",
+   "name": "Урбанизация",
+   "description": "Урбанизация привлечет в ваши города крепостных из других краев. +1 крепостной для городов 1-3 уровня, +2% для городов 4-6 уровня, +3% для городов 7-9 уровня и +4% для 10-12.",
+   "requires": [
+    "meat",
+    "clothes",
+    "wax",
+    "linen",
+    "salt",
+    "spices"
+   ],
+   "params": [
+    130
+   ],
+   "designer_comment": "+1, 2, 3, 4 max population for castles 0,4,8,12 | +30% max pop (in %)",
+   "_source": "Defs/economy/advantages.in2 [urbanization]"
+  },
+  {
+   "id": "spring festival",
+   "name": "Празднества",
+   "description": "Весенние празднества - приятная возможность отдохнуть от тяжелых трудовых будней. Повышают настроение населения в городах, где имеется таверна (+2%) или гостиница (+5%).",
+   "requires": [
+    "wine",
+    "honey",
+    "meat",
+    "silver",
+    "statues",
+    "sugar"
+   ],
+   "params": [
+    2,
+    5
+   ],
+   "designer_comment": "All Inns give +2 and hostels +5 happiness additionally",
+   "_source": "Defs/economy/advantages.in2 [spring festival]"
+  }
+ ],
+ "legacy_misc_advantages": [
+  {
+   "id": "Royal Nobility",
+   "req": [
+    "copper",
+    "glass",
+    "marble",
+    "silver"
+   ],
+   "index": 0,
+   "params": [
+    3
+   ],
+   "group": 0
+  },
+  {
+   "id": "Code Of Chivalry",
+   "req": [
+    "silk",
+    "tin",
+    "marble",
+    "silver"
+   ],
+   "index": 1,
+   "group": 0
+  },
+  {
+   "id": "Cornucopia",
+   "req": [
+    "silver",
+    "wax",
+    "tin",
+    "wine"
+   ],
+   "index": 2,
+   "params": [
+    1,
+    1
+   ],
+   "group": 0
+  },
+  {
+   "id": "Round Table",
+   "req": [
+    "sulphur",
+    "glass",
+    "salt",
+    "herbs"
+   ],
+   "index": 3,
+   "params": [
+    100
+   ],
+   "group": 1
+  },
+  {
+   "id": "Grand Cathedral",
+   "req": [
+    "sheep",
+    "hides",
+    "marble",
+    "parchment"
+   ],
+   "index": 4,
+   "params": [
+    1,
+    4,
+    50
+   ],
+   "group": 1
+  },
+  {
+   "id": "Secret Order",
+   "req": [
+    "sulphur",
+    "hides",
+    "salt",
+    "silver"
+   ],
+   "index": 5,
+   "params": [
+    25,
+    50
+   ],
+   "group": 1
+  },
+  {
+   "id": "Iron Fist",
+   "req": [
+    "sheep",
+    "honey",
+    "wax",
+    "herbs"
+   ],
+   "index": 6,
+   "params": [
+    75
+   ],
+   "group": 2
+  },
+  {
+   "id": "Great Mine",
+   "req": [
+    "honey",
+    "wine",
+    "tin",
+    "copper"
+   ],
+   "index": 7,
+   "params": [
+    1,
+    1
+   ],
+   "group": 2
+  },
+  {
+   "id": "Glorious Conquest",
+   "req": [
+    "copper",
+    "linen",
+    "salt",
+    "herbs"
+   ],
+   "index": 8,
+   "params": [
+    2,
+    150
+   ],
+   "group": 2
+  },
+  {
+   "id": "Age Of Exploration",
+   "req": [
+    "parchment",
+    "ink",
+    "silver",
+    "hides"
+   ],
+   "index": 9,
+   "params": [
+    4,
+    150
+   ],
+   "group": 3
+  },
+  {
+   "id": "Free Ale",
+   "req": [
+    "tin",
+    "linen",
+    "wine",
+    "ink"
+   ],
+   "index": 10,
+   "params": [
+    5
+   ],
+   "group": 3
+  },
+  {
+   "id": "Tree Of Life",
+   "req": [
+    "copper",
+    "salt",
+    "tin",
+    "glass"
+   ],
+   "index": 11,
+   "params": [
+    5
+   ],
+   "group": 3
+  }
+ ]
+}

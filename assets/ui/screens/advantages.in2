@@ -1,0 +1,290 @@
+[window]
+class = CAdvantagesDlg
+wndrectwh = 0,0,1024,768
+textcolor = 59,54,24,255
+style = WL_TRANSPARENT
+font = toolbar
+backimage = images/screens/PlayWnd/advantages/back.bmp
+
+val_cols = 4
+val_rows = 2
+val_dx = 5
+val_dy = 5
+val_roll_clr = 0,255,0,255
+
+[title]
+class = CBButton                                               
+wndrectwh = 384,0,250,30               
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET|BL_DRAWSHADOW
+textcolor = 0,0,0,255
+shadowcolor = 180,180,180,120
+shadowoffset = 1,1
+font = happy_1
+textcolor = 0,0,0,255
+text = advantages_dlg;advantages_caption
+[/title]
+
+[roll_title]
+class = CBButton
+wndrectwh = 360,309,300,30
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_HIDDEN
+font = happy_1
+textcolor = 80,0,0,255
+id = 300
+[/roll_title]
+
+[roll_text]
+class = CBListBox
+wndrectwh = 360,336,300,120
+style = WL_TRANSPARENT|WL_HIDDEN
+font = mon_cor_12
+textcolor = 0,0,0,255
+id = 301
+[/roll_text]
+
+[roll_image]
+class = CBButton
+wndrectwh = 210,314,145,147
+style = WL_TRANSPARENT|WL_HIDDEN
+id = 302
+[/roll_image]
+
+[close]
+class = CBButton
+wndrectwh = 446,734,135,29
+stateorder = NRS
+font = dipl_14
+id = 1000
+textcolor = 200,200,200,255
+text = advantages_dlg;close
+image = images/screens/PlayWnd/advantages/close_but.rle
+imagesize = 3,1
+textoffset = -1,5
+textcolor = 0,0,0,255
+textpushed = 0,0,0,255
+texthigh = 0,0,0,255
+textdisabled = 0,0,0,255
+shadowcolor = 180,180,180,120
+shadowoffset = 1,1
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+[/close]
+
+;///////////////////////////////////////////////////////////////////////////////////////////
+; SLOTS ROW 1
+;///////////////////////////////////////////////////////////////////////////////////////////
+
+[slot_1_1]
+class = CAdvItem
+wndrectwh = 47,47,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 100
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 11,103,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 4,4,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_1_1]
+
+[slot_1_2]
+class = CAdvItem
+wndrectwh = 245,47,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 101
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 11,103,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 5,4,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_1_2]
+
+[slot_1_3]
+class = CAdvItem
+wndrectwh = 442,47,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 102
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 11,103,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 6,4,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_1_3]
+
+[slot_1_4]
+class = CAdvItem
+wndrectwh = 636,47,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 103
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 11,103,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 6,4,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_1_4]
+
+[slot_1_5]
+class = CAdvItem
+wndrectwh = 833,47,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 104
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 11,103,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 2,4,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_1_5]
+
+;///////////////////////////////////////////////////////////////////////////////////////////
+; SLOTS ROW 2
+;///////////////////////////////////////////////////////////////////////////////////////////
+
+[slot_2_1]
+class = CAdvItem
+wndrectwh = 47,464,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 105
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 13,12,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 3,190,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_2_1]
+
+[slot_2_2]
+class = CAdvItem
+wndrectwh = 243,464,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 106
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 13,12,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 7,190,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_2_2]
+
+[slot_2_3]
+class = CAdvItem
+wndrectwh = 439,464,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 107
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 13,12,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 8,190,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_2_3]
+
+[slot_2_4]
+class = CAdvItem
+wndrectwh = 637,464,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 108
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 13,12,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 6,190,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_2_4]
+
+[slot_2_5]
+class = CAdvItem
+wndrectwh = 831,464,150,260
+style = WL_TRANSPARENT|WL_NOMOUSETARGET
+id = 109
+
+[adv_image]
+class = CAdvBtn
+wndrectwh = 13,12,123,146
+style = WL_TRANSPARENT
+id = 10
+[/adv_image]
+
+[val_1]
+class = CAdvValBtn
+wndrectwh = 6,190,30,30
+style = WL_TRANSPARENT|WL_DISABLED
+id = 20
+[/val_1]
+[/slot_2_5]
+
+[/window]

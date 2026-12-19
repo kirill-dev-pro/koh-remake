@@ -1,0 +1,7470 @@
+{
+ "_source": "EN: extracted/demo + docs/data/json; RU: extracted/full + docs/data/json-full",
+ "_counts": {
+  "buildings": 68,
+  "units": 70,
+  "marshal_skills": 23,
+  "king_skills": 5,
+  "goods": 19,
+  "exotics": 7,
+  "province_features": 8,
+  "advantages": 10,
+  "spy_actions": 20,
+  "religions": 6,
+  "provinces": 168,
+  "kingdoms": 105,
+  "periods": 3,
+  "ui_strings": 648,
+  "knight_professions": 6
+ },
+ "buildings": {
+  "town watch": {
+   "en": "Town Watch House",
+   "ru": "Дозорная башня"
+  },
+  "granary": {
+   "en": "Granary",
+   "ru": "Зернохранилище"
+  },
+  "inn": {
+   "en": "Inn",
+   "ru": "Таверна"
+  },
+  "taxcollector's office": {
+   "en": "Tax Collector's Office",
+   "ru": "Сборщик налогов"
+  },
+  "toolsmith": {
+   "en": "Tool Smithy",
+   "ru": "Мастерская"
+  },
+  "fisherman": {
+   "en": "Fishmonger",
+   "ru": "Рыбная лавка"
+  },
+  "hunters huts": {
+   "en": "Hunter's Huts",
+   "ru": "Охотничьи домики"
+  },
+  "sheep farm": {
+   "en": "Sheep Farm",
+   "ru": "Овцеферма"
+  },
+  "cattle farm": {
+   "en": "Cattle Farm",
+   "ru": "Скотный двор"
+  },
+  "horse breed": {
+   "en": "Stud Farm",
+   "ru": "Конный завод"
+  },
+  "quarry": {
+   "en": "Quarry",
+   "ru": "Карьер"
+  },
+  "silver mine": {
+   "en": "Silver Mine",
+   "ru": "Серебряная шахта"
+  },
+  "brinepit mine": {
+   "en": "Salt Mine",
+   "ru": "Солеварня"
+  },
+  "hemp field": {
+   "en": "Hemp Field",
+   "ru": "Льняное поле"
+  },
+  "vineyard": {
+   "en": "Vineyard",
+   "ru": "Виноградники"
+  },
+  "hives": {
+   "en": "Apiary",
+   "ru": "Пасека"
+  },
+  "training grounds": {
+   "en": "Training Grounds",
+   "ru": "Казармы"
+  },
+  "bakery": {
+   "en": "Bakery",
+   "ru": "Пекарня"
+  },
+  "fletcher": {
+   "en": "Fletcher",
+   "ru": "Стрельбище"
+  },
+  "swordsmith": {
+   "en": "Swordsmith",
+   "ru": "Кузница"
+  },
+  "spear master": {
+   "en": "Spear Maker",
+   "ru": "Копейный цех"
+  },
+  "chain mail": {
+   "en": "Chain Mail Workshop",
+   "ru": "Цех кольчуг"
+  },
+  "armory": {
+   "en": "Armoury",
+   "ru": "Цех бронников"
+  },
+  "axes master": {
+   "en": "Axe Smith",
+   "ru": "Кузница топоров"
+  },
+  "palisade": {
+   "en": "Palisade",
+   "ru": "Частокол"
+  },
+  "hostel": {
+   "en": "Hostel",
+   "ru": "Гостиница"
+  },
+  "market": {
+   "en": "Market",
+   "ru": "Рынок"
+  },
+  "library": {
+   "en": "Library",
+   "ru": "Библиотека"
+  },
+  "siege workshop": {
+   "en": "Siege Workshop",
+   "ru": "Гильдия механиков"
+  },
+  "church": {
+   "en": "Church",
+   "ru": "Церковь"
+  },
+  "mosque": {
+   "en": "Mosque",
+   "ru": "Мечеть"
+  },
+  "docks": {
+   "en": "Docks",
+   "ru": "Доки"
+  },
+  "harbour": {
+   "en": "Harbour",
+   "ru": "Гавань"
+  },
+  "pickler": {
+   "en": "Pickler",
+   "ru": "Коптильня"
+  },
+  "parchment maker": {
+   "en": "Parchment Maker",
+   "ru": "Пергаментный цех"
+  },
+  "spinnig-wheel": {
+   "en": "Spinning Mill",
+   "ru": "Прядильня"
+  },
+  "butcher": {
+   "en": "Butcher",
+   "ru": "Лавка мясника"
+  },
+  "tannery": {
+   "en": "Tannery",
+   "ru": "Дубильня"
+  },
+  "sculptors guild": {
+   "en": "Sculptors Guild",
+   "ru": "Цех скульпторов"
+  },
+  "stonemason": {
+   "en": "Stonemason",
+   "ru": "Цех каменотесов"
+  },
+  "weaver": {
+   "en": "Weaving Mill",
+   "ru": "Гильдия ткачей"
+  },
+  "tackling maker": {
+   "en": "Rigger's Store",
+   "ru": "Такелажная лавка"
+  },
+  "dyes workshop": {
+   "en": "Dyes Workshop",
+   "ru": "Красильня"
+  },
+  "ink maker": {
+   "en": "Ink Maker",
+   "ru": "Чернильный цех"
+  },
+  "winery": {
+   "en": "Winery",
+   "ru": "Винодельня"
+  },
+  "wax maker": {
+   "en": "Wax Maker",
+   "ru": "Воскобойня"
+  },
+  "stable": {
+   "en": "Stable",
+   "ru": "Конюшня"
+  },
+  "swords master": {
+   "en": "Sword Mastersmithy",
+   "ru": "Цех оружейников"
+  },
+  "halberd master": {
+   "en": "Halberd Mastersmithy",
+   "ru": "Кузница алебард"
+  },
+  "scale armor": {
+   "en": "Scale Armourer",
+   "ru": "Цех панцирей"
+  },
+  "plate armor": {
+   "en": "Plate Armourer",
+   "ru": "Мастерская лат"
+  },
+  "stone wall": {
+   "en": "Stone Wall",
+   "ru": "Каменная стена"
+  },
+  "corner towers": {
+   "en": "Corner Towers",
+   "ru": "Угловые башни"
+  },
+  "ballista towers": {
+   "en": "Ballista Towers",
+   "ru": "Башни для баллист"
+  },
+  "gate towers": {
+   "en": "Gate Towers",
+   "ru": "Надвратные башни"
+  },
+  "wall platforms": {
+   "en": "Drum Towers",
+   "ru": "Круглые башни"
+  },
+  "trench": {
+   "en": "Moat",
+   "ru": "Ров"
+  },
+  "admiralty": {
+   "en": "Admiralty",
+   "ru": "Адмиралтейство"
+  },
+  "tailor": {
+   "en": "Tailor",
+   "ru": "Портной"
+  },
+  "scribe": {
+   "en": "Scribe's Office",
+   "ru": "Палата книжников"
+  },
+  "bulwark": {
+   "en": "Bulwark",
+   "ru": "Вал"
+  },
+  "merchant guild": {
+   "en": "Merchant Guild",
+   "ru": "Гильдия купцов"
+  },
+  "cauldrons": {
+   "en": "Cauldrons",
+   "ru": "Котлы"
+  },
+  "catapults": {
+   "en": "Catapults",
+   "ru": "Катапульты"
+  },
+  "university": {
+   "en": "University",
+   "ru": "Университет"
+  },
+  "cathedral": {
+   "en": "Cathedral",
+   "ru": "Собор"
+  },
+  "coast guard": {
+   "en": "Coast Guard",
+   "ru": "Береговая охрана"
+  },
+  "grand mosque": {
+   "en": "Holy Mosque",
+   "ru": "Великая мечеть"
+  }
+ },
+ "units": {
+  "militia": {
+   "en": "Peasants",
+   "ru": "Крестьяне"
+  },
+  "swordsman": {
+   "en": "Swordsmen",
+   "ru": "Меченосцы"
+  },
+  "man at arms": {
+   "en": "Men-At-Arms",
+   "ru": "Дружинники"
+  },
+  "templar": {
+   "en": "Templars",
+   "ru": "Храмовники"
+  },
+  "highlander": {
+   "en": "Highlanders",
+   "ru": "Горцы"
+  },
+  "norman": {
+   "en": "Normans",
+   "ru": "Норманны"
+  },
+  "teutonic champion": {
+   "en": "Teutonic Knights",
+   "ru": "Тевтонские рыцари"
+  },
+  "viking": {
+   "en": "Vikings",
+   "ru": "Викинги"
+  },
+  "saracen": {
+   "en": "Saracens",
+   "ru": "Сарацины"
+  },
+  "spearman": {
+   "en": "Spearmen",
+   "ru": "Копейщики"
+  },
+  "halberdier": {
+   "en": "Halberdiers",
+   "ru": "Алебардщики"
+  },
+  "archer": {
+   "en": "Archers",
+   "ru": "Стрелки"
+  },
+  "crossbowman": {
+   "en": "Crossbowmen",
+   "ru": "Арбалетчики"
+  },
+  "longbowman": {
+   "en": "Longbowmen",
+   "ru": "Валлийские лучники"
+  },
+  "janissary": {
+   "en": "Janissaries",
+   "ru": "Янычары"
+  },
+  "cavalry": {
+   "en": "Light Cavalry",
+   "ru": "Легкая кавалерия"
+  },
+  "hobilar": {
+   "en": "Hobilars",
+   "ru": "Хобилары"
+  },
+  "mongol": {
+   "en": "Mongolian Cavalry",
+   "ru": "Монгольская конница"
+  },
+  "horse archer": {
+   "en": "Horse Archers",
+   "ru": "Конные лучники"
+  },
+  "cataphract": {
+   "en": "Cataphracts",
+   "ru": "Катафрактарии"
+  },
+  "feudal knight": {
+   "en": "Feudal Knights",
+   "ru": "Феодальные рыцари"
+  },
+  "boyar": {
+   "en": "Boyars",
+   "ru": "Бояре"
+  },
+  "camel rider": {
+   "en": "Camel Riders",
+   "ru": "Наездники на верблюдах"
+  },
+  "ladderman": {
+   "en": "Laddermen",
+   "ru": "Приставные лестницы"
+  },
+  "castle guard": {
+   "en": "Town Guards",
+   "ru": "Городские дружинники"
+  },
+  "knight guard": {
+   "en": null,
+   "ru": "Ошибка"
+  },
+  "knight": {
+   "en": "Knight",
+   "ru": "Рыцари"
+  },
+  "ballista": {
+   "en": "Ballistas",
+   "ru": "Баллисты"
+  },
+  "catapult": {
+   "en": "Catapult",
+   "ru": "Катапульта"
+  },
+  "trebuchet": {
+   "en": "Trebuchet",
+   "ru": "Требюше"
+  },
+  "catapult tower": {
+   "en": null,
+   "ru": null
+  },
+  "battering ram": {
+   "en": "Battering Ram",
+   "ru": "Таран"
+  },
+  "ballista tower": {
+   "en": null,
+   "ru": null
+  },
+  "guard_towerunit": {
+   "en": null,
+   "ru": null
+  },
+  "desert archer": {
+   "en": "Desert Archers",
+   "ru": "Лучники пустыни"
+  },
+  "desert cavalry": {
+   "en": "Desert Cavalry",
+   "ru": "Всадники пустыни"
+  },
+  "varangian": {
+   "en": "Varangians",
+   "ru": "Варяги"
+  },
+  "pronoi": {
+   "en": "Pronoias",
+   "ru": "Прониары"
+  },
+  "steppe cavalry": {
+   "en": "Steppe Cavalry",
+   "ru": "Степная конница"
+  },
+  "ghulam cavalry": {
+   "en": "Ghulam Cavalry",
+   "ru": "Гулямская конница"
+  },
+  "desert spearman": {
+   "en": "Desert Spearmen",
+   "ru": "Копейщики пустыни"
+  },
+  "slav bowman": {
+   "en": "Slavonic Bowmen",
+   "ru": "Славянские лучники"
+  },
+  "slav axeman": {
+   "en": "Slavonic Axemen",
+   "ru": "Славянское ополчение"
+  },
+  "roman infantry": {
+   "en": "Roman Infantry",
+   "ru": "Ромейская пехота"
+  },
+  "heavy crossbow": {
+   "en": "Heavy Crossbowmen",
+   "ru": "Тяжелые арбалетчики"
+  },
+  "jinetes": {
+   "en": "Jinetes",
+   "ru": "Хинеты"
+  },
+  "heavy archer": {
+   "en": "Heavy Archers",
+   "ru": "Тяжелые лучники"
+  },
+  "heavy swordsman": {
+   "en": "Heavy Swordsmen",
+   "ru": "Тяжелые меченосцы"
+  },
+  "spahia": {
+   "en": "Spahis",
+   "ru": "Сипахи"
+  },
+  "akyndjia": {
+   "en": "Akyndji",
+   "ru": "Акинджи"
+  },
+  "bowman": {
+   "en": "Bowmen",
+   "ru": "Лучники"
+  },
+  "axeman": {
+   "en": "Axemen",
+   "ru": "Ополченцы"
+  },
+  "crusader cavalry": {
+   "en": "Crusader Cavalry",
+   "ru": "Крестоносная кавалерия"
+  },
+  "crusader infantry": {
+   "en": "Crusader Infantry",
+   "ru": "Крестоносная пехота"
+  },
+  "crusader crossbow": {
+   "en": "Crusader Crossbowmen",
+   "ru": "Крестоносные арбалетчики"
+  },
+  "mameluk": {
+   "en": "Mameluks",
+   "ru": "Мамелюки"
+  },
+  "mangonel": {
+   "en": null,
+   "ru": null
+  },
+  "siege tower": {
+   "en": null,
+   "ru": null
+  },
+  "arab_archer": {
+   "en": null,
+   "ru": null
+  },
+  "arab_spearman": {
+   "en": null,
+   "ru": null
+  },
+  "arab_horseman": {
+   "en": null,
+   "ru": null
+  },
+  "arab_ghazavid": {
+   "en": null,
+   "ru": null
+  },
+  "militia_club&shield": {
+   "en": null,
+   "ru": null
+  },
+  "militia_club": {
+   "en": null,
+   "ru": null
+  },
+  "militia_sword&shield": {
+   "en": null,
+   "ru": null
+  },
+  "militia_sword": {
+   "en": null,
+   "ru": null
+  },
+  "turkic archer": {
+   "en": "Turkic Archers",
+   "ru": "Тюркские лучники"
+  },
+  "turkic swordsman": {
+   "en": "Turkic Swordsmen",
+   "ru": "Тюркская пехота"
+  },
+  "cuman rider": {
+   "en": null,
+   "ru": null
+  },
+  "jihad warrior": {
+   "en": null,
+   "ru": null
+  }
+ },
+ "marshal_skills": {
+  "leadership_m": {
+   "en": "Leadership",
+   "ru": "Отец солдатам"
+  },
+  "dread_m": {
+   "en": "Dread",
+   "ru": "Внушает трепет"
+  },
+  "swordsman_m": {
+   "en": "Sword Mastery",
+   "ru": "Мастер меча"
+  },
+  "archer_m": {
+   "en": "Archery Mastery",
+   "ru": "Мастер лука"
+  },
+  "spearman_m": {
+   "en": "Spear Mastery",
+   "ru": "Мастер копья"
+  },
+  "cavalry_m": {
+   "en": "Cavalry Mastery",
+   "ru": "Всадник"
+  },
+  "learning_m": {
+   "en": "Learning",
+   "ru": "Сметливый"
+  },
+  "ballistics_m": {
+   "en": "Ballistics",
+   "ru": "Знаток баллистики"
+  },
+  "strategist_m": {
+   "en": "Strategist",
+   "ru": "Стратег"
+  },
+  "healer_m": {
+   "en": "Healer",
+   "ru": "Целитель"
+  },
+  "conqueror_m": {
+   "en": "Conqueror",
+   "ru": "Завоеватель"
+  },
+  "admiral_m": {
+   "en": "Admiral",
+   "ru": "Адмирал"
+  },
+  "enforcer_m": {
+   "en": "Enforcer",
+   "ru": "Вымогатель"
+  },
+  "tactics_m": {
+   "en": "Tactics",
+   "ru": "Тактик"
+  },
+  "logistics_m": {
+   "en": "Logistics",
+   "ru": "Хозяйственник"
+  },
+  "siegecraft_m": {
+   "en": "Siegecraft",
+   "ru": "Мастер осады"
+  },
+  "engineering_m": {
+   "en": "Engineering",
+   "ru": "Инженер"
+  },
+  "joustling_m": {
+   "en": "Jousting",
+   "ru": "Мастер ристалищ"
+  },
+  "endurance_m": {
+   "en": "Endurance",
+   "ru": "Выносливость"
+  },
+  "stalker_m": {
+   "en": "Night Stalker",
+   "ru": "Крадущийся в ночи"
+  },
+  "ironfist_m": {
+   "en": "Iron Fist",
+   "ru": "Стальной кулак"
+  },
+  "manuvers_m": {
+   "en": "Manoeuvre",
+   "ru": "Мастер маневра"
+  },
+  "fanatic_m": {
+   "en": "Fanatic",
+   "ru": "Фанатик"
+  }
+ },
+ "king_skills": {
+  "economy": {
+   "en": "Economy",
+   "ru": "Экономика"
+  },
+  "diplomacy": {
+   "en": "Diplomacy",
+   "ru": "Политика"
+  },
+  "warfare": {
+   "en": "Warfare",
+   "ru": "Стратегия"
+  },
+  "espionage": {
+   "en": "Espionage",
+   "ru": "Разведка"
+  },
+  "religion": {
+   "en": "Religion",
+   "ru": "Религия"
+  }
+ },
+ "goods": {
+  "wax": {
+   "en": "Wax",
+   "ru": "Воск"
+  },
+  "honey": {
+   "en": "Honey",
+   "ru": "Мед"
+  },
+  "wine": {
+   "en": "Wine",
+   "ru": "Вино"
+  },
+  "ink": {
+   "en": "Ink",
+   "ru": "Чернила"
+  },
+  "linen": {
+   "en": "Linen",
+   "ru": "Лен"
+  },
+  "salt": {
+   "en": "Salt",
+   "ru": "Соль"
+  },
+  "silver": {
+   "en": "Silver",
+   "ru": "Серебро"
+  },
+  "hides": {
+   "en": "Hides",
+   "ru": "Шкуры"
+  },
+  "parchment": {
+   "en": "Parchment",
+   "ru": "Пергамент"
+  },
+  "books": {
+   "en": "Illustrated Books",
+   "ru": "Книги с миниатюрами"
+  },
+  "wool": {
+   "en": "Wool",
+   "ru": "Шерсть"
+  },
+  "meat": {
+   "en": "Meat",
+   "ru": "Мясо"
+  },
+  "leather": {
+   "en": "Leather",
+   "ru": "Кожа"
+  },
+  "horses": {
+   "en": "Horses",
+   "ru": "Лошади"
+  },
+  "statues": {
+   "en": "Statues",
+   "ru": "Скульптуры"
+  },
+  "columns": {
+   "en": "Columns",
+   "ru": "Колонны"
+  },
+  "clothes": {
+   "en": "Clothes",
+   "ru": "Одежда"
+  },
+  "tackling": {
+   "en": "Tackling",
+   "ru": "Снасти"
+  },
+  "dyes": {
+   "en": "Dyes",
+   "ru": "Краски"
+  }
+ },
+ "exotics": {
+  "gems": {
+   "en": "Gemstones",
+   "ru": "Драгоценные камни"
+  },
+  "silk": {
+   "en": "Silk",
+   "ru": "Шелк"
+  },
+  "ebony": {
+   "en": "Ebony",
+   "ru": "Черное дерево"
+  },
+  "ivory": {
+   "en": "Ivory",
+   "ru": "Слоновая кость"
+  },
+  "spices": {
+   "en": "Spices",
+   "ru": "Пряности"
+  },
+  "sugar": {
+   "en": "Sugar",
+   "ru": "Сахар"
+  },
+  "amber": {
+   "en": "Amber",
+   "ru": "Янтарь"
+  }
+ },
+ "province_features": {
+  "fish": {
+   "en": "Fishery",
+   "ru": "Рыбные угодья"
+  },
+  "game": {
+   "en": "Gameland",
+   "ru": "Охотничьи угодья"
+  },
+  "pasture": {
+   "en": "Pasture",
+   "ru": "Пастбища"
+  },
+  "marble deposits": {
+   "en": "Marble Deposits",
+   "ru": "Залежи мрамора"
+  },
+  "silver deposits": {
+   "en": "Silver Ore",
+   "ru": "Серебряная руда"
+  },
+  "sal": {
+   "en": "Brine Deposits",
+   "ru": "Соль"
+  },
+  "fertile soil": {
+   "en": "Fertile Soil",
+   "ru": "Плодородные почвы"
+  },
+  "minerals": {
+   "en": "Mineral Deposits",
+   "ru": "Залежи минералов"
+  }
+ },
+ "advantages": {
+  "glorious conquest": {
+   "en": "Glorious Conquest",
+   "ru": "Великое завоевание"
+  },
+  "secret order": {
+   "en": "Secret Order",
+   "ru": "Тайный орден"
+  },
+  "great cathedral": {
+   "en": "Grand Cathedral",
+   "ru": "Великолепный собор"
+  },
+  "silk route": {
+   "en": "Silk Route",
+   "ru": "Шелковый путь"
+  },
+  "age of discoveries": {
+   "en": "Age Of Discoveries",
+   "ru": "Эпоха открытий"
+  },
+  "age of enlightment": {
+   "en": "Age Of Enlightenment",
+   "ru": "Просвещение"
+  },
+  "great fortress": {
+   "en": "Grand Fortress",
+   "ru": "Крепость"
+  },
+  "crop rotation": {
+   "en": "Crop Rotation",
+   "ru": "Севооборот"
+  },
+  "urbanization": {
+   "en": "Urbanisation",
+   "ru": "Урбанизация"
+  },
+  "spring festival": {
+   "en": "Spring Festivals",
+   "ru": "Празднества"
+  }
+ },
+ "spy_actions": {
+  "sign_peace": {
+   "en": "Peace Persuasion",
+   "ru": "Склонить к мирным переговорам"
+  },
+  "army_revolt": {
+   "en": "Instigate Army Revolt",
+   "ru": "Склонить армию к мятежу."
+  },
+  "defect": {
+   "en": "Desert",
+   "ru": "Дезертировать"
+  },
+  "hand_town_keys": {
+   "en": "Hand over Town",
+   "ru": "Сдать город"
+  },
+  "raise_independance": {
+   "en": "Claim Independency",
+   "ru": "Провозгласить независимость"
+  },
+  "kill_prince": {
+   "en": "Assassinate Royal Family",
+   "ru": "Убить королевского родственника"
+  },
+  "kill_king": {
+   "en": "Assassinate King",
+   "ru": "Убить короля"
+  },
+  "nasty_gossips": {
+   "en": "Nasty Gossips",
+   "ru": "Грязные сплетни"
+  },
+  "spread_heresy": {
+   "en": "Spread Heresy",
+   "ru": "Распространять ересь"
+  },
+  "spread_religion": {
+   "en": "Spread %1<PLAYERRELIGION>% religion",
+   "ru": "Проповедовать %1<PLAYERRELIGION>%"
+  },
+  "propagade_culture": {
+   "en": "Propagate Culture <COST>",
+   "ru": "Приобщать к культуре <COST>"
+  },
+  "steal_treasury": {
+   "en": "Steal Gold",
+   "ru": "Украсть золото"
+  },
+  "trade_scandal": {
+   "en": "Sabotage Trade Route",
+   "ru": "Препятствовать торговле"
+  },
+  "arrange_anexion": {
+   "en": "Arrange Annexation <COST>",
+   "ru": "Аннексия <COST>"
+  },
+  "invade": {
+   "en": "Invade Kingdom",
+   "ru": "Совершить вторжение"
+  },
+  "excomunicate": {
+   "en": "Excommunicate",
+   "ru": "Отлучение"
+  },
+  "preach_crusade": {
+   "en": "Call for a crusade <COST>",
+   "ru": "Созвать крестовый поход против %1врагов веры% <COST>."
+  },
+  "divert_crusade": {
+   "en": "Divert Crusade",
+   "ru": "Перенаправить крестовый поход"
+  },
+  "declare_war": {
+   "en": "Declare war",
+   "ru": "Объявить войну"
+  },
+  "hand_crown": {
+   "en": "Hand over Crown",
+   "ru": "Сложить корону"
+  }
+ },
+ "religions": {
+  "orthodox_dependent": {
+   "en": "Dependent Orthodox",
+   "ru": "Подчиненная митрополия"
+  },
+  "orthodox_independent": {
+   "en": "Indipendent Orthodox",
+   "ru": "Независимая патриархия"
+  },
+  "catholic": {
+   "en": "Catholic",
+   "ru": "Католичество"
+  },
+  "catholic_excommunicated": {
+   "en": "Excommunicated Catholic",
+   "ru": "Отлученные католики"
+  },
+  "muslim": {
+   "en": "Muslim",
+   "ru": "Ислам"
+  },
+  "pagan": {
+   "en": "Pagan",
+   "ru": "Язычество"
+  }
+ },
+ "provinces": {
+  "Granada": {
+   "en": "Granada",
+   "ru": "Гранада"
+  },
+  "Navarra": {
+   "en": "Navarre",
+   "ru": "Наварра"
+  },
+  "Norrland": {
+   "en": "Norrland",
+   "ru": "Норланд"
+  },
+  "Salzburg": {
+   "en": "Tyrolia",
+   "ru": "Зальцбург"
+  },
+  "Moesia": {
+   "en": "Moesia",
+   "ru": "Мёзия"
+  },
+  "Polotsk": {
+   "en": "Polotsk",
+   "ru": "Полоцк"
+  },
+  "Podole": {
+   "en": "Podole",
+   "ru": "Подольск"
+  },
+  "Pomerania": {
+   "en": "Pomerania",
+   "ru": "Померания"
+  },
+  "Oslo": {
+   "en": "Oslo",
+   "ru": "Христиания"
+  },
+  "Champagne": {
+   "en": "Champagne",
+   "ru": "Шампань"
+  },
+  "Brandenburg": {
+   "en": "Brandenburg",
+   "ru": "Бранденбург"
+  },
+  "Genoa": {
+   "en": "Genoa",
+   "ru": "Генуя"
+  },
+  "Solun": {
+   "en": "Solun",
+   "ru": "Солунь"
+  },
+  "Trondelag": {
+   "en": "Trøndelag",
+   "ru": "Тронделаг"
+  },
+  "Tyrolia": {
+   "en": "Salzburg",
+   "ru": "Тироль"
+  },
+  "Castilia": {
+   "en": "Castilia",
+   "ru": "Кастилия"
+  },
+  "Dalmatia": {
+   "en": "Dalmatia",
+   "ru": "Далмация"
+  },
+  "Buda": {
+   "en": "Buda",
+   "ru": "Буда"
+  },
+  "Krakow": {
+   "en": "Krakow",
+   "ru": "Краков"
+  },
+  "Prussia": {
+   "en": "Prussia",
+   "ru": "Пруссия"
+  },
+  "Anatolia": {
+   "en": "Anatolia",
+   "ru": "Анатолия"
+  },
+  "Samogita": {
+   "en": "Samogita",
+   "ru": "Жемайтия"
+  },
+  "Carpatia": {
+   "en": "Carpatia",
+   "ru": "Карпаты"
+  },
+  "Istria": {
+   "en": "Istria",
+   "ru": "Истрия"
+  },
+  "Raska": {
+   "en": "Raska",
+   "ru": "Рашка"
+  },
+  "Kiev": {
+   "en": "Kiev",
+   "ru": "Киев"
+  },
+  "Flanders": {
+   "en": "Flanders",
+   "ru": "Фландрия"
+  },
+  "Napoli": {
+   "en": "Napoli",
+   "ru": "Неаполь"
+  },
+  "Provence": {
+   "en": "Provence",
+   "ru": "Прованс"
+  },
+  "Bavaria": {
+   "en": "Bavaria",
+   "ru": "Бавария"
+  },
+  "Leinster": {
+   "en": "Leinster",
+   "ru": "Ленстер"
+  },
+  "Epirus": {
+   "en": "Epirus",
+   "ru": "Эпир"
+  },
+  "Bohemia": {
+   "en": "Bohemia",
+   "ru": "Богемия"
+  },
+  "Acquitaine": {
+   "en": "Aquitaine",
+   "ru": "Аквитания"
+  },
+  "Strathclyde": {
+   "en": "Strathclyde",
+   "ru": "Стратклайд"
+  },
+  "Toledo": {
+   "en": "Toledo",
+   "ru": "Толедо"
+  },
+  "Helvetia": {
+   "en": "Helvetia",
+   "ru": "Гельвеция"
+  },
+  "Mazovia": {
+   "en": "Mazovia",
+   "ru": "Мазовия"
+  },
+  "Karvuna": {
+   "en": "Karvuna",
+   "ru": "Карвуна"
+  },
+  "Banat": {
+   "en": "Banat",
+   "ru": "Банат"
+  },
+  "Corsica": {
+   "en": "Corsica",
+   "ru": "Корсика"
+  },
+  "Saxony": {
+   "en": "Saxony",
+   "ru": "Саксония"
+  },
+  "Sinope": {
+   "en": "Sinope",
+   "ru": "Синоп"
+  },
+  "Thrace": {
+   "en": "Thrace",
+   "ru": "Фракия"
+  },
+  "Saragosa": {
+   "en": "Saragosa",
+   "ru": "Сарагоса"
+  },
+  "Nyland": {
+   "en": "Nyland",
+   "ru": "Нюланд"
+  },
+  "Chernigov": {
+   "en": "Chernigov",
+   "ru": "Чернигов"
+  },
+  "Volhynia": {
+   "en": "Volhynia",
+   "ru": "Волынь"
+  },
+  "Austria": {
+   "en": "Austria",
+   "ru": "Австрия"
+  },
+  "Mercia": {
+   "en": "Mercia",
+   "ru": "Мерсия"
+  },
+  "Turov": {
+   "en": "Turov",
+   "ru": "Туров"
+  },
+  "Zealand": {
+   "en": "Zealand",
+   "ru": "Свеаланд"
+  },
+  "Crete": {
+   "en": "Crete",
+   "ru": "Крит"
+  },
+  "Jutland": {
+   "en": "Jutland",
+   "ru": "Ютландия"
+  },
+  "Moldavia": {
+   "en": "Moldavia",
+   "ru": "Молдавия"
+  },
+  "Tago": {
+   "en": "Tago",
+   "ru": "Тэжу"
+  },
+  "Sicily": {
+   "en": "Sicily",
+   "ru": "Сицилия"
+  },
+  "Orlean": {
+   "en": "Orléans",
+   "ru": "Орлеан"
+  },
+  "Livonia": {
+   "en": "Livonia",
+   "ru": "Ливония"
+  },
+  "Yedisan": {
+   "en": "Yedisan",
+   "ru": "Едисан"
+  },
+  "Moravia": {
+   "en": "Moravia",
+   "ru": "Моравия"
+  },
+  "Lorraine": {
+   "en": "Lorraine",
+   "ru": "Лотарингия"
+  },
+  "Valencia": {
+   "en": "Valencia",
+   "ru": "Валенсия"
+  },
+  "Tuscany": {
+   "en": "Tuscany",
+   "ru": "Тоскана"
+  },
+  "Novgorod": {
+   "en": "Novgorod",
+   "ru": "Новгород"
+  },
+  "Savoy": {
+   "en": "Savoy",
+   "ru": "Савой"
+  },
+  "Panonia": {
+   "en": "Panonia",
+   "ru": "Паннония"
+  },
+  "Catalonia": {
+   "en": "Catalonia",
+   "ru": "Каталония"
+  },
+  "Sylezia": {
+   "en": "Silesia",
+   "ru": "Силезия"
+  },
+  "Normandy": {
+   "en": "Normandy",
+   "ru": "Нормандия"
+  },
+  "Cambria": {
+   "en": "Cambria",
+   "ru": "Камбрия"
+  },
+  "Arabia": {
+   "en": "Arabia",
+   "ru": "Аравия"
+  },
+  "Transylvania": {
+   "en": "Transylvania",
+   "ru": "Трансильвания"
+  },
+  "Appulia": {
+   "en": "Appulia",
+   "ru": "Апулия"
+  },
+  "Dacia": {
+   "en": "Dacia",
+   "ru": "Дакия"
+  },
+  "Venice": {
+   "en": "Venice",
+   "ru": "Венеция"
+  },
+  "Sardenia": {
+   "en": "Sardenia",
+   "ru": "Сардиния"
+  },
+  "Rome": {
+   "en": "Rome",
+   "ru": "Рим"
+  },
+  "Antalya": {
+   "en": "Antalya",
+   "ru": "Анталья"
+  },
+  "Bosnia": {
+   "en": "Bosnia",
+   "ru": "Босния"
+  },
+  "Anglia": {
+   "en": "East Anglia",
+   "ru": "Англия"
+  },
+  "Languedoc": {
+   "en": "Languedoc",
+   "ru": "Лангедок"
+  },
+  "Frieseland": {
+   "en": "Frieseland",
+   "ru": "Фрисландия"
+  },
+  "Nicaea": {
+   "en": "Nicaea",
+   "ru": "Никея"
+  },
+  "Gotland": {
+   "en": "Götaland",
+   "ru": "Готланд"
+  },
+  "Franconia": {
+   "en": "Hesse",
+   "ru": "Франкония"
+  },
+  "York": {
+   "en": "York",
+   "ru": "Йорк"
+  },
+  "Smolensk": {
+   "en": "Smolensk",
+   "ru": "Смоленск"
+  },
+  "Andalucia": {
+   "en": "Andalucia",
+   "ru": "Андалусия"
+  },
+  "Bdin": {
+   "en": "Bdin",
+   "ru": "Бдин"
+  },
+  "Ulster": {
+   "en": "Ulster",
+   "ru": "Ольстер"
+  },
+  "Burgundy": {
+   "en": "Burgundy",
+   "ru": "Бургундия"
+  },
+  "Leon": {
+   "en": "Leon",
+   "ru": "Леон"
+  },
+  "Macedonia": {
+   "en": "Macedonia",
+   "ru": "Македония"
+  },
+  "Cornwall": {
+   "en": "Cornwall",
+   "ru": "Корнуолл"
+  },
+  "Highlands": {
+   "en": "Highlands",
+   "ru": "Хайленд"
+  },
+  "Kent": {
+   "en": "Kent",
+   "ru": "Кент"
+  },
+  "Anjou": {
+   "en": "Anjou",
+   "ru": "Анжу"
+  },
+  "Munster": {
+   "en": "Munster",
+   "ru": "Манстер"
+  },
+  "Alsace": {
+   "en": "Alsace",
+   "ru": "Эльзас"
+  },
+  "Hellas": {
+   "en": "Hellas",
+   "ru": "Греция"
+  },
+  "Lombardy": {
+   "en": "Lombardy",
+   "ru": "Ломбардия"
+  },
+  "Muscovy": {
+   "en": "Muscovy",
+   "ru": "Москва"
+  },
+  "Bretagne": {
+   "en": "Bretagne",
+   "ru": "Бретань"
+  },
+  "Arkhangelsk": {
+   "en": "Arkhangelsk",
+   "ru": "Архангельск"
+  },
+  "Olonets": {
+   "en": "Olonets",
+   "ru": "Олонец"
+  },
+  "Vladimir": {
+   "en": "Vladimir",
+   "ru": "Владимир"
+  },
+  "Tver": {
+   "en": "Tver",
+   "ru": "Тверь"
+  },
+  "Kazan": {
+   "en": "Kazan",
+   "ru": "Казань"
+  },
+  "Iaroslavl": {
+   "en": "Iaroslavl",
+   "ru": "Ярославль"
+  },
+  "Ryazan": {
+   "en": "Ryazan",
+   "ru": "Рязань"
+  },
+  "Ufa": {
+   "en": "Ufa",
+   "ru": "Уфа"
+  },
+  "Tambov": {
+   "en": "Tambov",
+   "ru": "Тамбов"
+  },
+  "Voronezh": {
+   "en": "Voronezh",
+   "ru": "Воронеж"
+  },
+  "Saratov": {
+   "en": "Saratov",
+   "ru": "Саратов"
+  },
+  "Volgograd": {
+   "en": "Volgograd",
+   "ru": "Царицын"
+  },
+  "Lugansk": {
+   "en": "Lugansk",
+   "ru": "Луганск"
+  },
+  "Perjaslavl": {
+   "en": "Perjaslavl",
+   "ru": "Переяславль"
+  },
+  "Azov": {
+   "en": "Azov",
+   "ru": "Азов"
+  },
+  "Crimea": {
+   "en": "Crimea",
+   "ru": "Крым"
+  },
+  "Georgia": {
+   "en": "Georgia",
+   "ru": "Грузия"
+  },
+  "Kuban": {
+   "en": "Kuban",
+   "ru": "Кубань"
+  },
+  "Armenia": {
+   "en": "Armenia",
+   "ru": "Армения"
+  },
+  "Rum": {
+   "en": "Rum",
+   "ru": "Румелия"
+  },
+  "Kurdistan": {
+   "en": "Kurdistan",
+   "ru": "Курдистан"
+  },
+  "Cappadocia": {
+   "en": "Cappadocia",
+   "ru": "Каппадокия"
+  },
+  "Antioch": {
+   "en": "Antioch",
+   "ru": "Антиохия"
+  },
+  "Kilikia": {
+   "en": "Kilikia",
+   "ru": "Киликия"
+  },
+  "Cyprus": {
+   "en": "Cyprus",
+   "ru": "Кипр"
+  },
+  "Tunisia": {
+   "en": "Tunis",
+   "ru": "Тунис"
+  },
+  "Lebanon": {
+   "en": "Lebanon",
+   "ru": "Левант"
+  },
+  "Al Djazair": {
+   "en": "Al Djazair",
+   "ru": "Эль-Джазайр"
+  },
+  "Oran": {
+   "en": "Oran",
+   "ru": "Оран"
+  },
+  "Fez": {
+   "en": "Fez",
+   "ru": "Фес"
+  },
+  "Tangiers": {
+   "en": "Tangiers",
+   "ru": "Танжер"
+  },
+  "Jordan": {
+   "en": "Jordan",
+   "ru": "Иордания"
+  },
+  "Tripoli": {
+   "en": "Tripoli",
+   "ru": "Триполи"
+  },
+  "Palestina": {
+   "en": "Palestina",
+   "ru": "Палестина"
+  },
+  "Benghazi": {
+   "en": "Benghazi",
+   "ru": "Бенгази"
+  },
+  "West Sahara": {
+   "en": "West Sahara",
+   "ru": "Западная Сахара"
+  },
+  "Cyrenaica": {
+   "en": "Cyrenaica",
+   "ru": "Киренаика"
+  },
+  "East Sahara": {
+   "en": "East Sahara",
+   "ru": "Восточная Сахара"
+  },
+  "Al Alamein": {
+   "en": "El Alamein",
+   "ru": "Эль Аламейн"
+  },
+  "Cairo": {
+   "en": "Cairo",
+   "ru": "Каир"
+  },
+  "Alexandria": {
+   "en": "Alexandria",
+   "ru": "Александрия"
+  },
+  "Sinai": {
+   "en": "Sinai",
+   "ru": "Синай"
+  },
+  "Marakesh": {
+   "en": "Marakesh",
+   "ru": "Марракеш"
+  },
+  "Estonia": {
+   "en": "Estonia",
+   "ru": "Эстония"
+  },
+  "Finland": {
+   "en": "Finland",
+   "ru": "Суоми"
+  },
+  "Svealand": {
+   "en": "Svealand",
+   "ru": "Свеаланд"
+  },
+  "Zeta": {
+   "en": "Zeta",
+   "ru": "Зета"
+  },
+  "Hannover": {
+   "en": "Mecklenburg",
+   "ru": "Мекленбург"
+  },
+  "Hungaria": {
+   "en": "Hungaria",
+   "ru": "Венгрия"
+  },
+  "Trebizond": {
+   "en": "Trebizond",
+   "ru": "Трапезунд"
+  },
+  "Lisbon": {
+   "en": "Lisbon",
+   "ru": "Лиссабон"
+  },
+  "Auvergne": {
+   "en": "Auvergne",
+   "ru": "Овернь"
+  },
+  "Pfalz": {
+   "en": "Pfalz",
+   "ru": "Пфальц"
+  },
+  "Wurtemberg": {
+   "en": "Nassau",
+   "ru": "Вюртемберг"
+  },
+  "Nassau": {
+   "en": "Franconia",
+   "ru": "Нассау"
+  },
+  "Kurland": {
+   "en": "Courland",
+   "ru": "Курляндия"
+  },
+  "Vilnus": {
+   "en": "Vilnus",
+   "ru": "Вильнюс"
+  },
+  "Galicia": {
+   "en": "Galicia",
+   "ru": "Галиция"
+  },
+  "Carinthia": {
+   "en": "Carinthia",
+   "ru": "Каринтия"
+  },
+  "Lviv": {
+   "en": "Lviv",
+   "ru": "Львов"
+  },
+  "Karelia": {
+   "en": "Karelia",
+   "ru": "Карелия"
+  },
+  "Syria": {
+   "en": "Syria",
+   "ru": "Сирия"
+  },
+  "Skaane": {
+   "en": "Scania",
+   "ru": "Скаане"
+  },
+  "Hordaland": {
+   "en": "Hordaland",
+   "ru": "Хордаланн"
+  }
+ },
+ "kingdoms": {
+  "England": {
+   "en": "England",
+   "ru": "Англия"
+  },
+  "Ireland": {
+   "en": "Ireland",
+   "ru": "Ирландия"
+  },
+  "Spain": {
+   "en": "Spain",
+   "ru": "Испания"
+  },
+  "France": {
+   "en": "France",
+   "ru": "Франция"
+  },
+  "Germany": {
+   "en": "Germany",
+   "ru": "Германия"
+  },
+  "Italy": {
+   "en": "Italy",
+   "ru": "Италия"
+  },
+  "Papacy": {
+   "en": "Papacy",
+   "ru": "Ватикан"
+  },
+  "Danemark": {
+   "en": "Denmark",
+   "ru": "Дания"
+  },
+  "Norway": {
+   "en": "Norway",
+   "ru": "Норвегия"
+  },
+  "Croatia": {
+   "en": "Croatia",
+   "ru": "Хорватия"
+  },
+  "Bulgaria": {
+   "en": "Bulgaria",
+   "ru": "Болгария"
+  },
+  "Byzantia": {
+   "en": "Byzantia",
+   "ru": "Византия"
+  },
+  "Poland": {
+   "en": "Poland",
+   "ru": "Польша"
+  },
+  "Hungary": {
+   "en": "Hungary",
+   "ru": "Венгрия"
+  },
+  "Lithuania": {
+   "en": "Lithuania",
+   "ru": "Литва"
+  },
+  "Kiev": {
+   "en": "Kiev",
+   "ru": "Киев"
+  },
+  "Cordoba": {
+   "en": "Cordoba",
+   "ru": "Кордова"
+  },
+  "Leon": {
+   "en": "Leon",
+   "ru": "Леон"
+  },
+  "Fatimids": {
+   "en": "Fatimids",
+   "ru": "Египет"
+  },
+  "Abassids": {
+   "en": "Abbassids",
+   "ru": "Аравия"
+  },
+  "Berbers": {
+   "en": "Berbers",
+   "ru": "Берберия"
+  },
+  "Georgia": {
+   "en": "Georgia",
+   "ru": "Грузия"
+  },
+  "Pechenegs": {
+   "en": "Pechenegs",
+   "ru": "Таврия"
+  },
+  "Kazan": {
+   "en": "Kazan",
+   "ru": "Казань"
+  },
+  "Khazars": {
+   "en": "Khazars",
+   "ru": "Хазария"
+  },
+  "Wessex": {
+   "en": "Wessex",
+   "ru": "Уэссекс"
+  },
+  "York": {
+   "en": "York",
+   "ru": "Йорк"
+  },
+  "Normandy": {
+   "en": "Normandy",
+   "ru": "Нормандия"
+  },
+  "Wales": {
+   "en": "Wales",
+   "ru": "Уэльс"
+  },
+  "Brittany": {
+   "en": "Brittany",
+   "ru": "Бретань"
+  },
+  "Armenia": {
+   "en": "Armenia",
+   "ru": "Армения"
+  },
+  "Lotharingia": {
+   "en": "Lotharingia",
+   "ru": "Лотарингия"
+  },
+  "Pamplona": {
+   "en": "Pamplona",
+   "ru": "Памплона"
+  },
+  "Burgundy": {
+   "en": "Burgundy",
+   "ru": "Бургундия"
+  },
+  "Ulster": {
+   "en": "Ulster",
+   "ru": "Ольстер"
+  },
+  "Lothian": {
+   "en": "Lothian",
+   "ru": "Лотиан"
+  },
+  "Highlands": {
+   "en": "Highlands",
+   "ru": "Хайленд"
+  },
+  "Sicily": {
+   "en": "Sicily",
+   "ru": "Сицилия"
+  },
+  "Bohemia": {
+   "en": "Bohemia",
+   "ru": "Богемия"
+  },
+  "Zeta": {
+   "en": "Zeta",
+   "ru": "Зета"
+  },
+  "Bosnia": {
+   "en": "Bosnia",
+   "ru": "Босния"
+  },
+  "Zirid": {
+   "en": "Zirid",
+   "ru": "Алжир"
+  },
+  "Zenata": {
+   "en": "Zenata",
+   "ru": "Зената"
+  },
+  "Anglia": {
+   "en": "East Anglia",
+   "ru": "Англия"
+  },
+  "Muscovy": {
+   "en": "Muscovy",
+   "ru": "Москва"
+  },
+  "Novgorod": {
+   "en": "Novgorod",
+   "ru": "Новгород"
+  },
+  "Suzdal": {
+   "en": "Suzdal",
+   "ru": "Суздаль"
+  },
+  "Leinster": {
+   "en": "Leinster",
+   "ru": "Ленстер"
+  },
+  "Munster": {
+   "en": "Munster",
+   "ru": "Манстер"
+  },
+  "Sweden": {
+   "en": "Sweden",
+   "ru": "Швеция"
+  },
+  "Scotland": {
+   "en": "Scotland",
+   "ru": "Шотландия"
+  },
+  "Castilia": {
+   "en": "Castilia",
+   "ru": "Кастилия"
+  },
+  "Aragon": {
+   "en": "Aragon",
+   "ru": "Арагон"
+  },
+  "Switzerland": {
+   "en": "Switzerland",
+   "ru": "Швейцария"
+  },
+  "Serbia": {
+   "en": "Serbia",
+   "ru": "Сербия"
+  },
+  "Nicaea": {
+   "en": "Nicaea",
+   "ru": "Никея"
+  },
+  "Almohads": {
+   "en": "Almohads",
+   "ru": "Мавритания"
+  },
+  "Teuton order": {
+   "en": "Teutonic Order",
+   "ru": "Ливония"
+  },
+  "Naples": {
+   "en": "Naples",
+   "ru": "Неаполь"
+  },
+  "Portugal": {
+   "en": "Portugal",
+   "ru": "Португалия"
+  },
+  "Tunisia": {
+   "en": "Tunis",
+   "ru": "Тунис"
+  },
+  "Jerusalem": {
+   "en": "Jerusalem",
+   "ru": "Иерусалим"
+  },
+  "Cyprus": {
+   "en": "Cyprus",
+   "ru": "Кипр"
+  },
+  "Damask": {
+   "en": "Damask",
+   "ru": "Дамаск"
+  },
+  "Antioch": {
+   "en": "Antioch",
+   "ru": "Антиохия"
+  },
+  "Seljuks": {
+   "en": "Seljuks",
+   "ru": "Анатолия"
+  },
+  "Golden Horde": {
+   "en": "Golden Horde",
+   "ru": "Орда"
+  },
+  "Ryazan": {
+   "en": "Ryazan",
+   "ru": "Рязань"
+  },
+  "Bagdad": {
+   "en": "Baghdad",
+   "ru": "Багдад"
+  },
+  "Syria": {
+   "en": "Syria",
+   "ru": "Сирия"
+  },
+  "Cumans": {
+   "en": "Cumans",
+   "ru": "Дешт-Кипчак"
+  },
+  "Pomerania": {
+   "en": "Pomerania",
+   "ru": "Померания"
+  },
+  "Epir": {
+   "en": "Epir",
+   "ru": "Эпир"
+  },
+  "Latins": {
+   "en": "Latins",
+   "ru": "Романия"
+  },
+  "Saloniki": {
+   "en": "Saloniki",
+   "ru": "Салоники"
+  },
+  "Athens": {
+   "en": "Athens",
+   "ru": "Греция"
+  },
+  "Trebizond": {
+   "en": "Trebizond",
+   "ru": "Трапезунд"
+  },
+  "Venice": {
+   "en": "Venice",
+   "ru": "Венеция"
+  },
+  "Genoa": {
+   "en": "Genoa",
+   "ru": "Генуя"
+  },
+  "Navarra": {
+   "en": "Navarre",
+   "ru": "Наварра"
+  },
+  "Tuscany": {
+   "en": "Tuscany",
+   "ru": "Тоскана"
+  },
+  "Turnovo": {
+   "en": "Turnovo",
+   "ru": "Тырново"
+  },
+  "Moldavia": {
+   "en": "Moldavia",
+   "ru": "Молдавия"
+  },
+  "Wallachia": {
+   "en": "Wallachia",
+   "ru": "Валахия"
+  },
+  "Epirus": {
+   "en": "Epirus",
+   "ru": "Эпир"
+  },
+  "Granada": {
+   "en": "Granada",
+   "ru": "Гранада"
+  },
+  "Morocco": {
+   "en": "Morocco",
+   "ru": "Марокко"
+  },
+  "Fez": {
+   "en": "Fez",
+   "ru": "Фес"
+  },
+  "Algeires": {
+   "en": "Algeira",
+   "ru": "Алжир"
+  },
+  "Mameluks": {
+   "en": "Mameluks",
+   "ru": "Египет"
+  },
+  "Ilkhanids": {
+   "en": "Ilkhanids",
+   "ru": "Персия"
+  },
+  "Karaman": {
+   "en": "Karaman",
+   "ru": "Караман"
+  },
+  "Ottomans": {
+   "en": "Ottomans",
+   "ru": "Порта"
+  },
+  "Smolensk": {
+   "en": "Smolensk",
+   "ru": "Смоленск"
+  },
+  "Finland": {
+   "en": "Finland",
+   "ru": "Суоми"
+  },
+  "Hannover": {
+   "en": "Mecklenburg",
+   "ru": "Мекленбург"
+  },
+  "Brandenburg": {
+   "en": "Brandenburg",
+   "ru": "Бранденбург"
+  },
+  "Austria": {
+   "en": "Austria",
+   "ru": "Австрия"
+  },
+  "Bdin": {
+   "en": "Bdin",
+   "ru": "Бдин"
+  },
+  "Dobrudzha": {
+   "en": "Dobrudzha",
+   "ru": "Добруджа"
+  },
+  "Savoy": {
+   "en": "Savoy",
+   "ru": "Савой"
+  },
+  "Lombardy": {
+   "en": "Lombardy",
+   "ru": "Ломбардия"
+  },
+  "Gelre": {
+   "en": "Gelre",
+   "ru": "Гельдерн"
+  },
+  "Palatinat": {
+   "en": "Palatinat",
+   "ru": "Палатинат"
+  },
+  "Provance": {
+   "en": "Provance",
+   "ru": "Прованс"
+  }
+ },
+ "periods": {
+  "800": {
+   "en": "Early Medieval (around 1000 AD)",
+   "ru": "Темные века (X-XI века)"
+  },
+  "1000": {
+   "en": "High Medieval (around 1200 AD)",
+   "ru": "Средневековье (XII-XIII века)"
+  },
+  "1200": {
+   "en": "Late Medieval (around 1350 AD)",
+   "ru": "Возрождение (XIV век)"
+  }
+ },
+ "ui_strings": {
+  "advantages_dlg;advantages_caption": {
+   "en": "Kingdom Advantages",
+   "ru": "Преимущества державы",
+   "src": "Texts/ui/advantages_dlg.txt"
+  },
+  "advantages_dlg;close": {
+   "en": "&Close",
+   "ru": "&Закрыть",
+   "src": "Texts/ui/advantages_dlg.txt"
+  },
+  "battle bonus;no_bonus": {
+   "en": "no@@bonus",
+   "ru": "бонусов@@нет",
+   "src": "Texts/ui/battle bonus.txt"
+  },
+  "battleviewui;morale_txt": {
+   "en": "%d",
+   "ru": "%d",
+   "src": "Texts/ui/battleviewui.ini"
+  },
+  "battleviewui;morale_txtmax": {
+   "en": "%d",
+   "ru": "%d",
+   "src": "Texts/ui/battleviewui.ini"
+  },
+  "battleviewui;morale_txtsep": {
+   "en": "/",
+   "ru": "/",
+   "src": "Texts/ui/battleviewui.ini"
+  },
+  "battleviewui;multiple_squads": {
+   "en": "Multiple squads.",
+   "ru": "Несколько отрядов.",
+   "src": "Texts/ui/battleviewui.ini"
+  },
+  "black_tape;menu": {
+   "en": "&Menu",
+   "ru": "&Меню",
+   "src": "Texts/ui/black_tape;2.txt"
+  },
+  "black_tape;press_space": {
+   "en": "Press %1space bar% to skip the introduction",
+   "ru": "Нажмите %1пробел%, чтобы пропустить вступление",
+   "src": "Texts/ui/black_tape.txt"
+  },
+  "black_tape;topt_you_loose": {
+   "en": "You lost the game",
+   "ru": "Вы проиграли",
+   "src": "Texts/ui/black_tape;2.txt"
+  },
+  "black_tape;topt_you_win": {
+   "en": "You have won the game",
+   "ru": "Вы победили",
+   "src": "Texts/ui/black_tape;2.txt"
+  },
+  "books;back": {
+   "en": "&Back",
+   "ru": "&Назад",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books in kingdom": {
+   "en": "Total Books",
+   "ru": "Книги",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books in kingdom_desc": {
+   "en": "Available books within kingdom",
+   "ru": "Доступные в государстве книги",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books religion neg": {
+   "en": "Religion (%%3%d%%%%%%)",
+   "ru": "Религия (%%3%d%%%%%%)",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books religion pos": {
+   "en": "Religion (%%4+%d%%%%%%)",
+   "ru": "Религия (%%4+%d%%%%%%)",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books religion q neg": {
+   "en": "%%3%d%%",
+   "ru": "%%3%d%%",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books religion q pos": {
+   "en": "%%4%d%%",
+   "ru": "%%4%d%%",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books religion q zero": {
+   "en": "-",
+   "ru": "-",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;books religion zero": {
+   "en": "Religion (%d%%%%)",
+   "ru": "Религия (%d%%%%)",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;clerics": {
+   "en": "Clerics",
+   "ru": "Священнослужители",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;clerics_desc": {
+   "en": "All books that have currently been written by your Clerics in the towns.",
+   "ru": "Все книги, созданные на настоящий момент городскими священнослужителями.",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;libraries": {
+   "en": "Libraries",
+   "ru": "Библиотеки",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;libraries_desc": {
+   "en": "All books that have currently been written in your towns' libraries.",
+   "ru": "Книги, создаваемые на настоящий момент в библиотеках вашего государства.",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;religion": {
+   "en": "Religion",
+   "ru": "Религия",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;religion_desc": {
+   "en": "Additional bonus of books that is affected by your kingdom's religion.",
+   "ru": "Бонус вашей религии.",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;title": {
+   "en": "Kingdom Books",
+   "ru": "Книги %4<KINGDOM:gen>%",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;total production": {
+   "en": "Books Currently Written",
+   "ru": "Всего создается книг",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;towns": {
+   "en": "Towns",
+   "ru": "Города",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;towns_desc": {
+   "en": "All books that have currently been written in your provinces' towns.",
+   "ru": "Книги, создаваемые на настоящий момент в скрипториях ваших городов.",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;universities": {
+   "en": "Universities",
+   "ru": "Университеты",
+   "src": "Texts/ui/books.ini"
+  },
+  "books;universities_desc": {
+   "en": "All books that have currently been written in your towns' universities.",
+   "ru": "Книги, создаваемые на настоящий момент в университетах вашего государства.",
+   "src": "Texts/ui/books.ini"
+  },
+  "buildingsui;build": {
+   "en": "&Build",
+   "ru": "&Построить",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;building event icon": {
+   "en": "Building <BUILDING_NAME>",
+   "ru": "Идет строительство: <BUILDING_NAME>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;building event icon realm": {
+   "en": "<gold>(<REALM>)",
+   "ru": "<gold>(<REALM>)",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;building txt": {
+   "en": "Building:",
+   "ru": "Строим:",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;empty_description": {
+   "en": "Click to view available constructions!",
+   "ru": "Щелкните, чтобы увидеть список доступных зданий!",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;empty_title": {
+   "en": "Empty building slot",
+   "ru": "Свободная ячейка",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_build_description": {
+   "en": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "ru": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_build_title": {
+   "en": "<BUILDING_NAME> <BUILDING_COST>",
+   "ru": "<BUILDING_NAME> <BUILDING_COST>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_cancelupgrade_description": {
+   "en": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "ru": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_cancelupgrade_title": {
+   "en": "Cancel the Upgrade to <BUILDING_NAME>",
+   "ru": "Отменить улучшение: <BUILDING_NAME>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_delete_description": {
+   "en": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "ru": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_delete_title": {
+   "en": "Remove <BUILDING_NAME>",
+   "ru": "Убрать: <BUILDING_NAME>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_fb_title": {
+   "en": "Force to build <BUILDING_NAME> <BUILDING_COST>",
+   "ru": "Форсировать строительство: <BUILDING_NAME> <BUILDING_COST>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_normal_description": {
+   "en": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "ru": "<BUILDING_DESCRIPTION><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_normal_title": {
+   "en": "<BUILDING_NAME>",
+   "ru": "<BUILDING_NAME>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_upgrade_description": {
+   "en": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "ru": "<BUILDING_DESCRIPTION><BUILDING_REQ><BUILDING_PRODUCTION><BUILDING_BONUSES>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;help_upgrade_title": {
+   "en": "Upgrade to <BUILDING_NAME> <BUILDING_COST>",
+   "ru": "Улучшить до: <BUILDING_NAME> <BUILDING_COST>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;percentage": {
+   "en": "%d%%%%",
+   "ru": "%d%%%%",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;surfs txt": {
+   "en": "%d/%d",
+   "ru": "%d/%d",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;upgrading event icon": {
+   "en": "Upgrading <BUILDING_NAME>",
+   "ru": "Идет улучшение: <BUILDING_NAME>",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;upgrading event icon relm": {
+   "en": "<gold>(<REALM>)",
+   "ru": "<gold>(<REALM>)",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;upgrading txt": {
+   "en": "Upgrading:",
+   "ru": "Строим:",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;wndavailtxt": {
+   "en": "Available Improvements",
+   "ru": "Доступные улучшения",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "buildingsui;wndtxt": {
+   "en": "Town Improvements",
+   "ru": "Улучшения города",
+   "src": "Texts/ui/buildingsui.ini"
+  },
+  "castle_world_view;buy_army_caption": {
+   "en": "Buy Army",
+   "ru": "Нанять армию",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;buy_army_local_realm": {
+   "en": "Local Units",
+   "ru": "<REALM:ish> отряды",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;buy_army_special_kingdom": {
+   "en": "Kingdom Special Units",
+   "ru": "<KINGDOM:ish> отряды",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;buy_army_special_realm": {
+   "en": "Local Special Units",
+   "ru": "Элитные отряды провинции",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;buy_siege_caption": {
+   "en": "Equip Siege Weaponry",
+   "ru": "Осадные машины",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;buy_siege_kingdom": {
+   "en": "Siege Weaponry of <KINGDOM>",
+   "ru": "Осадные машины <KINGDOM:gen>",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;food_army_txt": {
+   "en": "%d/%d",
+   "ru": "%d/%d",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;food_realm_txt": {
+   "en": "%d/%d",
+   "ru": "%d/%d",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;icons_qneg": {
+   "en": "%d",
+   "ru": "%d",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;icons_qpos": {
+   "en": "%d",
+   "ru": "%d",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;icons_qzero": {
+   "en": "-",
+   "ru": "-",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;no marshal": {
+   "en": "No Marshal is currently deployed in this town.",
+   "ru": "В этом городе нет полководца.",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;realm_name": {
+   "en": "<PROVINCE>",
+   "ru": "<PROVINCE>",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;realm_province": {
+   "en": "(<REALM>)",
+   "ru": "(<REALM>)",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "castle_world_view;rr_txt": {
+   "en": "%d%%%%",
+   "ru": "%d%%%%",
+   "src": "Texts/ui/castle_world_view.ini"
+  },
+  "conv_realm;taking_town": {
+   "en": "Taking over the town's authority",
+   "ru": "Взять власть над городом",
+   "src": "Texts/ui/conv_realm.txt"
+  },
+  "creategame_wnd;2_players": {
+   "en": "2",
+   "ru": "2",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;4_players": {
+   "en": "4",
+   "ru": "4",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;6_players": {
+   "en": "6",
+   "ru": "6",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;back": {
+   "en": "Cancel",
+   "ru": "Отменить",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;castle_assault": {
+   "en": "Town Assault",
+   "ru": "Городские бои",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;gamename": {
+   "en": "Game name",
+   "ru": "Название игры",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;gamepsw": {
+   "en": "Password",
+   "ru": "Пароль",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;historical": {
+   "en": "Historical Battle",
+   "ru": "Историческое сражение",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;initname": {
+   "en": "%s's game",
+   "ru": "Король %s",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;locked": {
+   "en": "Locked",
+   "ru": "Закрыто",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_choose": {
+   "en": "Choose a map",
+   "ru": "Выберите карту",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_create": {
+   "en": "Create",
+   "ru": "Создать",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_create_title": {
+   "en": "Create Game",
+   "ru": "Создать игру",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_gamespy_title": {
+   "en": "Create GameSpy Game",
+   "ru": "Игра через GameSpy",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_gametypes": {
+   "en": "Choose game type",
+   "ru": "Выберите тип игры",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_inet_title": {
+   "en": "Create Internet Game",
+   "ru": "Игра через Интернет",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;mulipl_lan_title": {
+   "en": "Create LAN Game",
+   "ru": "Игра по локальной сети",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;number_players": {
+   "en": "Number of players",
+   "ru": "Количество игроков",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;open_field": {
+   "en": "Open Battlefield",
+   "ru": "Чистое поле",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "creategame_wnd;towers": {
+   "en": "King of Towers",
+   "ru": "Царь Башен",
+   "src": "Texts/ui/creategame_wnd.txt"
+  },
+  "custommap;back": {
+   "en": "BACK",
+   "ru": "Назад",
+   "src": "Texts/ui/custommap.txt"
+  },
+  "custommap;play": {
+   "en": "PLAY",
+   "ru": "ИГРАТЬ",
+   "src": "Texts/ui/custommap.txt"
+  },
+  "dialogs;dlg_mp_cancel": {
+   "en": "Cancel",
+   "ru": "Отменить",
+   "src": "Texts/ui/Dialogs.txt"
+  },
+  "dialogs;dlg_mp_ok": {
+   "en": "Ok",
+   "ru": "Ок",
+   "src": "Texts/ui/Dialogs.txt"
+  },
+  "dialogs;dlg_pass_note": {
+   "en": "Enter a password to join this game",
+   "ru": "Введите пароль, чтобы присоединиться к этой игре",
+   "src": "Texts/ui/Dialogs.txt"
+  },
+  "dialogs;dlg_pass_title": {
+   "en": "This game is protected",
+   "ru": "Эта игра защищена",
+   "src": "Texts/ui/Dialogs.txt"
+  },
+  "election;abstain": {
+   "en": "&Abstain",
+   "ru": "&Воздержаться",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;accept": {
+   "en": "&Accept",
+   "ru": "&Принять",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;close": {
+   "en": "&Close",
+   "ru": "&Закрыть",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;continue": {
+   "en": "&Continue...",
+   "ru": "&Продолжать...",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;deccline": {
+   "en": "&Decline",
+   "ru": null,
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;decline": {
+   "en": null,
+   "ru": "&Отказаться",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;election_caption": {
+   "en": "Vote for Emperor of Europe!",
+   "ru": "Избрание императора всей Европы!",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;election_end_caption": {
+   "en": "No Emperor!",
+   "ru": "Император не избран!",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;greatnations_caption": {
+   "en": "The Most Powerful Kingdoms!",
+   "ru": "Самые могущественные государства!",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;next": {
+   "en": "&Next ruler",
+   "ru": "&Следующий монарх",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;plr_vote": {
+   "en": "I, <TITLE1:cap> <NAME1> of <KINGDOM1>, vote for:",
+   "ru": "Я, <NAME1>, <TITLE1:base> <KINGDOM1:gen>, отдаю свой голос:",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_alliance": {
+   "en": "<KINGDOM1> likes <KINGDOM2> because they are currently in an alliance.",
+   "ru": "<KINGDOM1> поддерживает <KINGDOM2:acc>, поскольку в настоящий момент эти страны являются союзниками.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_army_bad": {
+   "en": "<KINGDOM1> despises the inability of <KINGDOM2> to create a stronger military force.",
+   "ru": "<KINGDOM1> презирает <KINGDOM2:acc> за неспособность создать настоящую армию.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_army_good": {
+   "en": "<KINGDOM1> is awed by the greater military might of <KINGDOM2>!",
+   "ru": "<KINGDOM1> благоговеет перед военной мощью <KINGDOM2:gen>!",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_marriage": {
+   "en": "<KINGDOM1> likes <KINGDOM2> because of the ties between their royal families.",
+   "ru": "<KINGDOM1> поддерживает <KINGDOM2:acc>, так как правящие дома этих стран состоят в родстве.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_religion": {
+   "en": "<KINGDOM1> likes <KINGDOM2> because they share a common religion.",
+   "ru": "<KINGDOM1> поддерживает <KINGDOM2:acc>, поскольку эти страны исповедуют одну религию.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_territory_bad": {
+   "en": "<KINGDOM1> is ill disposed to <KINGDOM2> because of the meagre size of its territory.",
+   "ru": "<KINGDOM1> не воспринимает <KINGDOM2:acc> всерьез из-за их небольшой территории.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_territory_good": {
+   "en": "<KINGDOM1> respects <KINGDOM2> for its larger territory.",
+   "ru": "<KINGDOM1> уважает <KINGDOM2:acc> за огромную территорию.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_vassal": {
+   "en": "<KINGDOM1> likes <KINGDOM2> because <KINGDOM1> is a vassal of <KINGDOM2>.",
+   "ru": "<KINGDOM1> поддерживает <KINGDOM2:acc>, поскольку <KINGDOM1> является вассалом <KINGDOM2:gen>.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;reason_war": {
+   "en": "<KINGDOM1> dislikes <KINGDOM2> because of the war they are engaged in.",
+   "ru": "<KINGDOM1> отказывает <KINGDOM2:dat> в поддержке из-за войны между этими странами.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;result": {
+   "en": "&View result",
+   "ru": "&Итоги голосования",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;tmp_i_vote": {
+   "en": "I, <TITLE1:cap> <NAME1> of <KINGDOM1>, vote for <TITLE2:cap> <NAME2> of <KINGDOM2>.",
+   "ru": "Я, <NAME1>, <TITLE1:base> <KINGDOM1:gen>, отдаю свой голос за <TITLE2:gen> <KINGDOM2:gen>.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;tmp_i_vote_abs": {
+   "en": "I, <TITLE1:cap> <NAME1> of <KINGDOM1>, abstain from voting.",
+   "ru": "Я, <NAME1>, <TITLE1:base> <KINGDOM1:gen>, воздерживаюсь от голосования.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;tmp_i_vote_against": {
+   "en": "I, <TITLE1:cap> <NAME1> of <KINGDOM1>, vote against <TITLE2:cap> <NAME2> of <KINGDOM2>.",
+   "ru": "Я, <NAME1>, <TITLE1:base> <KINGDOM1:gen>, голосую против <TITLE2:gen> <KINGDOM2:gen>.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;tmp_we_vote": {
+   "en": "We, the kings of the remaining kingdoms, vote for <TITLE2:cap> <NAME2> of <KINGDOM2>.",
+   "ru": "Мы, монархи Европы, выбираем <TITLE2:acc> <KINGDOM2:gen>.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;tmp_we_vote_abs": {
+   "en": "We, the kings of the remaining kingdoms, abstain from voting.",
+   "ru": "Мы, монархи Европы, воздерживаемся от голосования.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;tmp_we_vote_against": {
+   "en": "We, the kings of the remaining kingdoms, vote against <TITLE2:cap> <NAME2> of <KINGDOM2>.",
+   "ru": "Мы, монархи Европы, голосуем против <TITLE2:gen> <KINGDOM2:gen>.",
+   "src": "Texts/ui/Election.ini"
+  },
+  "election;wnd_title": {
+   "en": "The Ultimate Emperor of Europe",
+   "ru": "Император всей Европы",
+   "src": "Texts/ui/Election.ini"
+  },
+  "endgamewnd;btn_continue": {
+   "en": "Continue...",
+   "ru": "Далее...",
+   "src": "Texts/ui/endgamewnd.txt"
+  },
+  "endgamewnd;btn_disconnect": {
+   "en": "Disconnect",
+   "ru": "Отключиться",
+   "src": "Texts/ui/endgamewnd.txt"
+  },
+  "endgamewnd;defeat": {
+   "en": "Defeat!",
+   "ru": "Поражение!",
+   "src": "Texts/ui/endgamewnd.txt"
+  },
+  "endgamewnd;end_retire.bmp": {
+   "en": "%1Y%ou have chosen to leave us, my %1L%ord?@@& @@%1R%est now, we shall await your return.",
+   "ru": "&Вы покидаете нас, мой &господин?@@& @@&Что же, идите. Мы будем ждать вашего возвращения.",
+   "src": "Texts/ui/endgamewnd.txt"
+  },
+  "endgamewnd;retire": {
+   "en": "Retirement!",
+   "ru": "Отставка!",
+   "src": "Texts/ui/endgamewnd.txt"
+  },
+  "endgamewnd;victory": {
+   "en": "Victory!",
+   "ru": "Победа!",
+   "src": "Texts/ui/endgamewnd.txt"
+  },
+  "enemyarmy;no_soldiers": {
+   "en": "No Soldiers",
+   "ru": "Солдат нет",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;rebel_fam": {
+   "en": "Famous Rebel",
+   "ru": "Знаменитый бунтарь",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;rebel_loc": {
+   "en": "Local Rebel",
+   "ru": "Местный бунтарь",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;rebel_loy": {
+   "en": "<KINGDOM:ish> loyalists",
+   "ru": "<KINGDOM:ish> лоялисты",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;soldiers": {
+   "en": "Soldiers",
+   "ru": "Солдаты",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;state_ally": {
+   "en": "(ally)",
+   "ru": "(союз)",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;state_neutral": {
+   "en": "(neutral)",
+   "ru": "(нейтралитет)",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyarmy;state_war": {
+   "en": "(at war)",
+   "ru": "(война)",
+   "src": "Texts/ui/EnemyArmy.ini"
+  },
+  "enemyrumours;spyrep": {
+   "en": "Spy Report",
+   "ru": "Донесения шпионов",
+   "src": "Texts/ui/enemyrumours.txt"
+  },
+  "enemyrumours;title": {
+   "en": "Rumours",
+   "ru": "Слухи",
+   "src": "Texts/ui/enemyrumours.txt"
+  },
+  "enemyrumours;traderep": {
+   "en": "Merchant Report",
+   "ru": "Отчеты купцов",
+   "src": "Texts/ui/enemyrumours.txt"
+  },
+  "enemystats;ally": {
+   "en": "Allied with:",
+   "ru": "Союзники:",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;economy": {
+   "en": "Economy",
+   "ru": "Экономика",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;gold": {
+   "en": "In Treasury",
+   "ru": "В казне",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;income": {
+   "en": "Gold Income",
+   "ru": "Доход",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;power": {
+   "en": "Kingdom Power",
+   "ru": "Сила державы",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;provinces": {
+   "en": "Provinces",
+   "ru": "Провинции",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;relations": {
+   "en": "Relations",
+   "ru": "Дипломатический статус",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;rumors": {
+   "en": "Rumours",
+   "ru": "Слухи",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;trade": {
+   "en": "Trade Potential",
+   "ru": "Торговый потенциал",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;vassal": {
+   "en": "Vassals:",
+   "ru": "Вассалы:",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;vassalof": {
+   "en": "Vassal of:",
+   "ru": "Сеньор:",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "enemystats;war": {
+   "en": "At war with:",
+   "ru": "Противники:",
+   "src": "Texts/ui/enemystats.txt"
+  },
+  "entry_wnd;back": {
+   "en": "BACK",
+   "ru": "НАЗАД",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;ip": {
+   "en": "Your IP",
+   "ru": "Ваш IP",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;ip_adress_2_browse": {
+   "en": "IP address",
+   "ru": "IP адрес",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;mulipl_browse": {
+   "en": "Search address:",
+   "ru": "Искать по адресу:",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;mulipl_create": {
+   "en": "CREATE GAME",
+   "ru": "СОЗДАТЬ ИГРУ",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;mulipl_gamename": {
+   "en": "Game name",
+   "ru": "Название игры",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;mulipl_gamepsw": {
+   "en": "Game password",
+   "ru": "Пароль для игры",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;mulipl_gameslist": {
+   "en": "Games List",
+   "ru": "Перечень игр",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;mulipl_join": {
+   "en": "Join",
+   "ru": "Соединить",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;spy_gameslist_title": {
+   "en": "Open Games",
+   "ru": "Открытые игры",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;spy_joing": {
+   "en": "Join",
+   "ru": "Соединить",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;spy_sort_name": {
+   "en": "Name",
+   "ru": "Название",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;spy_sort_version": {
+   "en": "Ver.",
+   "ru": "Вер.",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "entry_wnd;tcp_title": {
+   "en": "Direct IP Games Found",
+   "ru": "Игры, найденные по IP",
+   "src": "Texts/ui/entry_wnd.txt"
+  },
+  "exoticswnd;caption": {
+   "en": "Import Exotic Goods",
+   "ru": "Импорт редких товаров",
+   "src": "Texts/ui/exoticswnd.ini"
+  },
+  "kingdominfodlg;title": {
+   "en": "Economy",
+   "ru": "Экономика",
+   "src": "Texts/ui/KingdomInfoDlg.txt"
+  },
+  "load_dlg;date": {
+   "en": "&Date",
+   "ru": "Дата",
+   "src": "Texts/ui/load_dlg.txt"
+  },
+  "load_dlg;game_load": {
+   "en": "&Saved Games",
+   "ru": "Сохраненные игры",
+   "src": "Texts/ui/load_dlg.txt"
+  },
+  "load_dlg;me_load": {
+   "en": "&Load",
+   "ru": "Загрузить",
+   "src": "Texts/ui/load_dlg.txt"
+  },
+  "load_dlg;name": {
+   "en": "&Name",
+   "ru": "Название",
+   "src": "Texts/ui/load_dlg.txt"
+  },
+  "lobby;attacker": {
+   "en": "Attacker",
+   "ru": "Атакующий",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;buy army": {
+   "en": "Purchase units",
+   "ru": "Нанять войска",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;cancel": {
+   "en": "Cancel",
+   "ru": "Отменить",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;canceled": {
+   "en": "The host has cancelled the game!",
+   "ru": "Игра отменена сервером.",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;canceled_cap": {
+   "en": "Game cancelled!",
+   "ru": "Игра отменена!",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;change team": {
+   "en": "Change team",
+   "ru": "Сменить команду",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;defender": {
+   "en": "Defender",
+   "ru": "Обороняющийся",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;kicked": {
+   "en": "%s has been kicked from the game!",
+   "ru": "%s удаляется из игры!",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;kicked_cap": {
+   "en": "Player kicked!",
+   "ru": "Игрок удален!",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;start": {
+   "en": "Start",
+   "ru": "Старт",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;you_kicked": {
+   "en": "You have been kicked from the game!",
+   "ru": "Вы были удалены из игры!",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "lobby;you_kicked_cap": {
+   "en": "Kicked!",
+   "ru": "Игрок удален!",
+   "src": "Texts/ui/lobby.txt"
+  },
+  "login;def_name": {
+   "en": "New Player",
+   "ru": "Новый игрок",
+   "src": "Texts/ui/login.txt"
+  },
+  "login;pick avatar": {
+   "en": "Choose Your Avatar",
+   "ru": "Выберите ваш портрет",
+   "src": "Texts/ui/login.txt"
+  },
+  "login;pick profile": {
+   "en": "Choose Profile",
+   "ru": "Выберите ваш профиль",
+   "src": "Texts/ui/login.txt"
+  },
+  "losedlg;game_restart": {
+   "en": "&Restart Game",
+   "ru": "&Начать сначала",
+   "src": "Texts/ui/losedlg.txt"
+  },
+  "losedlg;hide": {
+   "en": "&Hide",
+   "ru": "&Скрыть",
+   "src": "Texts/ui/losedlg.txt"
+  },
+  "losedlg;lose_title": {
+   "en": "&You &Lost!",
+   "ru": "&Вы &проиграли!",
+   "src": "Texts/ui/losedlg.txt"
+  },
+  "losedlg;quit": {
+   "en": "&Quit",
+   "ru": "&Выйти",
+   "src": "Texts/ui/losedlg.txt"
+  },
+  "main_game_toolbar;advantages": {
+   "en": "Kingdom Advantages",
+   "ru": "Преимущества державы",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;dynasty": {
+   "en": "Royal Dynasty",
+   "ru": "Правящая династия",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;economy": {
+   "en": "Kingdom Wealth",
+   "ru": "Казна державы",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;help": {
+   "en": "Royal Library",
+   "ru": "Королевская библиотека",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;menu": {
+   "en": "Menu",
+   "ru": "Меню",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;pol_map": {
+   "en": "Political View",
+   "ru": "Политический обзор",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;ranking": {
+   "en": "Kingdom Rankings",
+   "ru": "Ранжировка держав",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;realms": {
+   "en": "Province Overview",
+   "ru": "Обзор провинций",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "main_game_toolbar;religion": {
+   "en": "Religion",
+   "ru": "Религия",
+   "src": "Texts/ui/main_game_toolbar.txt"
+  },
+  "mainwnd;main_credits": {
+   "en": "CREDITS",
+   "ru": "Авторы",
+   "src": "Texts/ui/mainwnd.txt"
+  },
+  "mainwnd;main_learn": {
+   "en": "LEARN TO PLAY",
+   "ru": "Обучение",
+   "src": "Texts/ui/mainwnd.txt"
+  },
+  "mainwnd;main_multip": {
+   "en": "PLAY WITH FRIENDS",
+   "ru": "Игра по сети",
+   "src": "Texts/ui/mainwnd.txt"
+  },
+  "mainwnd;main_prefs": {
+   "en": "PREFERENCES",
+   "ru": "Настройки",
+   "src": "Texts/ui/mainwnd.txt"
+  },
+  "mainwnd;main_quit": {
+   "en": "EXIT",
+   "ru": "Выход",
+   "src": "Texts/ui/mainwnd.txt"
+  },
+  "mainwnd;main_single": {
+   "en": "PLAY ALONE",
+   "ru": "Один игрок",
+   "src": "Texts/ui/mainwnd.txt"
+  },
+  "mainwnd;userexists": {
+   "en": "A user with this name already exists!",
+   "ru": "Пользователь с таким именем уже зарегистрирован!",
+   "src": "Texts/ui/mainwnd;2.txt"
+  },
+  "menu_dlg;game_load": {
+   "en": "&Load &Saved Game",
+   "ru": "&Восстановить &игру",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;game_quit_menu": {
+   "en": "&Quit To &Main Menu",
+   "ru": "&Выход в &главное меню",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;game_quit_windows": {
+   "en": "&Quit To &Windows",
+   "ru": "&Выход в &Windows",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;game_restart": {
+   "en": "&Restart Game",
+   "ru": "&Начать сначала",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;game_retire": {
+   "en": "&Retire",
+   "ru": "&Отставка",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;game_save": {
+   "en": "&Save Game",
+   "ru": "&Сохранить игру",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;me_back": {
+   "en": "&Back",
+   "ru": "&Назад",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;menu_prefs": {
+   "en": "&Preferences",
+   "ru": "&Настройки",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;reinforce": {
+   "en": "&Reinforce",
+   "ru": "&Подкрепления",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;resume_battle": {
+   "en": "&Resume battle",
+   "ru": "&Продолжить битву",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;retreat": {
+   "en": "&Retreat",
+   "ru": "&Отступить",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg;zoom_out": {
+   "en": "&Zoom out",
+   "ru": "&Стратегический обзор",
+   "src": "Texts/ui/menu_dlg.txt"
+  },
+  "menu_dlg_new;game_load": {
+   "en": "Load saved game",
+   "ru": "Восстановить игру",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;game_quit_menu": {
+   "en": "Quit To Main Menu",
+   "ru": "Выйти в главное меню",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;game_quit_windows": {
+   "en": "Quit To Windows",
+   "ru": "Выйти в Windows",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;game_restart": {
+   "en": "Restart",
+   "ru": "Начать сначала",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;game_retire": {
+   "en": "Retire",
+   "ru": "Сложить корону",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;game_save": {
+   "en": "Save game",
+   "ru": "Сохранить игру",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;me_back": {
+   "en": "Back",
+   "ru": "Назад",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;menu_prefs": {
+   "en": "Preferences",
+   "ru": "Настройки",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;reinforce": {
+   "en": "Reinforce",
+   "ru": "Подкрепления",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;resume_battle": {
+   "en": "Resume battle",
+   "ru": "Продолжить сражение",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;retreat": {
+   "en": "Retreat",
+   "ru": "Отступать",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "menu_dlg_new;zoom_out": {
+   "en": "Zoom out",
+   "ru": "Стратегический обзор",
+   "src": "Texts/ui/menu_dlg_new.txt"
+  },
+  "message_dlg;goto": {
+   "en": "&Go to",
+   "ru": "&Где?",
+   "src": "Texts/ui/message_dlg.txt"
+  },
+  "message_pic_dlg;goto": {
+   "en": "&Go to",
+   "ru": "&Где?",
+   "src": "Texts/ui/message_pic_dlg.txt"
+  },
+  "mpentrywnd;back": {
+   "en": "BACK",
+   "ru": "НАЗАД",
+   "src": "Texts/ui/mpentrywnd.txt"
+  },
+  "mpentrywnd;gamespy": {
+   "en": "GAMESPY",
+   "ru": "GAMESPY",
+   "src": "Texts/ui/mpentrywnd.txt"
+  },
+  "mpentrywnd;local": {
+   "en": "LAN",
+   "ru": "LAN",
+   "src": "Texts/ui/mpentrywnd.txt"
+  },
+  "mpentrywnd;tcp_ip": {
+   "en": "INTERNET TCP/IP",
+   "ru": "INTERNET TCP/IP",
+   "src": "Texts/ui/mpentrywnd.txt"
+  },
+  "mpgamewnd;back": {
+   "en": "Back",
+   "ru": "Назад",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;mp_ready": {
+   "en": "&Ready",
+   "ru": "&Готов",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;mp_selectarmy": {
+   "en": "S&elect Army",
+   "ru": "В&ыбрать армию",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;mp_startgame": {
+   "en": "&Start Game",
+   "ru": "&Начать игру",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;mp_teamname1": {
+   "en": "Team 1",
+   "ru": "Команда 1",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;mp_teamname2": {
+   "en": "Team 2",
+   "ru": "Команда 2",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;ok": {
+   "en": "Ok",
+   "ru": "Ок",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;startgame": {
+   "en": "Starting a Multiplayer Game. Please Wait.",
+   "ru": "Начало многопользовательской игры. Пожалуйста, подождите.",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;startgame_cap": {
+   "en": "Play With Friends",
+   "ru": "Играть с друзьями",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;wrongdata": {
+   "en": "Your data files differs from that of the Server.",
+   "ru": "Файлы игры отличаются от тех, что имеются на сервере.",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;wrongexecutable": {
+   "en": "Your executable differs from that of the Server.",
+   "ru": "Версия вашего .EXE файла отличается от того, что имеется на сервере.",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpgamewnd;wrongmap": {
+   "en": "Your map differs from that of the Server.",
+   "ru": "Ваша карта отличается от той, что имеется на сервере.",
+   "src": "Texts/ui/mpgamewnd.txt"
+  },
+  "mpselarmywnd;arabian.mp": {
+   "en": "Arabian units",
+   "ru": "Арабские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;balkan.mp": {
+   "en": "Balkan units",
+   "ru": "Балканские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;british.mp": {
+   "en": "British units",
+   "ru": "Британские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;buy_army": {
+   "en": "Buy Army",
+   "ru": "Нанять армию",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;byzantium.mp": {
+   "en": "Byzantine units",
+   "ru": "Византийские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;central european.mp": {
+   "en": "Central European units",
+   "ru": "Отряды Центральной Европы",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;french.mp": {
+   "en": "French units",
+   "ru": "Французские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;germanic.mp": {
+   "en": "Germanic units",
+   "ru": "Германские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;goldpattern": {
+   "en": "Remaining Gold: %d",
+   "ru": "Остается золота: %d",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;italian.mp": {
+   "en": "Italian units",
+   "ru": "Итальянские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;knighttext": {
+   "en": "Knight %d",
+   "ru": "Рыцарь %d",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;norse.mp": {
+   "en": "Norse units",
+   "ru": "Скандинавские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;ruissian.mp": {
+   "en": "Russian units",
+   "ru": "Русские отряды",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;squadname": {
+   "en": "%s %d Gold",
+   "ru": "%s %d Зол.",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpselarmywnd;unassigned": {
+   "en": "Empty",
+   "ru": "Пусто",
+   "src": "Texts/ui/mpselarmywnd.txt"
+  },
+  "mpwnd;gs_connecting": {
+   "en": "Please wait",
+   "ru": "Пожалуйста, подождите",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;gs_connecting_cap": {
+   "en": "Connecting to GameSpy.",
+   "ru": "Соединение с GameSpy.",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;gs_failed": {
+   "en": "Unable to connect to GameSpy.",
+   "ru": "Не удалось подключиться к GameSpy.",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;gs_failed_cap": {
+   "en": "Connection failed",
+   "ru": "Ошибка соединения",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;invalidip": {
+   "en": "The address entered is not valid.",
+   "ru": "Указан неверный IP-адрес.",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;invalidip_cap": {
+   "en": "Direct IP",
+   "ru": "Прямой IP",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;invalidpass": {
+   "en": "Could not join game, wrong password entered.",
+   "ru": "Не удалось подключиться к игре, указан неправильный пароль.",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;invalidpass_cap": {
+   "en": "Wrong password",
+   "ru": "Неправильный пароль",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;joinfail": {
+   "en": "Unable to join selected game.",
+   "ru": "Не удалось подключиться к указанной игре",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;joinfail_cap": {
+   "en": "Unable to join",
+   "ru": "Ошибка соединения",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;joining": {
+   "en": "Please wait",
+   "ru": "Пожалуйста, подождите",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "mpwnd;joining_cap": {
+   "en": "Joining game",
+   "ru": "Подключение к игре",
+   "src": "Texts/ui/mpwnd.txt"
+  },
+  "onlinehelpwnd;title": {
+   "en": "Royal Library",
+   "ru": "Королевская библиотека",
+   "src": "Texts/ui/OnlineHelpWnd.txt"
+  },
+  "pick_army;army_units": {
+   "en": "Unit types",
+   "ru": "Типы отрядов",
+   "src": "Texts/ui/pick_army.txt"
+  },
+  "pick_army;siege_units": {
+   "en": "Siege Weaponry",
+   "ru": "Осадная техника",
+   "src": "Texts/ui/pick_army.txt"
+  },
+  "pick_kingdom_dlg;exile": {
+   "en": "&Exile",
+   "ru": "&Изгнать",
+   "src": "Texts/ui/pick_kingdom_dlg.txt"
+  },
+  "pick_kingdom_dlg;game_pick_kingdom": {
+   "en": "&Pick &Kingdom",
+   "ru": "&Выберите &государство",
+   "src": "Texts/ui/pick_kingdom_dlg.txt"
+  },
+  "pick_kingdom_dlg;noassign": {
+   "en": "&No Assign",
+   "ru": "&Нет назначения",
+   "src": "Texts/ui/pick_kingdom_dlg.txt"
+  },
+  "pick_kingdom_dlg;ok": {
+   "en": "&Ok",
+   "ru": "&Ок",
+   "src": "Texts/ui/pick_kingdom_dlg.txt"
+  },
+  "pick_realm;cancel": {
+   "en": "&Cancel",
+   "ru": "&Отменить",
+   "src": "Texts/ui/pick_realm.txt"
+  },
+  "pick_realm;ok": {
+   "en": "&Ok",
+   "ru": "&Ок",
+   "src": "Texts/ui/pick_realm.txt"
+  },
+  "piety;back": {
+   "en": "&Back",
+   "ru": "&Назад",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;cathedrals": {
+   "en": "Cathedrals",
+   "ru": "Соборы",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;cathedrals_desc": {
+   "en": "All piety currently raised in the cathedrals of your towns.",
+   "ru": "Рост набожности благодаря соборам, построенным в ваших городах.",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;churches": {
+   "en": "Churches",
+   "ru": "Церкви",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;churches_desc": {
+   "en": "All piety currently raised in the churches of your towns.",
+   "ru": "Рост набожности благодаря церквям, построенным в ваших городах.",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;clerics": {
+   "en": "King Talent",
+   "ru": "Священнослужители",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;monasteries": {
+   "en": "Monasteries",
+   "ru": "Монастыри",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;monasteries_desc": {
+   "en": "All piety currently raised in the monasteries of your provinces.",
+   "ru": "Рост набожности благодаря монастырям, расположенным в ваших землях.",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety in kingdom": {
+   "en": "Total Piety",
+   "ru": "Общая набожность",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety in kingdom_desc": {
+   "en": "This is the total piety in your kingdom.",
+   "ru": "Это рост уровня набожности вашей страны.",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety religion neg": {
+   "en": "Religion (%%3%d%%%%%%)",
+   "ru": "Религия (%%3%d%%%%%%)",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety religion pos": {
+   "en": "Religion (%%4+%d%%%%%%)",
+   "ru": "Религия (%%4+%d%%%%%%)",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety religion q neg": {
+   "en": "%%3%d%%",
+   "ru": "%%3%d%%",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety religion q pos": {
+   "en": "%%4%d%%",
+   "ru": "%%4%d%%",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety religion q zero": {
+   "en": "-",
+   "ru": "-",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;piety religion zero": {
+   "en": "Religion (%d%%%%)",
+   "ru": "Религия (%d%%%%)",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;religion": {
+   "en": "Religion",
+   "ru": "Религия",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;religion_desc": {
+   "en": "Additional piety bonus. Affected by your kingdom's religion.",
+   "ru": "Дополнительный бонус к набожности. Зависит от вашей государственной религии.",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;title": {
+   "en": "Kingdom Piety",
+   "ru": "Набожность",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;total production": {
+   "en": "Currently Raised Piety",
+   "ru": "Текущий уровень набожности",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;towns": {
+   "en": "Towns",
+   "ru": "Города",
+   "src": "Texts/ui/piety.ini"
+  },
+  "piety;towns_desc": {
+   "en": "All piety currently raised in the towns of your provinces.",
+   "ru": "Рост набожности во всех ваших городах.",
+   "src": "Texts/ui/piety.ini"
+  },
+  "politmapassets;assets": {
+   "en": "Province Features",
+   "ru": "Ресурсы",
+   "src": "Texts/ui/politmapassets.txt"
+  },
+  "politmapassets;exotic": {
+   "en": "Exotic Goods",
+   "ru": "Редкие товары",
+   "src": "Texts/ui/politmapassets.txt"
+  },
+  "politmapassets;valuables": {
+   "en": "Trade Goods",
+   "ru": "Ходовые товары",
+   "src": "Texts/ui/politmapassets.txt"
+  },
+  "politmapunits;units": {
+   "en": "Available Units",
+   "ru": "Доступные отряды",
+   "src": "Texts/ui/politmapunits.txt"
+  },
+  "prefs;pr_asintreval_1": {
+   "en": "15 min.",
+   "ru": "15 мин.",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_asintreval_2": {
+   "en": "30 min.",
+   "ru": "30 мин.",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_asintreval_3": {
+   "en": "60 min.",
+   "ru": "60 мин.",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_asintreval_none": {
+   "en": "Disable",
+   "ru": "Выкл.",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_autosave": {
+   "en": "Autosave",
+   "ru": "Автосохранение",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_clo_rain": {
+   "en": "Clouds / Rain",
+   "ru": "Облака / Дождь",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_clouds_shades": {
+   "en": "Clouds shadows",
+   "ru": "Тени облаков",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_dist_fog": {
+   "en": "Distant fog",
+   "ru": "Туман в отдалении",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_grapic_fx": {
+   "en": "Graphic",
+   "ru": "Эффекты графики",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_music": {
+   "en": "Music",
+   "ru": "Музыка",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_obj_icons": {
+   "en": "Particles",
+   "ru": "Частицы",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_reverse": {
+   "en": "Reverse Speakers",
+   "ru": "Переключить колонки",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_sea_wave": {
+   "en": "Sea waves",
+   "ru": "Морские волны",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_sound": {
+   "en": "Sound",
+   "ru": "Звук",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_sound_eff": {
+   "en": "SoundFX / Voices",
+   "ru": "Звуковые эффекты",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_title": {
+   "en": "Preferences",
+   "ru": "Настройки",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_water_anim": {
+   "en": "Water animation",
+   "ru": "Анимация воды",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "prefs;pr_water_light": {
+   "en": "Water lighting",
+   "ru": "Освещение воды",
+   "src": "Texts/ui/prefs.txt"
+  },
+  "rankingdlg;happiness": {
+   "en": "Happiest Population",
+   "ru": "Самое счастливое население",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;hated": {
+   "en": "Most Hated Kingdoms",
+   "ru": "Самые ненавидимые державы",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;military_strenght": {
+   "en": "Highest Military Strength",
+   "ru": "Самые сильные армии",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;respected": {
+   "en": "Most Respected Kingdoms",
+   "ru": "Самые уважаемые державы",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;territory": {
+   "en": "Largest Kingdoms",
+   "ru": "Самые большие державы",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;title": {
+   "en": "Kingdom Rankings",
+   "ru": "Ранжир держав",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;total_power": {
+   "en": "Most Powerful Kingdoms",
+   "ru": "Самые могущественные державы",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;trade_potential": {
+   "en": "Highest Trade Income",
+   "ru": "Наибольшие доходы от торговли",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "rankingdlg;wealth": {
+   "en": "Wealthiest Kingdoms",
+   "ru": "Самые богатые страны",
+   "src": "Texts/ui/RankingDlg.txt"
+  },
+  "reinforce_dlg;no_squads": {
+   "en": "no soldiers",
+   "ru": "Слишком далеко",
+   "src": "Texts/ui/reinforce_dlg.txt"
+  },
+  "reinforce_dlg;range_1": {
+   "en": "close",
+   "ru": "Близко",
+   "src": "Texts/ui/reinforce_dlg.txt"
+  },
+  "reinforce_dlg;range_2": {
+   "en": "near",
+   "ru": "Неподалеку",
+   "src": "Texts/ui/reinforce_dlg.txt"
+  },
+  "reinforce_dlg;range_3": {
+   "en": "far",
+   "ru": "Далеко",
+   "src": "Texts/ui/reinforce_dlg.txt"
+  },
+  "reinforce_dlg;title": {
+   "en": "Closest Armies",
+   "ru": "Ближайшие армии",
+   "src": "Texts/ui/reinforce_dlg.txt"
+  },
+  "relig;catholic": {
+   "en": "Catholic",
+   "ru": "Католичество",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;catholic_excommunicated": {
+   "en": "Excommunicated Catholic",
+   "ru": "Отлученные католики",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;default": {
+   "en": "",
+   "ru": "",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;muslim": {
+   "en": "Muslim",
+   "ru": "Ислам",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;orthodox": {
+   "en": "Orthodox",
+   "ru": "Православие",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;orthodox_dependent": {
+   "en": "Dependent Orthodox",
+   "ru": "Подчиненная митрополия",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;orthodox_independent": {
+   "en": "Indipendent Orthodox",
+   "ru": "Независимая патриархия",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "relig;pagan": {
+   "en": "Pagan",
+   "ru": "Язычество",
+   "src": "Texts/religion/relig.tsv"
+  },
+  "ri;help_cancel": {
+   "en": "Close",
+   "ru": "Закрыть",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_cancel_desc": {
+   "en": "Click to close the Province Overview!",
+   "ru": "Щелкните, чтобы закрыть это меню.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_pg_down": {
+   "en": "Page Down",
+   "ru": "След. страница",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_pg_down_desc": {
+   "en": "Click to move one page down!",
+   "ru": "Щелкните, чтобы перейти на предыдущую провинцию.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_pg_up": {
+   "en": "Page Up",
+   "ru": "Пред. страница",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_pg_up_desc": {
+   "en": "Click to move one page up!",
+   "ru": "Щелкните, чтобы перейти на предыдущую страницу.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_books": {
+   "en": "Book Writing",
+   "ru": "Написание книг",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_books_desc": {
+   "en": "Click to sort the provinces by the currently written books!",
+   "ru": "Щелкните, чтобы отфильтровать провинции по количеству выпускаемых книг.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_build": {
+   "en": "Ongoing Constructions",
+   "ru": "Ведущееся строительство",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_build_desc": {
+   "en": "Click to show provinces with ongoing constructions first!",
+   "ru": "Щелкните, чтобы отображать в первую очередь провинции, в которых ведется строительство.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_food": {
+   "en": "Food Production",
+   "ru": "Производство продовольствия",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_food_desc": {
+   "en": "Click to sort the provinces by the currently produced food!",
+   "ru": "Щелкните, чтобы отфильтровать провинции по количеству производимого продовольствия.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_gold": {
+   "en": "Gold Collecting",
+   "ru": "Сборы золота",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_gold_desc": {
+   "en": "Click to sort the provinces by the currently collected gold!",
+   "ru": "Щелкните, чтобы отфильтровать провинции по количеству собираемого с них золота.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_name": {
+   "en": "Provinces and Town Levels",
+   "ru": "Уровни провинций и городов",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_name_desc": {
+   "en": "Click to sort provinces by name!",
+   "ru": "Щелкните, чтобы установить фильтр по провинциям.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_piety": {
+   "en": "Piety Raising",
+   "ru": "Набожность",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_piety_desc": {
+   "en": "Click to sort the provinces by the currently raised piety!",
+   "ru": "Щелкните, чтобы отфильтровать провинции по уровню набожности.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_rr": {
+   "en": "Rebellion Risk",
+   "ru": "Вероятность восстания",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_rr_desc": {
+   "en": "Click to sort provinces by the risk of rebellions breaking out!",
+   "ru": "Щелкните, чтобы отфильтровать провинции по вероятности возникновения восстания.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_surfs": {
+   "en": "Available Workers",
+   "ru": "Доступные крепостные",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;help_sort_surfs_desc": {
+   "en": "Click to sort the provinces by the currently available workers!",
+   "ru": "Щелкните, чтобы отфильтровать провинции по количеству доступных крепостных.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;percentage": {
+   "en": "%d%%%%",
+   "ru": "%d%%%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;q neg": {
+   "en": "%%3%d%%",
+   "ru": "%%3%d%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;q neg hap": {
+   "en": "%%4%d%%",
+   "ru": "%%4%d%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;q pos": {
+   "en": "%%4%d%%",
+   "ru": "%%4%d%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;q pos hap": {
+   "en": "%%3%d%%",
+   "ru": "%%3%d%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;q zero": {
+   "en": "%%4-%%",
+   "ru": "%%4-%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;q zero hap": {
+   "en": "%%4-%%",
+   "ru": "%%4-%%",
+   "src": "Texts/ui/ri.ini"
+  },
+  "ri;wndtxt": {
+   "en": "<KINGDOM:ish> Provinces",
+   "ru": "<KINGDOM:ish> провинции.",
+   "src": "Texts/ui/ri.ini"
+  },
+  "royalfamilywnd;baby": {
+   "en": "Baby",
+   "ru": "Ребенок",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;claim": {
+   "en": "Claim your title",
+   "ru": "Заявить о своих правах",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;close": {
+   "en": "&Close",
+   "ru": "&Закрыть",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;daughters": {
+   "en": "Princesses",
+   "ru": "Принцессы",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;king_age": {
+   "en": "Age:",
+   "ru": "Возраст:",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;married2": {
+   "en": "married to",
+   "ru": "Супруг/Супруга:",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;name_of_kingdom": {
+   "en": "of <KINGDOM>",
+   "ru": "из <KINGDOM:gen>",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;name_of_kingdom_full": {
+   "en": "of <KINGHOOD> of <KINGDOM>",
+   "ru": "<KINGHOOD> <KINGDOM>",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;noble_woman": {
+   "en": "Noblewoman",
+   "ru": "Аристократка",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;sons": {
+   "en": "Princes",
+   "ru": "Принцы",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "royalfamilywnd;wnd_title": {
+   "en": "The Royal Family",
+   "ru": "Правящая династия",
+   "src": "Texts/ui/RoyalFamilyWnd.txt"
+  },
+  "save_dlg;game_name": {
+   "en": "&Name",
+   "ru": "&Название",
+   "src": "Texts/ui/save_dlg.txt"
+  },
+  "save_dlg;game_save": {
+   "en": "&Save Game",
+   "ru": "&Сохранить игру",
+   "src": "Texts/ui/save_dlg.txt"
+  },
+  "save_dlg;me_cancel": {
+   "en": "&Cancel",
+   "ru": "&Отмена",
+   "src": "Texts/ui/save_dlg.txt"
+  },
+  "save_dlg;me_save": {
+   "en": "&Save",
+   "ru": "&Сохранить",
+   "src": "Texts/ui/save_dlg.txt"
+  },
+  "savedmap;back": {
+   "en": "BACK",
+   "ru": "НАЗАД",
+   "src": "Texts/ui/savedmap.txt"
+  },
+  "savedmap;play": {
+   "en": "PLAY",
+   "ru": "ИГРАТЬ",
+   "src": "Texts/ui/savedmap.txt"
+  },
+  "scorewnd;btn_0": {
+   "en": "@@Warfare@@%d",
+   "ru": "@@Армия@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_1": {
+   "en": "@@Economy@@%d",
+   "ru": "@@Экономика@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_2": {
+   "en": "@@Diplomacy@@%d",
+   "ru": "@@Дипломатия@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_3": {
+   "en": "@@Espionage@@%d",
+   "ru": "@@Шпионаж@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_4": {
+   "en": "@@Kingdom@@%d",
+   "ru": "@@Держава@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_5": {
+   "en": "@@Knights@@%d",
+   "ru": "@@Знать@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_big_pic": {
+   "en": "@@Total@@%d",
+   "ru": "@@Всего@@%d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;btn_quit": {
+   "en": "&Quit",
+   "ru": "&Выход",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_dishonor_alliances": {
+   "en": "Alliances dishonoured: %d",
+   "ru": "Предано союзов: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_eval": {
+   "en": "Average evaluation of signed diplomatic deals: %d (%s)",
+   "ru": "Примерная оценка успехов дипломатии: %d (%s)",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_marriages": {
+   "en": "Diplomatic marriages: %d",
+   "ru": "Дипломатических браков: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_pacts": {
+   "en": "Non-aggression and Alliance pacts signed: %d, broken: %d",
+   "ru": "Пактов о ненападении и альянсов заключено: %d, из них нарушено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_peaces": {
+   "en": "Peace treaties signed: %d",
+   "ru": "Подписано мирных соглашений: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_position": {
+   "en": "Diplomatic ranking in Europe: %d",
+   "ru": "Дипломатический статус: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_props": {
+   "en": "Diplomatic proposals issued: %d, accepted by other kingdoms: %d",
+   "ru": "Предложений сделано: %d, из них принято: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_props_rcvd": {
+   "en": "Diplomacy proposals received: %d, accepted by you: %d",
+   "ru": "Предложений получено: %d, из них принято: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_relation": {
+   "en": "Average diplomatic relation evaliation with everyone else: %d",
+   "ru": "Оценка дипломатических отношений с другими державами: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_title": {
+   "en": "Diplomacy statistics",
+   "ru": "Дипломатическая статистика",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_trades": {
+   "en": "Trade Agreements signed: %d, broken: %d",
+   "ru": "Подписано торговых соглашений: %d, из них нарушено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_vassal": {
+   "en": "Times signed vassalage to a sovereign: %d, rejected vassalage: %d",
+   "ru": "Принесено вассальных присяг: %d, Провозглашений о независимости: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_vassals": {
+   "en": "Vassals obtained: %d, lost: %d",
+   "ru": "Принято вассальных присяг: %d, Вассалов потеряно: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;dipl_wars": {
+   "en": "Wars waged: %d",
+   "ru": "Войн проведено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_books_earn": {
+   "en": "Books written: %d",
+   "ru": "Книг написано: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_books_spent": {
+   "en": "Books spent: %d",
+   "ru": "Книг потрачено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_buildings": {
+   "en": "Town improvements completed: %d",
+   "ru": "Зданий возведено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_gold_earn": {
+   "en": "Gold flown in kingdom's coffers: %d",
+   "ru": "Золота поступило в казну: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_gold_spent": {
+   "en": "Gold spent: %d",
+   "ru": "Золота потрачено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_piety_earn": {
+   "en": "Piety generated: %d",
+   "ru": "Уровень набожности: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_piety_spent": {
+   "en": "Piety spent: %d",
+   "ru": "Потрачено набожности: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_position": {
+   "en": "Economically ranking in Europe: %d",
+   "ru": "Уровень экономики относительно других держав: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_title": {
+   "en": "Economy statistics",
+   "ru": "Экономическая статистика",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_vassal_expenses": {
+   "en": "Total gold paid as tribute to sovereigns: %d",
+   "ru": "Уплачено в дань сюзеренам: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;econ_vassal_income": {
+   "en": "Income from vassals: %d",
+   "ru": "От вассалов получено: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;eval_average": {
+   "en": "Average",
+   "ru": "Средне",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;eval_good": {
+   "en": "Good",
+   "ru": "Хорошо",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;eval_poor": {
+   "en": "Poor",
+   "ru": "Плохо",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_disorders": {
+   "en": "Times towns entered state of disorder: %d",
+   "ru": "Городских беспорядков: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_happiness": {
+   "en": "Average kingdom happiness: %d",
+   "ru": "Средний уровень настроений в державе: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_imprison": {
+   "en": "Foreign knights imprisoned: %d",
+   "ru": "Чужеземных аристократов брошено в тюрьмы: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_imprisoned": {
+   "en": "Your Knights imprisoned by other kingdoms: %d",
+   "ru": "Ваших рыцарей попало в плен: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_power": {
+   "en": "Average kingdom power: %d",
+   "ru": "Средняя сила державы: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_quests": {
+   "en": "Quests taken: %d",
+   "ru": "Кол-во заданий: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_quests_success": {
+   "en": "Quests brought to a successful conclusion: %d",
+   "ru": "Кол-во успешно выполненных заданий: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_rebels": {
+   "en": "Rebels emerged in kingdom: %d",
+   "ru": "Восстаний: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;kingdom_title": {
+   "en": "Kingdom statistics",
+   "ru": "Статистика по державе",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_battles": {
+   "en": "Battles fought: %d",
+   "ru": "Сражений дано: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_cities_lost": {
+   "en": "Towns lost in battle: %d",
+   "ru": "Городов отдано врагу: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_close": {
+   "en": "Battles lead personally by player: %d",
+   "ru": "Сражений лично проведено игроком: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_conquest": {
+   "en": "Sieges and town assaults: %d",
+   "ru": "Осад и штурмов: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_plunder": {
+   "en": "Plunderings: %d",
+   "ru": "Грабежей: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_position": {
+   "en": "Military ranking in Europe: %d",
+   "ru": "Сила армии относительно других держав: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_title": {
+   "en": "Military statistics",
+   "ru": "Военная статистика",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_turned": {
+   "en": "Battles player turned against the odds: %d",
+   "ru": "Безнадежных сражений выиграно: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;mil_won": {
+   "en": "Battles won: %d",
+   "ru": "Сражений выиграно: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;nob_family_died": {
+   "en": "Royal family members lost: %d",
+   "ru": "Потеряно членов монаршей семьи: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;nob_family_hired": {
+   "en": "Royal family members hired: %d",
+   "ru": "\"Нанято\" членов монаршей семьи: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;nob_hired": {
+   "en": "%s hired: %d",
+   "ru": "%s нанято: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;nob_kings_died": {
+   "en": "King died %d times",
+   "ru": "Король умирал %d раз(а)",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;nob_lost": {
+   "en": "%s lost: %d",
+   "ru": "%s потеряно: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;nob_title": {
+   "en": "Knightly statistics",
+   "ru": "Статистика по знати",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;rel_crusades": {
+   "en": "Jihad and crusades summoned: %d",
+   "ru": "Кол-во джихадов и крестовых походов: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;rel_popes": {
+   "en": "Popes and Patriarchs in your services: %d",
+   "ru": "Патриархов и Римских Пап из вашей державы: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;rel_realms": {
+   "en": "Realms converted to your religion: %d",
+   "ru": "Провинций обращено в вашу веру: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;rel_religion_changed": {
+   "en": "Times kingdom changed religion: %d",
+   "ru": "Какое кол-во раз менялась официальная религия: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;rel_title": {
+   "en": "Religion statistics",
+   "ru": "Статистика по религии",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spied_actions": {
+   "en": "Spy actions against you - attempted: %d, succeeded: %d",
+   "ru": "Шпионские действия против игрока - всего: %d, из них успешно: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spied_imprison": {
+   "en": "Spies exposed and imprisoned in other kingdoms: %d",
+   "ru": "Шпионов разоблаченно другими державами: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spied_infiltrated": {
+   "en": "Spy infiltration against you - attempted: %d, succeeded: %d",
+   "ru": "Вражеских шпионов - заслано: %d, из них успешно: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spy_actions": {
+   "en": "Spy actions - attempted: %d, succeeded: %d",
+   "ru": "Шпионские действия - всего: %d, из них успешных: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spy_gold": {
+   "en": "Gold spent on spy actions: total %d, on successful operations: %d",
+   "ru": "Золота потрачено на шпионаж: всего %d, на успешные операции: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spy_imprison": {
+   "en": "Foreign spies exposed and imprisoned by you: %d",
+   "ru": "Иностранных шпионов разоблачено игроком: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spy_infiltrated": {
+   "en": "Spy infiltrations - attempted: %d, succeeded: %d",
+   "ru": "Внедрение шпионов - попыток: %d, из них успешных: %d",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;spy_title": {
+   "en": "Espionage statistics",
+   "ru": "Статистика шпионажа",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;total_dipl": {
+   "en": "Diplomatical rank",
+   "ru": "Уровень дипломатии",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;total_econ": {
+   "en": "Economical power rank",
+   "ru": "Уровень экономики",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;total_mil": {
+   "en": "Military power ranked in Europe",
+   "ru": "Уровень военной силы",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;total_title": {
+   "en": "Game statistics",
+   "ru": "Статистика по игре",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;total_total": {
+   "en": "Total kingdom power rank in Europe",
+   "ru": "Престиж в Европе",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "scorewnd;wnd_title": {
+   "en": "&Game &Scoring",
+   "ru": "&Счет &Игры",
+   "src": "Texts/ui/scorewnd.ini"
+  },
+  "singlewnd;back": {
+   "en": "BACK",
+   "ru": "НАЗАД",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "singlewnd;custommap": {
+   "en": "PLAY ON CUSTOM MAP",
+   "ru": "ИГРАТЬ НА ДРУГОЙ КАРТЕ",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "singlewnd;europe": {
+   "en": "PLAY ON EUROPE",
+   "ru": "НОВАЯ КАМПАНИЯ",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "singlewnd;history": {
+   "en": "HISTORICAL CAMPAIGN",
+   "ru": "ИСТОРИЧЕСКАЯ КАМПАНИЯ",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "singlewnd;quick_battle": {
+   "en": "QUICK BATTLE",
+   "ru": "СРАЖЕНИЕ",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "singlewnd;randommap": {
+   "en": "PLAY ON RANDOM MAP",
+   "ru": "ИГРАТЬ НА СЛУЧАЙНОЙ КАРТЕ",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "singlewnd;savedgame": {
+   "en": "CONTINUE SAVED GAME",
+   "ru": "ВОССТАНОВИТЬ ИГРУ",
+   "src": "Texts/ui/singlewnd.txt"
+  },
+  "start_europe;btn_back": {
+   "en": "Back",
+   "ru": "Назад",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;btn_play": {
+   "en": "Play",
+   "ru": "Начать игру",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;difficuly": {
+   "en": "Difficulty",
+   "ru": "Сложность",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;early": {
+   "en": "Early",
+   "ru": "Темные века",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;high": {
+   "en": "High",
+   "ru": "Средневековье",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;late": {
+   "en": "Late",
+   "ru": "Возрождение",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;map_title_0": {
+   "en": "(around 1000 AD)",
+   "ru": "(X-XI века)",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;map_title_1": {
+   "en": "(around 1200 AD)",
+   "ru": "(XII-XIII века)",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;map_title_2": {
+   "en": "(around 1350 AD)",
+   "ru": "(XIV век)",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;pause": {
+   "en": "Pause during battles",
+   "ru": "Боевая пауза",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;tab_easy": {
+   "en": "easy",
+   "ru": "Низкая",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;tab_hard": {
+   "en": "hard",
+   "ru": "Высокая",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;tab_normal": {
+   "en": "normal",
+   "ru": "Средняя",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_europe;wnd_title": {
+   "en": "Medieval Europe",
+   "ru": "Средневековая Европа",
+   "src": "Texts/ui/start_europe.txt"
+  },
+  "start_qbattle;attacker": {
+   "en": "Attacker",
+   "ru": "Атакующий",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;attacker_sc": {
+   "en": "(attacker)",
+   "ru": "(атакующий)",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;btn_back": {
+   "en": "Back",
+   "ru": "Назад",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;btn_play": {
+   "en": "Play",
+   "ru": "Играть",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;choose_battle_type": {
+   "en": "Please choose the type of battle that you want to lead!",
+   "ru": "Выберите тип сражения.",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;defender": {
+   "en": "Defender",
+   "ru": "Обороняющийся",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;defender_sc": {
+   "en": "(defender)",
+   "ru": "(обороняющийся)",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;greeting": {
+   "en": "Welcome, %s",
+   "ru": "Приветствия, %s",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "start_qbattle;wnd_title": {
+   "en": "Quick Battle",
+   "ru": "Сражение",
+   "src": "Texts/ui/start_qbattle.txt"
+  },
+  "taxratedlg;back": {
+   "en": "&Close",
+   "ru": "&Закрыть",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;clerics": {
+   "en": "Clerics' Wages",
+   "ru": "Отчисления клиру",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;collect war tax": {
+   "en": "War Tax",
+   "ru": "Военный налог",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;exotics": {
+   "en": "Exotic Goods",
+   "ru": "Экзотические товары",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;expenses": {
+   "en": "Total Expenditures",
+   "ru": "Общие расходы",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;expenses_desc": {
+   "en": "Total expenditures for your kingdom.",
+   "ru": "Суммарные расходы вашей страны.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;gold religion neg": {
+   "en": "Religion (%%3%d%%%%%%)",
+   "ru": "Религия (%%3%d%%%%%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;gold religion pos": {
+   "en": "Religion (%%4+%d%%%%%%)",
+   "ru": "Религия (%%4+%d%%%%%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;gold religion q neg": {
+   "en": "%%3%d%%",
+   "ru": "%%3%d%%",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;gold religion q pos": {
+   "en": "%%4%d%%",
+   "ru": "%%4%d%%",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;gold religion q zero": {
+   "en": "-",
+   "ru": "-",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;gold religion zero": {
+   "en": "Religion (%d%%%%)",
+   "ru": "Религия (%d%%%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;governers": {
+   "en": "Governors' Wages",
+   "ru": "Отчисления наместникам",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;income": {
+   "en": "Total Income",
+   "ru": "Общий доход",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;income_desc": {
+   "en": "Total gold income for your kingdom.",
+   "ru": "Суммарный доход вашей страны.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation": {
+   "en": "Inflation Deduction",
+   "ru": "Потери от инфляции",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation neg": {
+   "en": "Inflation (%d%%%%)",
+   "ru": "Инфляция (%d%%%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation pos": {
+   "en": "Inflation (%d%%%%)",
+   "ru": "Инфляция (%d%%%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation q neg": {
+   "en": "%d",
+   "ru": "%d",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation q pos": {
+   "en": "%d",
+   "ru": "%d",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation q zero": {
+   "en": "-",
+   "ru": "-",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;inflation zero": {
+   "en": "Inflation (%d%%%%)",
+   "ru": "Инфляция (%d%%%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;king skill": {
+   "en": "King Bonuses",
+   "ru": "Бонусы короля",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power": {
+   "en": "Kingdom Power",
+   "ru": "Сила державы",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power neg": {
+   "en": "Kingdom Power (%%3%d%%)",
+   "ru": "Сила державы (%%3%d%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power pos": {
+   "en": "Kingdom Power (%%4+%d%%)",
+   "ru": "Сила державы (%%4+%d%%)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power q neg": {
+   "en": "%%3%d%%",
+   "ru": "%%3%d%%",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power q pos": {
+   "en": "%%4%d%%",
+   "ru": "%%4%d%%",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power q zero": {
+   "en": "-",
+   "ru": "-",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power zero": {
+   "en": "Kingdom Power (%d)",
+   "ru": "Сила державы (%d)",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;kingdom power_desc": {
+   "en": "Additional income effect. Affected by your current level of kingdom power.",
+   "ru": "Дополнительная прибыль. Размер зависит от силы державы.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;marshals": {
+   "en": "Marshals' Wages",
+   "ru": "Отчисления полководцам",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;nortax": {
+   "en": "Normal Taxes",
+   "ru": "Обычные налоги",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;nortax_desc": {
+   "en": "Click to decide that your citizens will pay taxes at a normal level!",
+   "ru": "Щелкните, чтобы взимать со своих подданных обычные налоги.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;notax": {
+   "en": "No Taxes",
+   "ru": "Никаких налогов",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;notax_desc": {
+   "en": "Click to refrain from extracting tax payments from your citizens! It will increase their happiness.",
+   "ru": "Щелкните, чтобы прекратить взимание налогов со своих подданных. Это сделает их счастливыми.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;orthodoxhq": {
+   "en": "Subordinated Kingdoms",
+   "ru": "Подчиненные приходы",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;religion": {
+   "en": "Religion bonus",
+   "ru": "Бонус религии",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;spies": {
+   "en": "Spies' Wages",
+   "ru": "Отчисления шпионам",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;spies_desc": {
+   "en": "The wages of all of your Spies. It increases progressively with the number of Spies in your service.",
+   "ru": "Жалование ваших шпионов. Чем больше шпионов состоит у вас на службе, тем больше выплачиваемая сумма.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;taxes": {
+   "en": "Tax Income",
+   "ru": "Налоги",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;title": {
+   "en": "Balance of %4<KINGDOM>%",
+   "ru": "Торговый баланс %4<KINGDOM:gen>%",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;total in tresury": {
+   "en": "Total in Treasury",
+   "ru": "Всего в казне",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;total in tresury_desc": {
+   "en": "Available gold in kingdom.",
+   "ru": "Количество золота в вашей казне.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;total income": {
+   "en": "Total Balance",
+   "ru": "Общий баланс",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;towns": {
+   "en": "Town Tributes",
+   "ru": "Дань с городов",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;trade": {
+   "en": "Trade Routes",
+   "ru": "Торговые маршруты",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;traders": {
+   "en": "Merchant Wages",
+   "ru": "Отчисления торговцам",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;tyrtax": {
+   "en": "Double Taxes",
+   "ru": "Драконовы налоги",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;vassality": {
+   "en": "Vassal Tributes",
+   "ru": "Вассальные подношения",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;vassality_desc": {
+   "en": "Your payment as a vassal to another kingdom.",
+   "ru": "Вассальная дань, которую вы платите другой державе.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;vassals": {
+   "en": "Vassal Tributes",
+   "ru": "Вассальные подношения",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "taxratedlg;vassals_desc": {
+   "en": "Total payments from all of your vassals. Affected by the vassal's economy.",
+   "ru": "Выплаты ваших вассалов. Размер подношения зависит от экономики во фьефе вассала.",
+   "src": "Texts/ui/taxratedlg.ini"
+  },
+  "titles;ban": {
+   "en": "ban",
+   "ru": "бан",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;baron": {
+   "en": "baron",
+   "ru": "барон",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;baronet": {
+   "en": "baronet",
+   "ru": "баронет",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;builder": {
+   "en": "builder",
+   "ru": "зодчий",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;calif": {
+   "en": "calif",
+   "ru": "халиф",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;chief": {
+   "en": "chief",
+   "ru": "хан",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;conde": {
+   "en": "conde",
+   "ru": "маркиз",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;conte": {
+   "en": "conte",
+   "ru": "дон",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;count": {
+   "en": "count",
+   "ru": "граф",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;countess": {
+   "en": "countess",
+   "ru": "графиня",
+   "src": "Texts/knights/titles;more.tsv"
+  },
+  "titles;crusader": {
+   "en": "crusader",
+   "ru": "крестоносец",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;default": {
+   "en": "",
+   "ru": "",
+   "src": "Texts/newsf/titles;new.tsv"
+  },
+  "titles;despot": {
+   "en": "despot",
+   "ru": "боярин",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;doge": {
+   "en": "doge",
+   "ru": "дож",
+   "src": "Texts/knights/titles;more.tsv"
+  },
+  "titles;doux": {
+   "en": "doux",
+   "ru": "дукс",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;duchess": {
+   "en": "duchess",
+   "ru": "герцогиня",
+   "src": "Texts/knights/titles;more.tsv"
+  },
+  "titles;duke": {
+   "en": "duke",
+   "ru": "герцог",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;earl": {
+   "en": "earl",
+   "ru": "ярл",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;emir": {
+   "en": "emir",
+   "ru": "эмир",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;emperor": {
+   "en": "emperor",
+   "ru": "император",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;empress": {
+   "en": "empress",
+   "ru": "императрица",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;farmer": {
+   "en": "landlord",
+   "ru": "мажордом",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;general": {
+   "en": "general",
+   "ru": "генерал",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;governor": {
+   "en": "governor",
+   "ru": "наместник",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;graf": {
+   "en": "graf",
+   "ru": "граф",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;grand duke": {
+   "en": "grand duke",
+   "ru": "великий князь",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;grand master": {
+   "en": "grand master",
+   "ru": "гроссмейстер",
+   "src": "Texts/knights/titles;more.tsv"
+  },
+  "titles;grand prince": {
+   "en": "grand prince",
+   "ru": "великий князь",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;groef": {
+   "en": "groef",
+   "ru": "граф",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;jarl": {
+   "en": "jarl",
+   "ru": "эрл",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;kagan": {
+   "en": "kagan",
+   "ru": "каган",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;khan": {
+   "en": "khan",
+   "ru": "хан",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;king": {
+   "en": "king",
+   "ru": "король",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;kniaz": {
+   "en": "kniaz",
+   "ru": "князь",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;knight": {
+   "en": "knight",
+   "ru": "рыцарь",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;loyalist": {
+   "en": "loyalist",
+   "ru": "лоялист",
+   "src": "Texts/newsf/titles;new.tsv"
+  },
+  "titles;marshal": {
+   "en": "marshal",
+   "ru": "полководец",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;missionary": {
+   "en": "cleric",
+   "ru": "миссионер",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;pan": {
+   "en": "pan",
+   "ru": "пан",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;pasha": {
+   "en": "pasha",
+   "ru": "паша",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;patriarch": {
+   "en": "patriarch",
+   "ru": "патриарх",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;pope": {
+   "en": "pope",
+   "ru": "папа",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;priest": {
+   "en": "priest",
+   "ru": "священник",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;prince": {
+   "en": "prince",
+   "ru": "принц",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;princess": {
+   "en": "princess",
+   "ru": "принцесса",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;prisoner": {
+   "en": "prisoner",
+   "ru": "узник",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;queen": {
+   "en": "queen",
+   "ru": "королева",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;rebel": {
+   "en": "rebel",
+   "ru": "мятежник",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;rebels": {
+   "en": null,
+   "ru": "мятежники",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;spy": {
+   "en": "spy",
+   "ru": "шпион",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;sultan": {
+   "en": "sultan",
+   "ru": "султан",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;tarkan": {
+   "en": "tarkan",
+   "ru": "воевода",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;trader": {
+   "en": "merchant",
+   "ru": "торговец",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;tzar": {
+   "en": "tzar",
+   "ru": "царь",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;tzarina": {
+   "en": "tzarina",
+   "ru": "царица",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "titles;universal patriarch": {
+   "en": "ecumenical patriarch",
+   "ru": "вселенский патриарх",
+   "src": "Texts/knights/titles.tsv"
+  },
+  "top_toolbar;attacker": {
+   "en": "Attacker",
+   "ru": "Атакующий",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_1": {
+   "en": "(losing badly)",
+   "ru": "(разгром)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_2": {
+   "en": "(losing)",
+   "ru": "(поражение)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_3": {
+   "en": "(losing slightly)",
+   "ru": "(шаткое положение)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_4": {
+   "en": "(balanced)",
+   "ru": "(равные силы)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_5": {
+   "en": "(winning slightly)",
+   "ru": "(легкое преимущество)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_6": {
+   "en": "(winning)",
+   "ru": "(преимущество)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;battle_state_7": {
+   "en": "(winning decisively)",
+   "ru": "(победа)",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;defender": {
+   "en": "Defender",
+   "ru": "Защищающийся",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;spy_gain": {
+   "en": "Gaining Influence",
+   "ru": "Рост влиятельности",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;txt_power": {
+   "en": "Kingdom Power",
+   "ru": "Сила державы",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;txt_resources": {
+   "en": "Kingdom Treasury",
+   "ru": "Сокровищница",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "top_toolbar;view_knights": {
+   "en": "Royal Court of <KINGDOM>",
+   "ru": "Придворные рыцари <KINGDOM:gen>",
+   "src": "Texts/ui/top_toolbar.ini"
+  },
+  "ui_army;open_sea": {
+   "en": "Open Sea",
+   "ru": "Открытое море",
+   "src": "Texts/ui/ui_army.txt"
+  },
+  "windlg;game_restart": {
+   "en": "&Restart Game",
+   "ru": "&Начать сначала",
+   "src": "Texts/ui/windlg.txt"
+  },
+  "windlg;hide": {
+   "en": "&Hide",
+   "ru": "&Скрыть",
+   "src": "Texts/ui/windlg.txt"
+  },
+  "windlg;quit": {
+   "en": "&Quit",
+   "ru": "&Выйти",
+   "src": "Texts/ui/windlg.txt"
+  },
+  "windlg;win_title": {
+   "en": "&You &Won!",
+   "ru": "&Вы &победили!",
+   "src": "Texts/ui/windlg.txt"
+  },
+  "wnd_mercenary;note": {
+   "en": "Bring a Marshal to the camp to hire mercenaries.",
+   "ru": "Чтобы нанять солдат, приведите в лагерь своего полководца.",
+   "src": "Texts/ui/wnd_mercenary;_SF.txt"
+  },
+  "wnd_mercenary;text": {
+   "en": "A camp of <KINGDOM:ish> mercenaries in the province of <REALM>.",
+   "ru": "Лагерь наемников из <KINGDOM:gen> в провинции <REALM>.",
+   "src": "Texts/ui/wnd_mercenary;_SF.txt"
+  },
+  "wnd_mercenary;title": {
+   "en": "Mercenary Camp",
+   "ru": "Лагерь наемников",
+   "src": "Texts/ui/wnd_mercenary;_SF.txt"
+  },
+  "zone titles;farm": {
+   "en": "Farm in <REALM>",
+   "ru": "Крестьянское хозяйство в <REALM:prep> %6(<KINGDOM>)%",
+   "src": "Texts/ui/Zone titles.txt"
+  },
+  "zone titles;harbor": {
+   "en": "Coastal Village in <REALM>",
+   "ru": "Деревушка на побережье <REALM:gen> %6(<KINGDOM>)%",
+   "src": "Texts/ui/Zone titles.txt"
+  },
+  "zone titles;monastery": {
+   "en": "Monastery in <REALM>",
+   "ru": "Монастырь в <REALM:prep> %6(<KINGDOM>)%",
+   "src": "Texts/ui/Zone titles.txt"
+  },
+  "zone titles;village": {
+   "en": "Village in <REALM>",
+   "ru": "Деревня в <REALM:prep> %6(<KINGDOM>)%",
+   "src": "Texts/ui/Zone titles.txt"
+  },
+  "zone_village;farm": {
+   "en": "Farm",
+   "ru": "Крестьянское хозяйство",
+   "src": "Texts/ui/Zone_village.txt"
+  },
+  "zone_village;harbor": {
+   "en": "Coastal Village",
+   "ru": "Прибрежная деревушка",
+   "src": "Texts/ui/Zone_village.txt"
+  },
+  "zone_village;monastery": {
+   "en": "Monastery",
+   "ru": "Монастырь",
+   "src": "Texts/ui/Zone_village.txt"
+  },
+  "zone_village;village": {
+   "en": "Village",
+   "ru": "Деревня",
+   "src": "Texts/ui/Zone_village.txt"
+  }
+ },
+ "knight_professions": {
+  "marshal": {
+   "en": "marshal",
+   "ru": "полководец",
+   "src": "titles;marshal"
+  },
+  "trader": {
+   "en": "merchant",
+   "ru": "торговец",
+   "src": "titles;trader"
+  },
+  "cleric": {
+   "en": "cleric",
+   "ru": "миссионер",
+   "src": "titles;missionary"
+  },
+  "farmer": {
+   "en": "landlord",
+   "ru": "мажордом",
+   "src": "titles;farmer"
+  },
+  "builder": {
+   "en": "builder",
+   "ru": "зодчий",
+   "src": "titles;builder"
+  },
+  "spy": {
+   "en": "spy",
+   "ru": "шпион",
+   "src": "titles;spy"
+  }
+ },
+ "report_check": [
+  {
+   "line": 302,
+   "cat": "buildings",
+   "en": "Granary",
+   "ru": "Зернохранилище",
+   "id": "granary",
+   "italic": false,
+   "disc": "Зернохранилище",
+   "status": "совпадает"
+  },
+  {
+   "line": 303,
+   "cat": "buildings",
+   "en": "Bakery",
+   "ru": "*Пекарня*",
+   "id": "bakery",
+   "italic": true,
+   "disc": "Пекарня",
+   "status": "совпадает"
+  },
+  {
+   "line": 304,
+   "cat": "buildings",
+   "en": "Inn",
+   "ru": "Таверна",
+   "id": "inn",
+   "italic": false,
+   "disc": "Таверна",
+   "status": "совпадает"
+  },
+  {
+   "line": 305,
+   "cat": "buildings",
+   "en": "Hostel",
+   "ru": "Гостиница",
+   "id": "hostel",
+   "italic": false,
+   "disc": "Гостиница",
+   "status": "совпадает"
+  },
+  {
+   "line": 306,
+   "cat": "buildings",
+   "en": "Tool Smithy",
+   "ru": "Мастерская",
+   "id": "toolsmith",
+   "italic": false,
+   "disc": "Мастерская",
+   "status": "совпадает"
+  },
+  {
+   "line": 307,
+   "cat": "buildings",
+   "en": "Tax Collector's Office",
+   "ru": "Сборщик налогов",
+   "id": "taxcollector's office",
+   "italic": false,
+   "disc": "Сборщик налогов",
+   "status": "совпадает"
+  },
+  {
+   "line": 308,
+   "cat": "buildings",
+   "en": "Market",
+   "ru": "Рынок",
+   "id": "market",
+   "italic": false,
+   "disc": "Рынок",
+   "status": "совпадает"
+  },
+  {
+   "line": 309,
+   "cat": "buildings",
+   "en": "Merchant Guild",
+   "ru": "Гильдия купцов",
+   "id": "merchant guild",
+   "italic": false,
+   "disc": "Гильдия купцов",
+   "status": "совпадает"
+  },
+  {
+   "line": 310,
+   "cat": "buildings",
+   "en": "Church",
+   "ru": "Mosque / Церковь / Мечеть",
+   "id": "church",
+   "italic": false,
+   "disc": "Церковь",
+   "status": "близко"
+  },
+  {
+   "line": 311,
+   "cat": "buildings",
+   "en": "Cathedral",
+   "ru": "Holy Mosque / Собор / Великая мечеть",
+   "id": "cathedral",
+   "italic": false,
+   "disc": "Собор",
+   "status": "близко"
+  },
+  {
+   "line": 312,
+   "cat": "buildings",
+   "en": "Library",
+   "ru": "Библиотека",
+   "id": "library",
+   "italic": false,
+   "disc": "Библиотека",
+   "status": "совпадает"
+  },
+  {
+   "line": 313,
+   "cat": "buildings",
+   "en": "Scribe's Office",
+   "ru": "Палата книжников",
+   "id": "scribe",
+   "italic": false,
+   "disc": "Палата книжников",
+   "status": "совпадает"
+  },
+  {
+   "line": 314,
+   "cat": "buildings",
+   "en": "University",
+   "ru": "Университет",
+   "id": "university",
+   "italic": false,
+   "disc": "Университет",
+   "status": "совпадает"
+  },
+  {
+   "line": 315,
+   "cat": "buildings",
+   "en": "Town Watch House",
+   "ru": "Дозорная башня",
+   "id": "town watch",
+   "italic": false,
+   "disc": "Дозорная башня",
+   "status": "совпадает"
+  },
+  {
+   "line": 321,
+   "cat": "buildings",
+   "en": "Hunter's Huts",
+   "ru": "Охотничий домик",
+   "id": "hunters huts",
+   "italic": false,
+   "disc": "Охотничьи домики",
+   "status": "другое"
+  },
+  {
+   "line": 322,
+   "cat": "buildings",
+   "en": "Silver Mine",
+   "ru": "Серебряная шахта",
+   "id": "silver mine",
+   "italic": false,
+   "disc": "Серебряная шахта",
+   "status": "совпадает"
+  },
+  {
+   "line": 323,
+   "cat": "buildings",
+   "en": "Quarry",
+   "ru": "*Каменоломня*",
+   "id": "quarry",
+   "italic": true,
+   "disc": "Карьер",
+   "status": "другое"
+  },
+  {
+   "line": 324,
+   "cat": "buildings",
+   "en": "Stonemason",
+   "ru": "Цех каменотёсов",
+   "id": "stonemason",
+   "italic": false,
+   "disc": "Цех каменотесов",
+   "status": "совпадает"
+  },
+  {
+   "line": 325,
+   "cat": "buildings",
+   "en": "Sculptors Guild",
+   "ru": "Цех скульпторов",
+   "id": "sculptors guild",
+   "italic": false,
+   "disc": "Цех скульпторов",
+   "status": "совпадает"
+  },
+  {
+   "line": 326,
+   "cat": "buildings",
+   "en": "Salt Mine",
+   "ru": "Солеварня",
+   "id": "brinepit mine",
+   "italic": false,
+   "disc": "Солеварня",
+   "status": "совпадает"
+  },
+  {
+   "line": 327,
+   "cat": "buildings",
+   "en": "Vineyard",
+   "ru": "*Виноградник*",
+   "id": "vineyard",
+   "italic": true,
+   "disc": "Виноградники",
+   "status": "близко"
+  },
+  {
+   "line": 328,
+   "cat": "buildings",
+   "en": "Winery",
+   "ru": "Винодельня",
+   "id": "winery",
+   "italic": false,
+   "disc": "Винодельня",
+   "status": "совпадает"
+  },
+  {
+   "line": 329,
+   "cat": "buildings",
+   "en": "Apiary (Bee Yard)",
+   "ru": "Пасека",
+   "id": "hives",
+   "italic": false,
+   "disc": "Пасека",
+   "status": "совпадает"
+  },
+  {
+   "line": 330,
+   "cat": "buildings",
+   "en": "Wax Maker",
+   "ru": "Воскобойня",
+   "id": "wax maker",
+   "italic": false,
+   "disc": "Воскобойня",
+   "status": "совпадает"
+  },
+  {
+   "line": 331,
+   "cat": "buildings",
+   "en": "Hemp Field",
+   "ru": "*Конопляное поле*",
+   "id": "hemp field",
+   "italic": true,
+   "disc": "Льняное поле",
+   "status": "другое"
+  },
+  {
+   "line": 332,
+   "cat": "buildings",
+   "en": "Weaving Mill",
+   "ru": "Гильдия ткачей",
+   "id": "weaver",
+   "italic": false,
+   "disc": "Гильдия ткачей",
+   "status": "совпадает"
+  },
+  {
+   "line": 333,
+   "cat": "buildings",
+   "en": "Rigger's Store",
+   "ru": "Такелажная лавка",
+   "id": "tackling maker",
+   "italic": false,
+   "disc": "Такелажная лавка",
+   "status": "совпадает"
+  },
+  {
+   "line": 334,
+   "cat": "buildings",
+   "en": "Dyes Workshop",
+   "ru": "Красильня",
+   "id": "dyes workshop",
+   "italic": false,
+   "disc": "Красильня",
+   "status": "совпадает"
+  },
+  {
+   "line": 335,
+   "cat": "buildings",
+   "en": "Ink Maker",
+   "ru": "Чернильный цех",
+   "id": "ink maker",
+   "italic": false,
+   "disc": "Чернильный цех",
+   "status": "совпадает"
+  },
+  {
+   "line": 336,
+   "cat": "buildings",
+   "en": "Tailor",
+   "ru": "Портной",
+   "id": "tailor",
+   "italic": false,
+   "disc": "Портной",
+   "status": "совпадает"
+  },
+  {
+   "line": 337,
+   "cat": "buildings",
+   "en": "Sheep Farm",
+   "ru": "*Овчарня*",
+   "id": "sheep farm",
+   "italic": true,
+   "disc": "Овцеферма",
+   "status": "другое"
+  },
+  {
+   "line": 338,
+   "cat": "buildings",
+   "en": "Spinning Mill",
+   "ru": "Прядильня",
+   "id": "spinnig-wheel",
+   "italic": false,
+   "disc": "Прядильня",
+   "status": "совпадает"
+  },
+  {
+   "line": 339,
+   "cat": "buildings",
+   "en": "Parchment Maker",
+   "ru": "Пергаментный цех",
+   "id": "parchment maker",
+   "italic": false,
+   "disc": "Пергаментный цех",
+   "status": "совпадает"
+  },
+  {
+   "line": 340,
+   "cat": "buildings",
+   "en": "Cattle Farm",
+   "ru": "Скотный двор",
+   "id": "cattle farm",
+   "italic": false,
+   "disc": "Скотный двор",
+   "status": "совпадает"
+  },
+  {
+   "line": 341,
+   "cat": "buildings",
+   "en": "Tannery",
+   "ru": "Дубильня",
+   "id": "tannery",
+   "italic": false,
+   "disc": "Дубильня",
+   "status": "совпадает"
+  },
+  {
+   "line": 342,
+   "cat": "buildings",
+   "en": "Butcher",
+   "ru": "Лавка мясника",
+   "id": "butcher",
+   "italic": false,
+   "disc": "Лавка мясника",
+   "status": "совпадает"
+  },
+  {
+   "line": 343,
+   "cat": "buildings",
+   "en": "Stud Farm",
+   "ru": "Конный завод",
+   "id": "horse breed",
+   "italic": false,
+   "disc": "Конный завод",
+   "status": "совпадает"
+  },
+  {
+   "line": 349,
+   "cat": "buildings",
+   "en": "Fishmonger",
+   "ru": "Рыбная лавка",
+   "id": "fisherman",
+   "italic": false,
+   "disc": "Рыбная лавка",
+   "status": "совпадает"
+  },
+  {
+   "line": 350,
+   "cat": "buildings",
+   "en": "Docks",
+   "ru": "Доки",
+   "id": "docks",
+   "italic": false,
+   "disc": "Доки",
+   "status": "совпадает"
+  },
+  {
+   "line": 351,
+   "cat": "buildings",
+   "en": "Harbour",
+   "ru": "Гавань",
+   "id": "harbour",
+   "italic": false,
+   "disc": "Гавань",
+   "status": "совпадает"
+  },
+  {
+   "line": 352,
+   "cat": "buildings",
+   "en": "Admiralty",
+   "ru": "Адмиралтейство",
+   "id": "admiralty",
+   "italic": false,
+   "disc": "Адмиралтейство",
+   "status": "совпадает"
+  },
+  {
+   "line": 353,
+   "cat": "buildings",
+   "en": "Coast Guard",
+   "ru": "Береговая охрана",
+   "id": "coast guard",
+   "italic": false,
+   "disc": "Береговая охрана",
+   "status": "совпадает"
+  },
+  {
+   "line": 354,
+   "cat": "buildings",
+   "en": "Pickler",
+   "ru": "Коптильня",
+   "id": "pickler",
+   "italic": false,
+   "disc": "Коптильня",
+   "status": "совпадает"
+  },
+  {
+   "line": 360,
+   "cat": "buildings",
+   "en": "Training Grounds",
+   "ru": "Казарма",
+   "id": "training grounds",
+   "italic": false,
+   "disc": "Казармы",
+   "status": "другое"
+  },
+  {
+   "line": 361,
+   "cat": "buildings",
+   "en": "Swordsmith",
+   "ru": "Кузница",
+   "id": "swordsmith",
+   "italic": false,
+   "disc": "Кузница",
+   "status": "совпадает"
+  },
+  {
+   "line": 362,
+   "cat": "buildings",
+   "en": "Sword Mastersmithy",
+   "ru": "*Мастер мечей*",
+   "id": "swords master",
+   "italic": true,
+   "disc": "Цех оружейников",
+   "status": "другое"
+  },
+  {
+   "line": 363,
+   "cat": "buildings",
+   "en": "Axe Smith",
+   "ru": "Кузница топоров",
+   "id": "axes master",
+   "italic": false,
+   "disc": "Кузница топоров",
+   "status": "совпадает"
+  },
+  {
+   "line": 364,
+   "cat": "buildings",
+   "en": "Spear Maker",
+   "ru": "Копейный цех",
+   "id": "spear master",
+   "italic": false,
+   "disc": "Копейный цех",
+   "status": "совпадает"
+  },
+  {
+   "line": 365,
+   "cat": "buildings",
+   "en": "Halberd Mastersmithy",
+   "ru": "*Мастер алебард*",
+   "id": "halberd master",
+   "italic": true,
+   "disc": "Кузница алебард",
+   "status": "другое"
+  },
+  {
+   "line": 366,
+   "cat": "buildings",
+   "en": "Fletcher",
+   "ru": "Стрельбище",
+   "id": "fletcher",
+   "italic": false,
+   "disc": "Стрельбище",
+   "status": "совпадает"
+  },
+  {
+   "line": 367,
+   "cat": "buildings",
+   "en": "Armoury",
+   "ru": "*Оружейная*",
+   "id": "armory",
+   "italic": true,
+   "disc": "Цех бронников",
+   "status": "другое"
+  },
+  {
+   "line": 368,
+   "cat": "buildings",
+   "en": "Chain Mail Workshop",
+   "ru": "*Кольчужная мастерская*",
+   "id": "chain mail",
+   "italic": true,
+   "disc": "Цех кольчуг",
+   "status": "другое"
+  },
+  {
+   "line": 369,
+   "cat": "buildings",
+   "en": "Scale Armourer",
+   "ru": "*Чешуйчатая броня*",
+   "id": "scale armor",
+   "italic": true,
+   "disc": "Цех панцирей",
+   "status": "другое"
+  },
+  {
+   "line": 370,
+   "cat": "buildings",
+   "en": "Plate Armourer",
+   "ru": "*Латная мастерская*",
+   "id": "plate armor",
+   "italic": true,
+   "disc": "Мастерская лат",
+   "status": "другое"
+  },
+  {
+   "line": 371,
+   "cat": "buildings",
+   "en": "Stable",
+   "ru": "Конюшни",
+   "id": "stable",
+   "italic": false,
+   "disc": "Конюшня",
+   "status": "другое"
+  },
+  {
+   "line": 372,
+   "cat": "buildings",
+   "en": "Siege Workshop",
+   "ru": "Гильдия механиков",
+   "id": "siege workshop",
+   "italic": false,
+   "disc": "Гильдия механиков",
+   "status": "совпадает"
+  },
+  {
+   "line": 378,
+   "cat": "buildings",
+   "en": "Palisade",
+   "ru": "Частокол",
+   "id": "palisade",
+   "italic": false,
+   "disc": "Частокол",
+   "status": "совпадает"
+  },
+  {
+   "line": 379,
+   "cat": "buildings",
+   "en": "Stone Wall",
+   "ru": "Каменная стена",
+   "id": "stone wall",
+   "italic": false,
+   "disc": "Каменная стена",
+   "status": "совпадает"
+  },
+  {
+   "line": 380,
+   "cat": "buildings",
+   "en": "Bulwark",
+   "ru": "Вал",
+   "id": "bulwark",
+   "italic": false,
+   "disc": "Вал",
+   "status": "совпадает"
+  },
+  {
+   "line": 381,
+   "cat": "buildings",
+   "en": "Moat",
+   "ru": "Ров",
+   "id": "trench",
+   "italic": false,
+   "disc": "Ров",
+   "status": "совпадает"
+  },
+  {
+   "line": 382,
+   "cat": "buildings",
+   "en": "Drum Towers",
+   "ru": "Круглые башни",
+   "id": "wall platforms",
+   "italic": false,
+   "disc": "Круглые башни",
+   "status": "совпадает"
+  },
+  {
+   "line": 383,
+   "cat": "buildings",
+   "en": "Catapults",
+   "ru": "Катапульты",
+   "id": "catapults",
+   "italic": false,
+   "disc": "Катапульты",
+   "status": "совпадает"
+  },
+  {
+   "line": 384,
+   "cat": "buildings",
+   "en": "Gate Towers",
+   "ru": "Надвратные башни",
+   "id": "gate towers",
+   "italic": false,
+   "disc": "Надвратные башни",
+   "status": "совпадает"
+  },
+  {
+   "line": 385,
+   "cat": "buildings",
+   "en": "Cauldrons",
+   "ru": "Котлы",
+   "id": "cauldrons",
+   "italic": false,
+   "disc": "Котлы",
+   "status": "совпадает"
+  },
+  {
+   "line": 386,
+   "cat": "buildings",
+   "en": "Corner Towers",
+   "ru": "Угловые башни",
+   "id": "corner towers",
+   "italic": false,
+   "disc": "Угловые башни",
+   "status": "совпадает"
+  },
+  {
+   "line": 387,
+   "cat": "buildings",
+   "en": "Ballista Towers",
+   "ru": "Башни для баллист",
+   "id": "ballista towers",
+   "italic": false,
+   "disc": "Башни для баллист",
+   "status": "совпадает"
+  },
+  {
+   "line": 440,
+   "cat": "province_features",
+   "en": "Fishery",
+   "ru": "рыба",
+   "id": "fish",
+   "italic": false,
+   "disc": "Рыбные угодья",
+   "status": "другое"
+  },
+  {
+   "line": 441,
+   "cat": "province_features",
+   "en": "Gameland",
+   "ru": "охотничьи угодья",
+   "id": "game",
+   "italic": false,
+   "disc": "Охотничьи угодья",
+   "status": "совпадает"
+  },
+  {
+   "line": 442,
+   "cat": "province_features",
+   "en": "Pasture",
+   "ru": "пастбища",
+   "id": "pasture",
+   "italic": false,
+   "disc": "Пастбища",
+   "status": "совпадает"
+  },
+  {
+   "line": 443,
+   "cat": "province_features",
+   "en": "Marble Deposits",
+   "ru": "мрамор",
+   "id": "marble deposits",
+   "italic": false,
+   "disc": "Залежи мрамора",
+   "status": "близко"
+  },
+  {
+   "line": 444,
+   "cat": "province_features",
+   "en": "Silver Ore",
+   "ru": "серебро",
+   "id": "silver deposits",
+   "italic": false,
+   "disc": "Серебряная руда",
+   "status": "другое"
+  },
+  {
+   "line": 445,
+   "cat": "province_features",
+   "en": "Brine Deposits",
+   "ru": "соль",
+   "id": "sal",
+   "italic": false,
+   "disc": "Соль",
+   "status": "совпадает"
+  },
+  {
+   "line": 446,
+   "cat": "province_features",
+   "en": "Fertile Soil",
+   "ru": "плодородная земля",
+   "id": "fertile soil",
+   "italic": false,
+   "disc": "Плодородные почвы",
+   "status": "другое"
+  },
+  {
+   "line": 447,
+   "cat": "province_features",
+   "en": "Mineral Deposits",
+   "ru": "минералы",
+   "id": "minerals",
+   "italic": false,
+   "disc": "Залежи минералов",
+   "status": "другое"
+  },
+  {
+   "line": 467,
+   "cat": "goods",
+   "en": "Wine",
+   "ru": "вино",
+   "id": "wine",
+   "italic": false,
+   "disc": "Вино",
+   "status": "совпадает"
+  },
+  {
+   "line": 468,
+   "cat": "goods",
+   "en": "Honey",
+   "ru": "мёд",
+   "id": "honey",
+   "italic": false,
+   "disc": "Мед",
+   "status": "совпадает"
+  },
+  {
+   "line": 469,
+   "cat": "goods",
+   "en": "Wax",
+   "ru": "воск",
+   "id": "wax",
+   "italic": false,
+   "disc": "Воск",
+   "status": "совпадает"
+  },
+  {
+   "line": 470,
+   "cat": "goods",
+   "en": "Linen",
+   "ru": "лён",
+   "id": "linen",
+   "italic": false,
+   "disc": "Лен",
+   "status": "совпадает"
+  },
+  {
+   "line": 471,
+   "cat": "goods",
+   "en": "Tackling",
+   "ru": "снасти",
+   "id": "tackling",
+   "italic": false,
+   "disc": "Снасти",
+   "status": "совпадает"
+  },
+  {
+   "line": 472,
+   "cat": "goods",
+   "en": "Clothes",
+   "ru": "одежда",
+   "id": "clothes",
+   "italic": false,
+   "disc": "Одежда",
+   "status": "совпадает"
+  },
+  {
+   "line": 473,
+   "cat": "goods",
+   "en": "Dyes",
+   "ru": "краски",
+   "id": "dyes",
+   "italic": false,
+   "disc": "Краски",
+   "status": "совпадает"
+  },
+  {
+   "line": 474,
+   "cat": "goods",
+   "en": "Ink",
+   "ru": "чернила",
+   "id": "ink",
+   "italic": false,
+   "disc": "Чернила",
+   "status": "совпадает"
+  },
+  {
+   "line": 475,
+   "cat": "goods",
+   "en": "Salt",
+   "ru": "соль",
+   "id": "salt",
+   "italic": false,
+   "disc": "Соль",
+   "status": "совпадает"
+  },
+  {
+   "line": 476,
+   "cat": "goods",
+   "en": "Silver",
+   "ru": "серебро",
+   "id": "silver",
+   "italic": false,
+   "disc": "Серебро",
+   "status": "совпадает"
+  },
+  {
+   "line": 477,
+   "cat": "goods",
+   "en": "Hides",
+   "ru": "шкуры",
+   "id": "hides",
+   "italic": false,
+   "disc": "Шкуры",
+   "status": "совпадает"
+  },
+  {
+   "line": 478,
+   "cat": "goods",
+   "en": "Meat",
+   "ru": "мясо",
+   "id": "meat",
+   "italic": false,
+   "disc": "Мясо",
+   "status": "совпадает"
+  },
+  {
+   "line": 479,
+   "cat": "goods",
+   "en": "Leather",
+   "ru": "кожа",
+   "id": "leather",
+   "italic": false,
+   "disc": "Кожа",
+   "status": "совпадает"
+  },
+  {
+   "line": 480,
+   "cat": "goods",
+   "en": "Horses",
+   "ru": "лошади",
+   "id": "horses",
+   "italic": false,
+   "disc": "Лошади",
+   "status": "совпадает"
+  },
+  {
+   "line": 481,
+   "cat": "goods",
+   "en": "Wool",
+   "ru": "шерсть",
+   "id": "wool",
+   "italic": false,
+   "disc": "Шерсть",
+   "status": "совпадает"
+  },
+  {
+   "line": 482,
+   "cat": "goods",
+   "en": "Parchment",
+   "ru": "пергамент",
+   "id": "parchment",
+   "italic": false,
+   "disc": "Пергамент",
+   "status": "совпадает"
+  },
+  {
+   "line": 483,
+   "cat": "goods",
+   "en": "Columns",
+   "ru": "колонны",
+   "id": "columns",
+   "italic": false,
+   "disc": "Колонны",
+   "status": "совпадает"
+  },
+  {
+   "line": 484,
+   "cat": "goods",
+   "en": "Statues",
+   "ru": "скульптуры",
+   "id": "statues",
+   "italic": false,
+   "disc": "Скульптуры",
+   "status": "совпадает"
+  },
+  {
+   "line": 485,
+   "cat": "goods",
+   "en": "Illustrated Books",
+   "ru": "книги с миниатюрами",
+   "id": "books",
+   "italic": false,
+   "disc": "Книги с миниатюрами",
+   "status": "совпадает"
+  },
+  {
+   "line": 491,
+   "cat": "advantages",
+   "en": "Glorious Conquest",
+   "ru": "Великое завоевание",
+   "id": "glorious conquest",
+   "italic": false,
+   "disc": "Великое завоевание",
+   "status": "совпадает"
+  },
+  {
+   "line": 492,
+   "cat": "advantages",
+   "en": "Secret Order",
+   "ru": "Тайный орден",
+   "id": "secret order",
+   "italic": false,
+   "disc": "Тайный орден",
+   "status": "совпадает"
+  },
+  {
+   "line": 493,
+   "cat": "advantages",
+   "en": "Grand Cathedral",
+   "ru": "Великолепный собор",
+   "id": "great cathedral",
+   "italic": false,
+   "disc": "Великолепный собор",
+   "status": "совпадает"
+  },
+  {
+   "line": 494,
+   "cat": "advantages",
+   "en": "Silk Route",
+   "ru": "Шёлковый путь",
+   "id": "silk route",
+   "italic": false,
+   "disc": "Шелковый путь",
+   "status": "совпадает"
+  },
+  {
+   "line": 495,
+   "cat": "advantages",
+   "en": "Age of Discoveries",
+   "ru": "Эпоха открытий",
+   "id": "age of discoveries",
+   "italic": false,
+   "disc": "Эпоха открытий",
+   "status": "совпадает"
+  },
+  {
+   "line": 496,
+   "cat": "advantages",
+   "en": "Age of Enlightenment",
+   "ru": "Просвещение",
+   "id": "age of enlightment",
+   "italic": false,
+   "disc": "Просвещение",
+   "status": "совпадает"
+  },
+  {
+   "line": 497,
+   "cat": "advantages",
+   "en": "Grand Fortress",
+   "ru": "Крепость",
+   "id": "great fortress",
+   "italic": false,
+   "disc": "Крепость",
+   "status": "совпадает"
+  },
+  {
+   "line": 498,
+   "cat": "advantages",
+   "en": "Crop Rotation",
+   "ru": "Севооборот",
+   "id": "crop rotation",
+   "italic": false,
+   "disc": "Севооборот",
+   "status": "совпадает"
+  },
+  {
+   "line": 499,
+   "cat": "advantages",
+   "en": "Urbanisation",
+   "ru": "Урбанизация",
+   "id": "urbanization",
+   "italic": false,
+   "disc": "Урбанизация",
+   "status": "совпадает"
+  },
+  {
+   "line": 500,
+   "cat": "advantages",
+   "en": "Spring Festivals",
+   "ru": "Празднества",
+   "id": "spring festival",
+   "italic": false,
+   "disc": "Празднества",
+   "status": "совпадает"
+  },
+  {
+   "line": 570,
+   "cat": "religions",
+   "en": "Catholic",
+   "ru": "католики",
+   "id": "catholic",
+   "italic": false,
+   "disc": "Католичество",
+   "status": "другое"
+  },
+  {
+   "line": 571,
+   "cat": "religions",
+   "en": "Excommunicated Catholic",
+   "ru": "отлучённые",
+   "id": "catholic_excommunicated",
+   "italic": false,
+   "disc": "Отлученные католики",
+   "status": "близко"
+  },
+  {
+   "line": 572,
+   "cat": "religions",
+   "en": "Dependent Orthodox",
+   "ru": "православные под Константинополем",
+   "id": "orthodox_dependent",
+   "italic": false,
+   "disc": "Подчиненная митрополия",
+   "status": "другое"
+  },
+  {
+   "line": 573,
+   "cat": "religions",
+   "en": "Independent Orthodox",
+   "ru": "автокефалия",
+   "id": "orthodox_independent",
+   "italic": false,
+   "disc": "Независимая патриархия",
+   "status": "другое"
+  },
+  {
+   "line": 574,
+   "cat": "religions",
+   "en": "Muslim",
+   "ru": "мусульмане",
+   "id": "muslim",
+   "italic": false,
+   "disc": "Ислам",
+   "status": "другое"
+  },
+  {
+   "line": 575,
+   "cat": "religions",
+   "en": "Pagan",
+   "ru": "язычники",
+   "id": "pagan",
+   "italic": false,
+   "disc": "Язычество",
+   "status": "другое"
+  },
+  {
+   "line": 636,
+   "cat": "knight_professions",
+   "en": "Marshal",
+   "ru": "полководец",
+   "id": "marshal",
+   "italic": false,
+   "disc": "полководец",
+   "status": "совпадает"
+  },
+  {
+   "line": 637,
+   "cat": "knight_professions",
+   "en": "Merchant",
+   "ru": "торговец",
+   "id": "trader",
+   "italic": false,
+   "disc": "торговец",
+   "status": "совпадает"
+  },
+  {
+   "line": 638,
+   "cat": "knight_professions",
+   "en": "Cleric",
+   "ru": "священнослужитель",
+   "id": "cleric",
+   "italic": false,
+   "disc": "миссионер",
+   "status": "другое"
+  },
+  {
+   "line": 639,
+   "cat": "knight_professions",
+   "en": "Landlord",
+   "ru": "мажордом",
+   "id": "farmer",
+   "italic": false,
+   "disc": "мажордом",
+   "status": "совпадает"
+  },
+  {
+   "line": 640,
+   "cat": "knight_professions",
+   "en": "Builder",
+   "ru": "зодчий",
+   "id": "builder",
+   "italic": false,
+   "disc": "зодчий",
+   "status": "совпадает"
+  },
+  {
+   "line": 641,
+   "cat": "knight_professions",
+   "en": "Spy",
+   "ru": "шпион",
+   "id": "spy",
+   "italic": false,
+   "disc": "шпион",
+   "status": "совпадает"
+  },
+  {
+   "line": 668,
+   "cat": "marshal_skills",
+   "en": "Leadership",
+   "ru": "Отец солдат",
+   "id": "leadership_m",
+   "italic": false,
+   "disc": "Отец солдатам",
+   "status": "близко"
+  },
+  {
+   "line": 669,
+   "cat": "marshal_skills",
+   "en": "Dread",
+   "ru": "Внушает трепет",
+   "id": "dread_m",
+   "italic": false,
+   "disc": "Внушает трепет",
+   "status": "совпадает"
+  },
+  {
+   "line": 670,
+   "cat": "marshal_skills",
+   "en": "Sword Mastery",
+   "ru": "Мастер меча",
+   "id": "swordsman_m",
+   "italic": false,
+   "disc": "Мастер меча",
+   "status": "совпадает"
+  },
+  {
+   "line": 671,
+   "cat": "marshal_skills",
+   "en": "Archery Mastery",
+   "ru": "Мастер лука",
+   "id": "archer_m",
+   "italic": false,
+   "disc": "Мастер лука",
+   "status": "совпадает"
+  },
+  {
+   "line": 672,
+   "cat": "marshal_skills",
+   "en": "Spear Mastery",
+   "ru": "Мастер копья",
+   "id": "spearman_m",
+   "italic": false,
+   "disc": "Мастер копья",
+   "status": "совпадает"
+  },
+  {
+   "line": 673,
+   "cat": "marshal_skills",
+   "en": "Cavalry Mastery",
+   "ru": "Всадник",
+   "id": "cavalry_m",
+   "italic": false,
+   "disc": "Всадник",
+   "status": "совпадает"
+  },
+  {
+   "line": 674,
+   "cat": "marshal_skills",
+   "en": "Learning",
+   "ru": "Сметливый",
+   "id": "learning_m",
+   "italic": false,
+   "disc": "Сметливый",
+   "status": "совпадает"
+  },
+  {
+   "line": 675,
+   "cat": "marshal_skills",
+   "en": "Engineering",
+   "ru": "Инженер",
+   "id": "engineering_m",
+   "italic": false,
+   "disc": "Инженер",
+   "status": "совпадает"
+  },
+  {
+   "line": 676,
+   "cat": "marshal_skills",
+   "en": "Ballistics",
+   "ru": "Знаток баллистики",
+   "id": "ballistics_m",
+   "italic": false,
+   "disc": "Знаток баллистики",
+   "status": "совпадает"
+  },
+  {
+   "line": 677,
+   "cat": "marshal_skills",
+   "en": "Strategist",
+   "ru": "Стратег",
+   "id": "strategist_m",
+   "italic": false,
+   "disc": "Стратег",
+   "status": "совпадает"
+  },
+  {
+   "line": 678,
+   "cat": "marshal_skills",
+   "en": "Manoeuvre",
+   "ru": "Мастер манёвра",
+   "id": "manuvers_m",
+   "italic": false,
+   "disc": "Мастер маневра",
+   "status": "совпадает"
+  },
+  {
+   "line": 679,
+   "cat": "marshal_skills",
+   "en": "Healer",
+   "ru": "Целитель",
+   "id": "healer_m",
+   "italic": false,
+   "disc": "Целитель",
+   "status": "совпадает"
+  },
+  {
+   "line": 680,
+   "cat": "marshal_skills",
+   "en": "Conqueror",
+   "ru": "Завоеватель",
+   "id": "conqueror_m",
+   "italic": false,
+   "disc": "Завоеватель",
+   "status": "совпадает"
+  },
+  {
+   "line": 681,
+   "cat": "marshal_skills",
+   "en": "Fanatic",
+   "ru": "Фанатик",
+   "id": "fanatic_m",
+   "italic": false,
+   "disc": "Фанатик",
+   "status": "совпадает"
+  },
+  {
+   "line": 682,
+   "cat": "marshal_skills",
+   "en": "Admiral",
+   "ru": "Адмирал",
+   "id": "admiral_m",
+   "italic": false,
+   "disc": "Адмирал",
+   "status": "совпадает"
+  },
+  {
+   "line": 683,
+   "cat": "marshal_skills",
+   "en": "Enforcer",
+   "ru": "Вымогатель",
+   "id": "enforcer_m",
+   "italic": false,
+   "disc": "Вымогатель",
+   "status": "совпадает"
+  },
+  {
+   "line": 684,
+   "cat": "marshal_skills",
+   "en": "Tactics",
+   "ru": "Тактик",
+   "id": "tactics_m",
+   "italic": false,
+   "disc": "Тактик",
+   "status": "совпадает"
+  },
+  {
+   "line": 685,
+   "cat": "marshal_skills",
+   "en": "Jousting",
+   "ru": "Мастер ристалищ",
+   "id": "joustling_m",
+   "italic": false,
+   "disc": "Мастер ристалищ",
+   "status": "совпадает"
+  },
+  {
+   "line": 686,
+   "cat": "marshal_skills",
+   "en": "Endurance",
+   "ru": "Выносливость",
+   "id": "endurance_m",
+   "italic": false,
+   "disc": "Выносливость",
+   "status": "совпадает"
+  },
+  {
+   "line": 687,
+   "cat": "marshal_skills",
+   "en": "Night Stalker",
+   "ru": "Крадущийся в ночи",
+   "id": "stalker_m",
+   "italic": false,
+   "disc": "Крадущийся в ночи",
+   "status": "совпадает"
+  },
+  {
+   "line": 688,
+   "cat": "marshal_skills",
+   "en": "Logistics",
+   "ru": "Хозяйственник",
+   "id": "logistics_m",
+   "italic": false,
+   "disc": "Хозяйственник",
+   "status": "совпадает"
+  },
+  {
+   "line": 689,
+   "cat": "marshal_skills",
+   "en": "Siegecraft",
+   "ru": "Мастер осады",
+   "id": "siegecraft_m",
+   "italic": false,
+   "disc": "Мастер осады",
+   "status": "совпадает"
+  },
+  {
+   "line": 690,
+   "cat": "marshal_skills",
+   "en": "Iron Fist",
+   "ru": "Стальной кулак",
+   "id": "ironfist_m",
+   "italic": false,
+   "disc": "Стальной кулак",
+   "status": "совпадает"
+  },
+  {
+   "line": 797,
+   "cat": "spy_actions",
+   "en": "Peace Persuasion",
+   "ru": "склонить к миру",
+   "id": "sign_peace",
+   "italic": false,
+   "disc": "Склонить к мирным переговорам",
+   "status": "другое"
+  },
+  {
+   "line": 798,
+   "cat": "spy_actions",
+   "en": "Instigate Army Revolt",
+   "ru": "поднять бунт армий",
+   "id": "army_revolt",
+   "italic": false,
+   "disc": "Склонить армию к мятежу.",
+   "status": "другое"
+  },
+  {
+   "line": 799,
+   "cat": "spy_actions",
+   "en": "Divert Crusade",
+   "ru": "отвести крестовый поход",
+   "id": "divert_crusade",
+   "italic": false,
+   "disc": "Перенаправить крестовый поход",
+   "status": "другое"
+  },
+  {
+   "line": 800,
+   "cat": "spy_actions",
+   "en": "Invade",
+   "ru": "вторгнуться",
+   "id": "invade",
+   "italic": false,
+   "disc": "Совершить вторжение",
+   "status": "другое"
+  },
+  {
+   "line": 801,
+   "cat": "spy_actions",
+   "en": "Steal Gold",
+   "ru": "украсть золото",
+   "id": "steal_treasury",
+   "italic": false,
+   "disc": "Украсть золото",
+   "status": "совпадает"
+  },
+  {
+   "line": 802,
+   "cat": "spy_actions",
+   "en": "Sabotage Trade Route",
+   "ru": "сорвать торговлю",
+   "id": "trade_scandal",
+   "italic": false,
+   "disc": "Препятствовать торговле",
+   "status": "другое"
+  },
+  {
+   "line": 803,
+   "cat": "spy_actions",
+   "en": "Arrange Annexation",
+   "ru": "аннексия",
+   "id": "arrange_anexion",
+   "italic": false,
+   "disc": "Аннексия <COST>",
+   "status": "совпадает"
+  },
+  {
+   "line": 804,
+   "cat": "spy_actions",
+   "en": "Hand over Town",
+   "ru": "сдать город",
+   "id": "hand_town_keys",
+   "italic": false,
+   "disc": "Сдать город",
+   "status": "совпадает"
+  },
+  {
+   "line": 805,
+   "cat": "spy_actions",
+   "en": "Claim Independency",
+   "ru": "отложиться",
+   "id": "raise_independance",
+   "italic": false,
+   "disc": "Провозгласить независимость",
+   "status": "другое"
+  },
+  {
+   "line": 806,
+   "cat": "spy_actions",
+   "en": "Propagate Culture",
+   "ru": "сеять культуру",
+   "id": "propagade_culture",
+   "italic": false,
+   "disc": "Приобщать к культуре <COST>",
+   "status": "другое"
+  },
+  {
+   "line": 807,
+   "cat": "spy_actions",
+   "en": "Spread Heresy",
+   "ru": "ересь",
+   "id": "spread_heresy",
+   "italic": false,
+   "disc": "Распространять ересь",
+   "status": "близко"
+  },
+  {
+   "line": 808,
+   "cat": "spy_actions",
+   "en": "Spread Religion",
+   "ru": "своя вера",
+   "id": "spread_religion",
+   "italic": false,
+   "disc": "Проповедовать %1<PLAYERRELIGION>%",
+   "status": "другое"
+  },
+  {
+   "line": 809,
+   "cat": "spy_actions",
+   "en": "Assassinate Royal Family",
+   "ru": "убить члена семьи",
+   "id": "kill_prince",
+   "italic": false,
+   "disc": "Убить королевского родственника",
+   "status": "другое"
+  },
+  {
+   "line": 810,
+   "cat": "spy_actions",
+   "en": "Assassinate King",
+   "ru": "убить короля",
+   "id": "kill_king",
+   "italic": false,
+   "disc": "Убить короля",
+   "status": "совпадает"
+  },
+  {
+   "line": 811,
+   "cat": "spy_actions",
+   "en": "Nasty Gossips",
+   "ru": "злая сплетня",
+   "id": "nasty_gossips",
+   "italic": false,
+   "disc": "Грязные сплетни",
+   "status": "другое"
+  },
+  {
+   "line": 812,
+   "cat": "spy_actions",
+   "en": "Excommunicate",
+   "ru": "отлучить",
+   "id": "excomunicate",
+   "italic": false,
+   "disc": "Отлучение",
+   "status": "другое"
+  },
+  {
+   "line": 813,
+   "cat": "spy_actions",
+   "en": "Call for a crusade",
+   "ru": "объявить поход",
+   "id": "preach_crusade",
+   "italic": false,
+   "disc": "Созвать крестовый поход против %1врагов веры% <COST>.",
+   "status": "другое"
+  },
+  {
+   "line": 814,
+   "cat": "spy_actions",
+   "en": "Declare war",
+   "ru": "объявить войну",
+   "id": "declare_war",
+   "italic": false,
+   "disc": "Объявить войну",
+   "status": "совпадает"
+  },
+  {
+   "line": 815,
+   "cat": "spy_actions",
+   "en": "Hand over Crown",
+   "ru": "передать корону",
+   "id": "hand_crown",
+   "italic": false,
+   "disc": "Сложить корону",
+   "status": "другое"
+  },
+  {
+   "line": 816,
+   "cat": "spy_actions",
+   "en": "Desert",
+   "ru": "сбежать",
+   "id": "defect",
+   "italic": false,
+   "disc": "Дезертировать",
+   "status": "другое"
+  },
+  {
+   "line": 852,
+   "cat": "units",
+   "en": "Peasants",
+   "ru": "Крестьяне",
+   "id": "militia",
+   "italic": false,
+   "disc": "Крестьяне",
+   "status": "совпадает"
+  },
+  {
+   "line": 853,
+   "cat": "units",
+   "en": "Axemen",
+   "ru": "Ополченцы",
+   "id": "axeman",
+   "italic": false,
+   "disc": "Ополченцы",
+   "status": "совпадает"
+  },
+  {
+   "line": 854,
+   "cat": "units",
+   "en": "Slavonic Axemen",
+   "ru": "Славянские ополченцы",
+   "id": "slav axeman",
+   "italic": false,
+   "disc": "Славянское ополчение",
+   "status": "другое"
+  },
+  {
+   "line": 855,
+   "cat": "units",
+   "en": "Vikings",
+   "ru": "Викинги",
+   "id": "viking",
+   "italic": false,
+   "disc": "Викинги",
+   "status": "совпадает"
+  },
+  {
+   "line": 856,
+   "cat": "units",
+   "en": "Varangians",
+   "ru": "Варяги",
+   "id": "varangian",
+   "italic": false,
+   "disc": "Варяги",
+   "status": "совпадает"
+  },
+  {
+   "line": 857,
+   "cat": "units",
+   "en": "Akyndji",
+   "ru": "Акинджи",
+   "id": "akyndjia",
+   "italic": false,
+   "disc": "Акинджи",
+   "status": "совпадает"
+  },
+  {
+   "line": 858,
+   "cat": "units",
+   "en": "Spearmen",
+   "ru": "Копейщики",
+   "id": "spearman",
+   "italic": false,
+   "disc": "Копейщики",
+   "status": "совпадает"
+  },
+  {
+   "line": 859,
+   "cat": "units",
+   "en": "Desert Spearmen",
+   "ru": "Копейщики пустыни",
+   "id": "desert spearman",
+   "italic": false,
+   "disc": "Копейщики пустыни",
+   "status": "совпадает"
+  },
+  {
+   "line": 860,
+   "cat": "units",
+   "en": "Halberdiers",
+   "ru": "Алебардисты",
+   "id": "halberdier",
+   "italic": false,
+   "disc": "Алебардщики",
+   "status": "другое"
+  },
+  {
+   "line": 861,
+   "cat": "units",
+   "en": "Swordsmen",
+   "ru": "Меченосцы",
+   "id": "swordsman",
+   "italic": false,
+   "disc": "Меченосцы",
+   "status": "совпадает"
+  },
+  {
+   "line": 862,
+   "cat": "units",
+   "en": "Saracens",
+   "ru": "Сарацины",
+   "id": "saracen",
+   "italic": false,
+   "disc": "Сарацины",
+   "status": "совпадает"
+  },
+  {
+   "line": 863,
+   "cat": "units",
+   "en": "Highlanders",
+   "ru": "Горцы",
+   "id": "highlander",
+   "italic": false,
+   "disc": "Горцы",
+   "status": "совпадает"
+  },
+  {
+   "line": 864,
+   "cat": "units",
+   "en": "Heavy Swordsmen",
+   "ru": "Тяжёлые меченосцы",
+   "id": "heavy swordsman",
+   "italic": false,
+   "disc": "Тяжелые меченосцы",
+   "status": "совпадает"
+  },
+  {
+   "line": 865,
+   "cat": "units",
+   "en": "Men-At-Arms",
+   "ru": "Дружинники",
+   "id": "man at arms",
+   "italic": false,
+   "disc": "Дружинники",
+   "status": "совпадает"
+  },
+  {
+   "line": 866,
+   "cat": "units",
+   "en": "Normans",
+   "ru": "Норманны",
+   "id": "norman",
+   "italic": false,
+   "disc": "Норманны",
+   "status": "совпадает"
+  },
+  {
+   "line": 867,
+   "cat": "units",
+   "en": "Roman Infantry",
+   "ru": "Ромейская пехота",
+   "id": "roman infantry",
+   "italic": false,
+   "disc": "Ромейская пехота",
+   "status": "совпадает"
+  },
+  {
+   "line": 868,
+   "cat": "units",
+   "en": "Town Guards",
+   "ru": "Городские дружинники",
+   "id": "castle guard",
+   "italic": false,
+   "disc": "Городские дружинники",
+   "status": "совпадает"
+  },
+  {
+   "line": 869,
+   "cat": "units",
+   "en": "Crusader Infantry",
+   "ru": "Крестоносная пехота",
+   "id": "crusader infantry",
+   "italic": false,
+   "disc": "Крестоносная пехота",
+   "status": "совпадает"
+  },
+  {
+   "line": 870,
+   "cat": "units",
+   "en": "Teutonic Knights",
+   "ru": "Тевтонские рыцари",
+   "id": "teutonic champion",
+   "italic": false,
+   "disc": "Тевтонские рыцари",
+   "status": "совпадает"
+  },
+  {
+   "line": 871,
+   "cat": "units",
+   "en": "Templars",
+   "ru": "Храмовники",
+   "id": "templar",
+   "italic": false,
+   "disc": "Храмовники",
+   "status": "совпадает"
+  },
+  {
+   "line": 872,
+   "cat": "units",
+   "en": "Janissaries",
+   "ru": "Янычары",
+   "id": "janissary",
+   "italic": false,
+   "disc": "Янычары",
+   "status": "совпадает"
+  },
+  {
+   "line": 873,
+   "cat": "units",
+   "en": "Bowmen",
+   "ru": "Лучники",
+   "id": "bowman",
+   "italic": false,
+   "disc": "Лучники",
+   "status": "совпадает"
+  },
+  {
+   "line": 874,
+   "cat": "units",
+   "en": "Slavonic Bowmen",
+   "ru": "Славянские лучники",
+   "id": "slav bowman",
+   "italic": false,
+   "disc": "Славянские лучники",
+   "status": "совпадает"
+  },
+  {
+   "line": 875,
+   "cat": "units",
+   "en": "Archers",
+   "ru": "Стрелки",
+   "id": "archer",
+   "italic": false,
+   "disc": "Стрелки",
+   "status": "совпадает"
+  },
+  {
+   "line": 876,
+   "cat": "units",
+   "en": "Desert Archers",
+   "ru": "Лучники пустыни",
+   "id": "desert archer",
+   "italic": false,
+   "disc": "Лучники пустыни",
+   "status": "совпадает"
+  },
+  {
+   "line": 877,
+   "cat": "units",
+   "en": "Heavy Archers",
+   "ru": "Тяжёлые лучники",
+   "id": "heavy archer",
+   "italic": false,
+   "disc": "Тяжелые лучники",
+   "status": "совпадает"
+  },
+  {
+   "line": 878,
+   "cat": "units",
+   "en": "Crossbowmen",
+   "ru": "Арбалетчики",
+   "id": "crossbowman",
+   "italic": false,
+   "disc": "Арбалетчики",
+   "status": "совпадает"
+  },
+  {
+   "line": 879,
+   "cat": "units",
+   "en": "Crusader Crossbowmen",
+   "ru": "Крестоносные арбалетчики",
+   "id": "crusader crossbow",
+   "italic": false,
+   "disc": "Крестоносные арбалетчики",
+   "status": "совпадает"
+  },
+  {
+   "line": 880,
+   "cat": "units",
+   "en": "Heavy Crossbowmen",
+   "ru": "Тяжёлые арбалетчики",
+   "id": "heavy crossbow",
+   "italic": false,
+   "disc": "Тяжелые арбалетчики",
+   "status": "совпадает"
+  },
+  {
+   "line": 881,
+   "cat": "units",
+   "en": "Longbowmen",
+   "ru": "*Длиннолучники* («Валлийские лучники»?)",
+   "id": "longbowman",
+   "italic": true,
+   "disc": "Валлийские лучники",
+   "status": "близко"
+  },
+  {
+   "line": 882,
+   "cat": "units",
+   "en": "Horse Archers",
+   "ru": "Конные лучники",
+   "id": "horse archer",
+   "italic": false,
+   "disc": "Конные лучники",
+   "status": "совпадает"
+  },
+  {
+   "line": 883,
+   "cat": "units",
+   "en": "Steppe Cavalry",
+   "ru": "Степная конница",
+   "id": "steppe cavalry",
+   "italic": false,
+   "disc": "Степная конница",
+   "status": "совпадает"
+  },
+  {
+   "line": 884,
+   "cat": "units",
+   "en": "Mongolian Cavalry",
+   "ru": "Монгольская конница",
+   "id": "mongol",
+   "italic": false,
+   "disc": "Монгольская конница",
+   "status": "совпадает"
+  },
+  {
+   "line": 885,
+   "cat": "units",
+   "en": "Camel Riders",
+   "ru": "Наездники на верблюдах",
+   "id": "camel rider",
+   "italic": false,
+   "disc": "Наездники на верблюдах",
+   "status": "совпадает"
+  },
+  {
+   "line": 886,
+   "cat": "units",
+   "en": "Light Cavalry",
+   "ru": "Лёгкая кавалерия",
+   "id": "cavalry",
+   "italic": false,
+   "disc": "Легкая кавалерия",
+   "status": "совпадает"
+  },
+  {
+   "line": 887,
+   "cat": "units",
+   "en": "Desert Cavalry",
+   "ru": "Всадники пустыни",
+   "id": "desert cavalry",
+   "italic": false,
+   "disc": "Всадники пустыни",
+   "status": "совпадает"
+  },
+  {
+   "line": 888,
+   "cat": "units",
+   "en": "Hobilars",
+   "ru": "Хобилары",
+   "id": "hobilar",
+   "italic": false,
+   "disc": "Хобилары",
+   "status": "совпадает"
+  },
+  {
+   "line": 889,
+   "cat": "units",
+   "en": "Mameluks",
+   "ru": "Мамелюки",
+   "id": "mameluk",
+   "italic": false,
+   "disc": "Мамелюки",
+   "status": "совпадает"
+  },
+  {
+   "line": 890,
+   "cat": "units",
+   "en": "Jinetes",
+   "ru": "Хинеты",
+   "id": "jinetes",
+   "italic": false,
+   "disc": "Хинеты",
+   "status": "совпадает"
+  },
+  {
+   "line": 891,
+   "cat": "units",
+   "en": "Pronoias",
+   "ru": "Прониары",
+   "id": "pronoi",
+   "italic": false,
+   "disc": "Прониары",
+   "status": "совпадает"
+  },
+  {
+   "line": 892,
+   "cat": "units",
+   "en": "Spahis",
+   "ru": "Сипахи",
+   "id": "spahia",
+   "italic": false,
+   "disc": "Сипахи",
+   "status": "совпадает"
+  },
+  {
+   "line": 893,
+   "cat": "units",
+   "en": "Boyars",
+   "ru": "Бояре",
+   "id": "boyar",
+   "italic": false,
+   "disc": "Бояре",
+   "status": "совпадает"
+  },
+  {
+   "line": 894,
+   "cat": "units",
+   "en": "Ghulam Cavalry",
+   "ru": "Гулямская конница",
+   "id": "ghulam cavalry",
+   "italic": false,
+   "disc": "Гулямская конница",
+   "status": "совпадает"
+  },
+  {
+   "line": 895,
+   "cat": "units",
+   "en": "Cataphracts",
+   "ru": "Катафрактарии",
+   "id": "cataphract",
+   "italic": false,
+   "disc": "Катафрактарии",
+   "status": "совпадает"
+  },
+  {
+   "line": 896,
+   "cat": "units",
+   "en": "Feudal Knights",
+   "ru": "Феодальные рыцари",
+   "id": "feudal knight",
+   "italic": false,
+   "disc": "Феодальные рыцари",
+   "status": "совпадает"
+  },
+  {
+   "line": 897,
+   "cat": "units",
+   "en": "Crusader Cavalry",
+   "ru": "Крестоносная кавалерия",
+   "id": "crusader cavalry",
+   "italic": false,
+   "disc": "Крестоносная кавалерия",
+   "status": "совпадает"
+  },
+  {
+   "line": 898,
+   "cat": "units",
+   "en": "Knights (гвардия маршала)",
+   "ru": "Рыцари",
+   "id": "knight",
+   "italic": false,
+   "disc": "Рыцари",
+   "status": "совпадает"
+  },
+  {
+   "line": 902,
+   "cat": "units",
+   "en": "Laddermen",
+   "ru": "Приставные лестницы",
+   "id": "ladderman",
+   "italic": false,
+   "disc": "Приставные лестницы",
+   "status": "совпадает"
+  },
+  {
+   "line": 903,
+   "cat": "units",
+   "en": "Battering Ram",
+   "ru": "Таран",
+   "id": "battering ram",
+   "italic": false,
+   "disc": "Таран",
+   "status": "совпадает"
+  },
+  {
+   "line": 904,
+   "cat": "units",
+   "en": "Ballista",
+   "ru": "Баллиста",
+   "id": "ballista",
+   "italic": false,
+   "disc": "Баллисты",
+   "status": "другое"
+  },
+  {
+   "line": 905,
+   "cat": "units",
+   "en": "Catapult",
+   "ru": "Катапульта",
+   "id": "catapult",
+   "italic": false,
+   "disc": "Катапульта",
+   "status": "совпадает"
+  },
+  {
+   "line": 906,
+   "cat": "units",
+   "en": "Trebuchet",
+   "ru": "Требюше",
+   "id": "trebuchet",
+   "italic": false,
+   "disc": "Требюше",
+   "status": "совпадает"
+  }
+ ]
+}

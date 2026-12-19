@@ -1,0 +1,136 @@
+[window]
+class = CHolderWnd
+style = WL_TRANSPARENT
+wndrectwh = 600,127,348,426
+font = toolbar
+lastchildid = 100
+
+[back]
+class = CBButton
+wndrectwh = 0,0,348,426
+id = 15000
+style = 144
+imagesize = 1,1
+image = Images/Screens/PlayWnd/PolitmapLEgendVassals/back.rle
+[/back]
+
+[close]
+class = CBButton
+wndrectwh = 302,397,26,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+image = Images/Screens/PlayWnd/Ranking/close.rle
+imagesize = 3,1
+stateorder = NRS
+id = 1099
+helpid = ranking_close
+[/close]
+
+[vas_title]
+class = CBButton
+wndrectwh = 62,5,220,30
+id = 15007
+text = politicallegend;vassals_title
+font = legendtitle
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 255,255,255,100
+shadowoffset = 1,1
+;textoffset = 0,-1
+[/vas_title]
+
+
+[vas_marshal]
+class = CBButton
+wndrectwh = 66,57,260,30
+id = 15001
+text = politicallegend;vassals_marshal
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_marshal]
+
+[vas_prince]
+class = CBButton
+wndrectwh = 67,109,260,30
+id = 15002
+text = politicallegend;vassals_prince
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_prince]
+
+[vas_king]
+class = CBButton
+wndrectwh = 67,166,260,30
+id = 15003
+text = politicallegend;vassals_king
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_king]
+
+
+[vas_rebel]
+class = CBButton
+wndrectwh = 67,218,260,30
+id = 15004
+text = politicallegend;vassals_rebel
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_rebel]
+
+
+[vas_battle]
+class = CBButton
+wndrectwh = 68,267,260,30
+id = 15005
+text = politicallegend;vassals_battle
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_battle]
+
+[vas_rebellion]
+class = CBButton
+wndrectwh = 68,316,260,30
+id = 15006
+text = politicallegend;vassals_rebellion
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_rebellion]
+
+[vas_vassal]
+class = CBButton
+wndrectwh = 68,360,260,55
+id = 15007
+text = politicallegend;vassals_vassal
+font = legend
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|BL_MULTILINE|WL_NOMOUSETARGET
+textcolor = 255,255,255,255
+shadowcolor = 0,0,0,255
+shadowoffset = 1,1
+textoffset = 0,-1
+[/vas_vassal]
+
+
+[/window]

@@ -1,0 +1,160 @@
+{
+ "modifiers": {
+  "orthodox_dependent": {
+   "name": "Подчиненная митрополия",
+   "gold_pct": 10,
+   "books_pct": 0,
+   "piety_pct": 30,
+   "morale": -3,
+   "_source": "Defs/religion/modifiers.in2 [orthodox_dependent]"
+  },
+  "orthodox_independent": {
+   "name": "Независимая патриархия",
+   "gold_pct": 0,
+   "books_pct": 30,
+   "piety_pct": 0,
+   "morale": 0,
+   "_source": "Defs/religion/modifiers.in2 [orthodox_independent]"
+  },
+  "catholic": {
+   "name": "Католичество",
+   "gold_pct": 30,
+   "books_pct": 0,
+   "piety_pct": 0,
+   "morale": 0,
+   "_source": "Defs/religion/modifiers.in2 [catholic]"
+  },
+  "catholic_excommunicated": {
+   "name": "Отлученные католики",
+   "gold_pct": 0,
+   "books_pct": 0,
+   "piety_pct": 0,
+   "morale": -2,
+   "_source": "Defs/religion/modifiers.in2 [catholic_excommunicated]"
+  },
+  "muslim": {
+   "name": "Ислам",
+   "gold_pct": 0,
+   "books_pct": 0,
+   "piety_pct": 0,
+   "morale": 3,
+   "_source": "Defs/religion/modifiers.in2 [muslim]"
+  },
+  "pagan": {
+   "name": "Язычество",
+   "gold_pct": -30,
+   "books_pct": 0,
+   "piety_pct": 0,
+   "morale": 2,
+   "_source": "Defs/religion/modifiers.in2 [pagan]"
+  }
+ },
+ "legacy_miracles_misc_religion_in2": [
+  {
+   "id": "crusade",
+   "index": 0,
+   "cost": {
+    "piety": 1000
+   },
+   "params": [
+    1800000,
+    2,
+    9,
+    5,
+    15,
+    4
+   ],
+   "text_found": false
+  },
+  {
+   "id": "summit",
+   "index": 1,
+   "cost": {
+    "piety": 1000
+   },
+   "params": [
+    600000,
+    5
+   ],
+   "text_found": false
+  },
+  {
+   "id": "excommunication",
+   "index": 2,
+   "cost": {
+    "piety": 1000
+   },
+   "text_found": false
+  },
+  {
+   "id": "saint",
+   "index": 3,
+   "cost": {
+    "piety": 1000
+   },
+   "params": [
+    600000
+   ],
+   "text_found": false
+  },
+  {
+   "id": "witchhunt",
+   "index": 4,
+   "cost": {
+    "piety": 1000
+   },
+   "text_found": false
+  },
+  {
+   "id": "churchlevy",
+   "index": 5,
+   "cost": {
+    "piety": 1000
+   },
+   "params": [
+    600000,
+    5
+   ],
+   "text_found": false
+  }
+ ],
+ "pope_names": [
+  "Adrian",
+  "Agapetus",
+  "Alexander",
+  "Anastasius",
+  "Benedict",
+  "Blessed Benedict",
+  "Blessed Eugene",
+  "Blessed Gregory",
+  "Blessed Innocent",
+  "Blessed Urban",
+  "Blessed Victor",
+  "Boniface",
+  "Callistus",
+  "Celestine",
+  "Clement",
+  "Damasus",
+  "Formosus",
+  "Gelasius",
+  "Gregory",
+  "Honorius",
+  "Innocent",
+  "John",
+  "Lando",
+  "Leo",
+  "Lucius",
+  "Marinus",
+  "Martin",
+  "Nicholas",
+  "Paschal",
+  "Romanus",
+  "Sergius",
+  "Stephen",
+  "Sylvester",
+  "Theodore",
+  "Urban",
+  "Victor"
+ ],
+ "pope_names_source": "Defs/Knights/popes.ini"
+}

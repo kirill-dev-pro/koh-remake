@@ -1,0 +1,3906 @@
+{
+ "common": {
+  "fame": [
+   2,
+   6,
+   12
+  ],
+  "governor": [
+   100,
+   300,
+   500
+  ]
+ },
+ "common_source": "Defs/Knights/skills.in2 [common]",
+ "marshal_skills": [
+  {
+   "id": "leadership_m",
+   "name": "Отец солдатам",
+   "params": [
+    1,
+    2,
+    3
+   ],
+   "tooltip_template": "Вызывает в солдатах желание сражаться отважнее. Боевой дух армии по сравнению с обычным повышается. / <L1> боевой дух армии повышается: +<P1> / <L2> боевой дух армии повышается: +<P2> / <L3> боевой дух армии повышается: +<P3>",
+   "designer_comment": "Friendy morale up",
+   "_source": "Defs/Knights/skills.in2 [leadership_m]"
+  },
+  {
+   "id": "dread_m",
+   "name": "Внушает трепет",
+   "params": [
+    -1,
+    -2,
+    -3
+   ],
+   "tooltip_template": "Заставляет вражеских солдат бояться этого военачальника, их боевой дух падает / <L1>, боевой дух вражеских солдат падает: <P1> / <L2>, боевой дух вражеских солдат падает: <P2> / <L3>, боевой дух вражеских солдат падает: <P3>.",
+   "designer_comment": "Enemy morale down in battle",
+   "_source": "Defs/Knights/skills.in2 [dread_m]"
+  },
+  {
+   "id": "swordsman_m",
+   "name": "Мастер меча",
+   "params": [
+    50,
+    100,
+    200
+   ],
+   "tooltip_template": "Военачальник становится мастером в искусстве сражения мечом. Все оснащенные таким оружием отряды под его началом приобретают опыт быстрее обычного. / <L1> опыт приобретается быстрее: +<P1> / <L2> опыт приобретается быстрее: +<P2> / <L3> опыт приобретается быстрее: +<P3>",
+   "designer_comment": "Sword units learn faster | XP bonus to swordsmen",
+   "_source": "Defs/Knights/skills.in2 [swordsman_m]"
+  },
+  {
+   "id": "archer_m",
+   "name": "Мастер лука",
+   "params": [
+    50,
+    100,
+    200,
+    20,
+    30,
+    50
+   ],
+   "tooltip_template": "Военачальник становится мастером в искусстве сражения метательным оружием. Все оснащенные таким оружием отряды под его началом приобретают опыт быстрее обычного. / <L1> опыт приобретается быстрее: +<P1>, число выстрелов увеличивается: +<P4> / <L2> опыт приобретается быстрее: +<P2>, число выстрелов увеличивается: +<P5> / <L3> опыт приобретается быстрее: +<P3>, число выстрелов увеличивается: +<P6> / Свои стрелки не причиняют вреда",
+   "designer_comment": "Archers learn faster | Experience penalty when refilling decreased | More arrows | At 3rd level, archers do not harm friendly units | XP bonus to archers,     # of arrows bonus in %",
+   "_source": "Defs/Knights/skills.in2 [archer_m]"
+  },
+  {
+   "id": "spearman_m",
+   "name": "Мастер копья",
+   "params": [
+    50,
+    100,
+    200
+   ],
+   "tooltip_template": "Военачальник становится мастером в искусстве сражения копьем. Все отряды копейщиков под его началом приобретают опыт быстрее обычного. / <L1> опыт приобретается быстрее: +<P1> / <L2> опыт приобретается быстрее: +<P2> / <L3> опыт приобретается быстрее: +<P3>",
+   "designer_comment": "Spear units learn faster | Experience penalty when refilling decreased | XP bonus to spearman",
+   "_source": "Defs/Knights/skills.in2 [spearman_m]"
+  },
+  {
+   "id": "cavalry_m",
+   "name": "Всадник",
+   "params": [
+    50,
+    100,
+    200
+   ],
+   "tooltip_template": "Военачальник становится знатоком верховой езды. Все конные отряды под его началом приобретают опыт быстрее обычного. / <L1> опыт приобретается быстрее: +<P1> / <L2> опыт приобретается быстрее: +<P2> / <L3> опыт приобретается быстрее: +<P3>",
+   "designer_comment": "Cavalry learns faster | Experience penalty when refilling decreased | XP bonus to cavalry",
+   "_source": "Defs/Knights/skills.in2 [cavalry_m]"
+  },
+  {
+   "id": "learning_m",
+   "name": "Сметливый",
+   "params": [
+    20,
+    50,
+    100
+   ],
+   "tooltip_template": "Военачальник быстрее приобретает опыт. / <L1> военачальник приобретает больше опыта: +<P1> / <L2> военачальник приобретает больше опыта: +<P2> / <L3> военачальник приобретает больше опыта: +<P3>",
+   "designer_comment": "Faster gaining experience for the knight | XP bonus in %,",
+   "_source": "Defs/Knights/skills.in2 [learning_m]"
+  },
+  {
+   "id": "ballistics_m",
+   "name": "Знаток баллистики",
+   "params": [
+    10,
+    20,
+    40
+   ],
+   "tooltip_template": "Отряды стрелков стреляют более метко и наносят больше урона, чем обычно. / <L1> ущерб, причиняемый осадными орудиями и метательным оружием увеличивается: +<P1> / <L2> ущерб, причиняемый осадными орудиями и метательным оружием увеличивается: +<P2> / <L3> ущерб, причиняемый осадными орудиями и метательным оружием увеличивается: +<P3>",
+   "designer_comment": "Siege machines damege up | Fire particles | Fire Arrows",
+   "_source": "Defs/Knights/skills.in2 [ballistics_m]"
+  },
+  {
+   "id": "strategist_m",
+   "name": "Стратег",
+   "params": [
+    10,
+    20,
+    50
+   ],
+   "tooltip_template": "Армия передвигается быстрее и удачнее перехватывает неприятельские армии. / <L1> скорость передвижения армии увеличивается: +<P1> / <L2> скорость передвижения армии увеличивается: +<P2> / <L3> скорость передвижения армии увеличивается: +<P3>",
+   "designer_comment": "Marching 10,20,50% faster in WV",
+   "_source": "Defs/Knights/skills.in2 [strategist_m]"
+  },
+  {
+   "id": "healer_m",
+   "name": "Целитель",
+   "params": [
+    20,
+    40,
+    70
+   ],
+   "tooltip_template": "Военачальник становится целителем, и его армия частично оправляется от потерь сама. / <L1> армия сама восполняет потери: <P1> / <L2> армия сама восполняет потери: <P2> / <L3> армия сама восполняет потери: <P3>",
+   "designer_comment": "Percent of the units lost during battle are recovered if victorious",
+   "_source": "Defs/Knights/skills.in2 [healer_m]"
+  },
+  {
+   "id": "conqueror_m",
+   "name": "Завоеватель",
+   "params": [
+    1,
+    2,
+    3
+   ],
+   "tooltip_template": "Армия чувствует себя увереннее на вражеской территории. Боевой дух в чужих странах делается выше обычного. / <L1> боевой дух армии повышается: +<P1> / <L2> боевой дух армии повышается: +<P2> / <L3> боевой дух армии повышается: +<P3>",
+   "designer_comment": "Morale bonus on enemy territory",
+   "_source": "Defs/Knights/skills.in2 [conqueror_m]"
+  },
+  {
+   "id": "admiral_m",
+   "name": "Адмирал",
+   "params": [
+    25,
+    50,
+    100,
+    2,
+    3,
+    4
+   ],
+   "tooltip_template": "Военачальник становится моряком, и его армия чувствует себя увереннее на борту корабля, а также получает преимущество в боях на море. / <L1> преимущество в боях на море: +<P1>, боевой дух повышается: +<P4> / <L2> преимущество в боях на море: +<P2>, боевой дух повышается: +<P5> / <L3> преимущество в боях на море: +<P3>, боевой дух повышается: +<P6>",
+   "designer_comment": "Morale bonus when in sea | Speed up in sea (params taken from strategist skill) | Sea Battles bonus damage,    morale bonus in sea",
+   "_source": "Defs/Knights/skills.in2 [admiral_m]"
+  },
+  {
+   "id": "enforcer_m",
+   "name": "Вымогатель",
+   "params": [
+    20,
+    50,
+    100,
+    300,
+    700,
+    1000,
+    2000
+   ],
+   "tooltip_template": "Армия действует более ретиво во время грабежей и захватывает больше добычи. / <L1> разграбление осуществляется быстрее +<P1>, добыча <P5> золотых / <L2> разграбление осуществляется быстрее +<P2>, добыча <P6> золотых / <L3> разграбление осуществляется быстрее +<P3>, добыча <P7> золотых",
+   "designer_comment": "More gold plindered | Plunder Speed,         Plunder gold per skill level (0-3)",
+   "_source": "Defs/Knights/skills.in2 [enforcer_m]"
+  },
+  {
+   "id": "tactics_m",
+   "name": "Тактик",
+   "params": [
+    50,
+    100,
+    200
+   ],
+   "tooltip_template": "Военачальник становится тактиком, и его армия всегда имеет преимущество во взятии приступом обычного и укрепленного лагеря, высадки на побережье и даже при переходе через реки - как атакуя, так обороняясь. / <L1> преимущество во время атаки/обороны: +<P1> / <L2> преимущество во время атаки/обороны: +<P2> / <L3> преимущество во время атаки/обороны: +<P3>",
+   "designer_comment": "Can fortify | Attack / defence bonuses for camp assault, forified camp assault, landing and river cross battles",
+   "_source": "Defs/Knights/skills.in2 [tactics_m]"
+  },
+  {
+   "id": "logistics_m",
+   "name": "Хозяйственник",
+   "params": [
+    10,
+    20,
+    50
+   ],
+   "tooltip_template": "Армия военачальника, обладающего этим умением, лучше распределяет провизию, так что она может передвигаться на большие расстояния и дольше выдерживать осаду. / <L1> потребление провизии сокращается: -<P1> / <L2> потребление провизии сокращается: -<P2> / <L3> потребление провизии сокращается: -<P3>",
+   "designer_comment": "Siege speedup / slowdown | Eat less food",
+   "_source": "Defs/Knights/skills.in2 [logistics_m]"
+  },
+  {
+   "id": "siegecraft_m",
+   "name": "Мастер осады",
+   "params": [
+    10,
+    20,
+    50
+   ],
+   "tooltip_template": "Армия более эффективно ведет осады и несет при осадах меньше потерь, чем обычно. / <L1> потери при осаде снижаются: -<P1> / <L2> потери при осаде снижаются: -<P2> / <L3> потери при осаде снижаются: -<P3>",
+   "designer_comment": "Reduces siege attrition damage",
+   "_source": "Defs/Knights/skills.in2 [siegecraft_m]"
+  },
+  {
+   "id": "engineering_m",
+   "name": "Инженер",
+   "params": null,
+   "tooltip_template": "Военачальник становится знатоком осадной техники. Он может снярядить армию не только осадными лестницами, но и сложными машинами. / <L1> Армия может использовать баллисты и тараны / / <L2> Армия может использовать катапульты / / <L3> Армия может использовать требюше /",
+   "designer_comment": "Can carry siege mashinery",
+   "_source": "Defs/Knights/skills.in2 [engineering_m]"
+  },
+  {
+   "id": "joustling_m",
+   "name": "Мастер ристалищ",
+   "params": [
+    10,
+    30,
+    50
+   ],
+   "tooltip_template": "Военачальник и его гвардия более умело ведут рукопашный бой и имеют большее преимущество при атаке. / <L1> преимущество рыцарского отряда при атаке увеличивается: +<P1> / <L2> преимущество рыцарского отряда при атаке увеличивается: +<P2> / <L3> преимущество рыцарского отряда при атаке увеличивается: +<P3>",
+   "designer_comment": "Attack Bonus for the Knight squad",
+   "_source": "Defs/Knights/skills.in2 [joustling_m]"
+  },
+  {
+   "id": "endurance_m",
+   "name": "Выносливость",
+   "params": [
+    10,
+    20,
+    30
+   ],
+   "tooltip_template": "Военачальник активнее и более эффективно муштрует своих солдат, и они становятся в бою выносливее обычного. / <L1> выносливость солдат повышается: +<P1> / <L2> выносливость солдат повышается: +<P2> / <L3> выносливость солдат повышается: +<P3>",
+   "designer_comment": "10,20,30% more stamina for all squads",
+   "_source": "Defs/Knights/skills.in2 [endurance_m]"
+  },
+  {
+   "id": "stalker_m",
+   "name": "Крадущийся в ночи",
+   "params": [
+    10,
+    30,
+    50
+   ],
+   "tooltip_template": "Армия становится способна использовать ночную темноту как удачное прикрытие во время штурмов и приобретает большее преимущество при ночной атаке. / <L1> преимущество при ночной атаке увеличивается: <P1> / <L2> преимущество при ночной атаке увеличивается: <P2> / <L3> преимущество при ночной атаке увеличивается: <P3>",
+   "designer_comment": "Attack bonus during night",
+   "_source": "Defs/Knights/skills.in2 [stalker_m]"
+  },
+  {
+   "id": "ironfist_m",
+   "name": "Стальной кулак",
+   "params": [
+    10,
+    30,
+    50
+   ],
+   "tooltip_template": "Военачальник более решительно подавляет мятежи, а его армия, брошенная против повстанцев, приобретает преимущество при атаке. / <L1> преимущество при военных действиях против повстанцев увеличивается: <P1> / <L2> преимущество при военных действиях против повстанцев увеличивается: <P2> / <L3> преимущество при военных действиях против повстанцев увеличивается: <P3>",
+   "designer_comment": "Attack bonus vs. rebels",
+   "_source": "Defs/Knights/skills.in2 [ironfist_m]"
+  },
+  {
+   "id": "manuvers_m",
+   "name": "Мастер маневра",
+   "params": [
+    5,
+    8,
+    12
+   ],
+   "tooltip_template": "Армия становится более маневренной во время битв. Все ее отряды передвигаются быстрее. / <L1> скорость передвижения отрядов увеличивается: <P1> / <L2> скорость передвижения отрядов увеличивается: <P2> / <L3> скорость передвижения отрядов увеличивается: <P3>",
+   "designer_comment": "+5,8,12 pix/sec CV",
+   "_source": "Defs/Knights/skills.in2 [manuvers_m]"
+  },
+  {
+   "id": "fanatic_m",
+   "name": "Фанатик",
+   "params": [
+    1,
+    3,
+    6
+   ],
+   "tooltip_template": "Армия с большей яростью сражается против иноверцев. / <L1> боевой дух в сражениях против иноверцев повышается: +<P1> / <L2> боевой дух в сражениях против иноверцев повышается: +<P2> / <L3> боевой дух в сражениях против иноверцев повышается: +<P3>",
+   "designer_comment": "+1,3,6 morale when fight against differnet religion",
+   "_source": "Defs/Knights/skills.in2 [fanatic_m]"
+  }
+ ],
+ "king_skills": [
+  {
+   "id": "economy",
+   "name": "Экономика",
+   "params": [
+    10,
+    20,
+    30,
+    1,
+    2,
+    3,
+    10,
+    20,
+    30
+   ],
+   "_source": "Defs/Knights/kingskills.in2 [economy]"
+  },
+  {
+   "id": "diplomacy",
+   "name": "Политика",
+   "params": null,
+   "_source": "Defs/Knights/kingskills.in2 [diplomacy]"
+  },
+  {
+   "id": "warfare",
+   "name": "Стратегия",
+   "params": null,
+   "_source": "Defs/Knights/kingskills.in2 [warfare]"
+  },
+  {
+   "id": "espionage",
+   "name": "Разведка",
+   "params": null,
+   "_source": "Defs/Knights/kingskills.in2 [espionage]"
+  },
+  {
+   "id": "religion",
+   "name": "Религия",
+   "params": null,
+   "_source": "Defs/Knights/kingskills.in2 [religion]"
+  }
+ ],
+ "education_costs_books": {
+  "spy": [
+   1000,
+   1000,
+   1000,
+   1000,
+   1000
+  ],
+  "trader": [
+   1000,
+   1000,
+   1000,
+   1000,
+   1000
+  ],
+  "farmer": [
+   1000,
+   1000,
+   1000,
+   1000,
+   1000
+  ],
+  "builder": [
+   1000,
+   1000,
+   1000,
+   1000,
+   1000
+  ],
+  "cleric": [
+   1000,
+   1000,
+   1000,
+   1000,
+   1000
+  ]
+ },
+ "education_source": "Defs/Knights/educatecosts.in2 [costs]",
+ "king_personality_names": {
+  "default": "",
+  "militarist": "Милитарист",
+  "pacifist": "Пацифист",
+  "religious": "Набожный",
+  "greedy": "Жадный",
+  "expansionist": "Захватчик",
+  "timid": "Робкий",
+  "arrogant": "Надменный",
+  "grateful": "Благодарный",
+  "ungrateful": "Неблагодарный",
+  "ruthless": "Жестокий",
+  "honorable": "Благородный"
+ },
+ "legacy_perks_misc": [
+  {
+   "id": 1,
+   "marry_perc": 50
+  },
+  {
+   "id": 2,
+   "marry_perc": -50,
+   "opposite": 1
+  },
+  {
+   "id": 3,
+   "morale": 50
+  },
+  {
+   "id": 4,
+   "morale": -50,
+   "opposite": 3
+  },
+  {
+   "id": 5,
+   "morale": -50,
+   "happiness": -20
+  },
+  {
+   "id": 6,
+   "relic_perc": 50
+  },
+  {
+   "id": 7,
+   "farms_perc": 10
+  },
+  {
+   "id": 8,
+   "buildtime_perc": -20
+  },
+  {
+   "id": 9,
+   "taxes_perc": 10,
+   "happiness": -20
+  },
+  {
+   "id": 10,
+   "taxes_perc": -10,
+   "happiness": 20,
+   "opposite": 9
+  },
+  {
+   "id": 11,
+   "diplomacy_perc": -10
+  },
+  {
+   "id": 12,
+   "diplomacy_perc": 10,
+   "opposite": 11
+  },
+  {
+   "id": 13,
+   "reputation_perc": -20
+  },
+  {
+   "id": 14,
+   "reputation_perc": 20,
+   "opposite": 13
+  },
+  {
+   "id": 15,
+   "spies_perc": 20
+  },
+  {
+   "id": 16,
+   "loyalty_perc": 20,
+   "happiness": 20
+  }
+ ],
+ "ai_personalities": [
+  {
+   "id": "default",
+   "name": "ai;neutral",
+   "Pacifism": 50,
+   "Diplomacy": 50,
+   "Expansionism": 50,
+   "Espionage": 50,
+   "Humanism": 50,
+   "Honor": 50,
+   "Greed": 50,
+   "Arrogance": 50,
+   "RealmSurfaceMod": 500,
+   "RealmPopMod": 2000,
+   "RealmBuiltMod": 100,
+   "RealmResMod": 100,
+   "RealmProdMod": 1000,
+   "RealmNeighboursMod": 100000,
+   "RealmHarbourMod": 100000,
+   "FearMaxRatio": 200,
+   "ArrogMaxRatio": 200,
+   "AgrPeaceBase": 0,
+   "AgrAllianceBase": 500,
+   "AgrFearMaxEffect": 250,
+   "AgrArrogMaxEffect": 250,
+   "RelCost": 1000,
+   "GratMaxFear": 500,
+   "GratArrogMax": 500,
+   "GoldCost": 100,
+   "TongueWeakMax": 85,
+   "TongueNeutralMin": 75,
+   "TongueNeutralMax": 150,
+   "TongueStrongMin": 125
+  },
+  {
+   "id": "evil",
+   "name": "ai;evil",
+   "Pacifism": 25,
+   "Diplomacy": 50,
+   "Expansionism": 75,
+   "Espionage": 75,
+   "Humanism": 25,
+   "Honor": 25,
+   "Greed": 75,
+   "Arrogance": 75,
+   "TongueWeakMax": 50,
+   "TongueNeutralMin": 40,
+   "TongueNeutralMax": 110,
+   "TongueStrongMin": 100
+  },
+  {
+   "id": "good",
+   "name": "ai;good",
+   "Pacifism": 75,
+   "Diplomacy": 75,
+   "Expansionism": 50,
+   "Espionage": 50,
+   "Humanism": 75,
+   "Honor": 75,
+   "Greed": 25,
+   "Arrogance": 25,
+   "TongueWeakMax": 125,
+   "TongueNeutralMin": 100,
+   "TongueNeutralMax": 175,
+   "TongueStrongMin": 150
+  }
+ ],
+ "ai_personalities_source": "Defs/Misc/personalities.in2",
+ "knight_menus": {
+  "empty": [],
+  "no_sel": [
+   "promote_marshal",
+   "promote_spy",
+   "promote_trader",
+   "promote_cleric",
+   "promote_farmer",
+   "promote_builder"
+  ],
+  "marshal": [
+   "preach_crusade",
+   "goto",
+   "imprison",
+   "exile",
+   "back_to_court"
+  ],
+  "farmer": [
+   "assign_governor",
+   "take_governor",
+   "educate",
+   "imprison",
+   "exile",
+   "back_to_court"
+  ],
+  "builder": [
+   "assign_governor",
+   "take_governor",
+   "educate",
+   "imprison",
+   "exile",
+   "back_to_court"
+  ],
+  "trader": [
+   "assign_governor",
+   "take_governor",
+   "trade",
+   "stop_trade",
+   "educate",
+   "imprison",
+   "exile",
+   "back_to_court"
+  ],
+  "cleric": [
+   "assign_governor",
+   "take_governor",
+   "convert",
+   "adopt",
+   "educate",
+   "imprison",
+   "exile",
+   "back_to_court"
+  ],
+  "patriarch": [
+   "assign_governor",
+   "take_governor",
+   "convert",
+   "adopt",
+   "exile",
+   "back_to_court"
+  ],
+  "pope": [
+   "excomunicate",
+   "get_out_of_my_court"
+  ],
+  "spy": [
+   "infiltrate_spy",
+   "defiltrate_spy",
+   "educate",
+   "imprison",
+   "exile",
+   "back_to_court"
+  ],
+  "spy_marshal": [
+   "sign_peace",
+   "army_revolt",
+   "goto",
+   "defect"
+  ],
+  "spy_spy": [
+   "kill_king",
+   "kill_prince",
+   "nasty_gossips",
+   "defect"
+  ],
+  "spy_cleric": [
+   "propagade_culture",
+   "spread_heresy",
+   "spread_religion",
+   "hand_town_keys",
+   "raise_independance",
+   "goto",
+   "defect"
+  ],
+  "spy_trader": [
+   "steal_treasury",
+   "trade_scandal",
+   "arrange_anexion",
+   "hand_town_keys",
+   "raise_independance",
+   "goto",
+   "defect"
+  ],
+  "spy_farmer": [
+   "hand_town_keys",
+   "raise_independance",
+   "goto",
+   "defect"
+  ],
+  "spy_builder": [
+   "hand_town_keys",
+   "raise_independance",
+   "goto",
+   "defect"
+  ],
+  "spy_king": [
+   "hand_crown",
+   "declare_war"
+  ],
+  "spy_rebel": [
+   "invade",
+   "goto",
+   "defect"
+  ],
+  "spy_pope": [
+   "excomunicate",
+   "preach_crusade",
+   "goto",
+   "defect"
+  ],
+  "spy_crusader": [
+   "divert_crusade",
+   "goto",
+   "defect"
+  ],
+  "prisoner_here": [
+   "torture_prisoner",
+   "declare_war_prisoner",
+   "ask_ransom_prisoner",
+   "free_prisoner",
+   "execute_prisoner"
+  ],
+  "prisoner_there": [
+   "abandon_prisoner",
+   "offer_ransom_prisoner"
+  ],
+  "crusader": [
+   "withdraw"
+  ]
+ },
+ "knight_menus_source": "Defs/Knights/menu.in2",
+ "royal_families_by_period": {
+  "1000": {
+   "Almohads": [
+    {
+     "role": "king",
+     "name": "Mu'alla"
+    },
+    {
+     "role": "queen",
+     "name": "Huda"
+    },
+    {
+     "role": "princess_1",
+     "name": "Mysha"
+    },
+    {
+     "role": "prince_1",
+     "name": "Zain"
+    }
+   ],
+   "Antioch": [
+    {
+     "role": "king",
+     "name": "Bohemond"
+    },
+    {
+     "role": "queen",
+     "name": "Ermina"
+    },
+    {
+     "role": "princess_1",
+     "name": "Ariana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Lodovico"
+    }
+   ],
+   "Armenia": [
+    {
+     "role": "king",
+     "name": "Sahak"
+    },
+    {
+     "role": "queen",
+     "name": "Anoush"
+    },
+    {
+     "role": "prince_1",
+     "name": "Zroun"
+    }
+   ],
+   "Athens": [
+    {
+     "role": "king",
+     "name": "Otto"
+    },
+    {
+     "role": "queen",
+     "name": "Gervaise"
+    },
+    {
+     "role": "prince_1",
+     "name": "Guy I"
+    }
+   ],
+   "Bagdad": [
+    {
+     "role": "king",
+     "name": "Maaz"
+    },
+    {
+     "role": "queen",
+     "name": "Ermina"
+    },
+    {
+     "role": "princess_1",
+     "name": "Ariana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Zain"
+    }
+   ],
+   "Bohemia": [
+    {
+     "role": "king",
+     "name": "Ottakar I"
+    },
+    {
+     "role": "queen",
+     "name": "Anna"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ladislav"
+    }
+   ],
+   "Cyprus": [
+    {
+     "role": "king",
+     "name": "Guy",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Mabel"
+    },
+    {
+     "role": "prince_1",
+     "name": "Everard",
+     "s_1": "admiral"
+    }
+   ],
+   "Georgia": [
+    {
+     "role": "king",
+     "name": "George IV"
+    },
+    {
+     "role": "queen",
+     "name": "Tinatin"
+    },
+    {
+     "role": "prince_1",
+     "name": "Murman"
+    }
+   ],
+   "Golden Horde": [
+    {
+     "role": "king",
+     "name": "Temujin"
+    },
+    {
+     "role": "queen",
+     "name": "Cane"
+    },
+    {
+     "role": "prince_1",
+     "name": "Batu"
+    }
+   ],
+   "Kazan": [
+    {
+     "role": "king",
+     "name": "Gabdula Chebir",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Fatma"
+    }
+   ],
+   "Latins": [
+    {
+     "role": "king",
+     "name": "Baldwin I"
+    },
+    {
+     "role": "queen",
+     "name": "Juana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Gerold"
+    }
+   ],
+   "Muskovy": [
+    {
+     "role": "king",
+     "name": "Michael"
+    },
+    {
+     "role": "queen",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Daniel"
+    }
+   ],
+   "Naples": [
+    {
+     "role": "king",
+     "name": "Sergius IV"
+    },
+    {
+     "role": "queen",
+     "name": "Julia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Huana"
+    },
+    {
+     "role": "prince_1",
+     "name": "John"
+    }
+   ],
+   "Navarra": [
+    {
+     "role": "king",
+     "name": "Sancho",
+     "s_1": "2,healer",
+     "s_k": "2,dread",
+     "icon": "63"
+    },
+    {
+     "role": "queen",
+     "name": "Julia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Batiska"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pedro",
+     "s_1": "archer",
+     "icon": "51"
+    }
+   ],
+   "Novgorod": [
+    {
+     "role": "king",
+     "name": "Svyatoslav"
+    },
+    {
+     "role": "queen",
+     "name": "Iarina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Domaslav"
+    },
+    {
+     "role": "prince_2",
+     "name": "Tvorimir"
+    }
+   ],
+   "Saloniki": [
+    {
+     "role": "king",
+     "name": "Boniface"
+    },
+    {
+     "role": "queen",
+     "name": "Isabel"
+    },
+    {
+     "role": "prince_1",
+     "name": "Thomas"
+    }
+   ],
+   "aragon": [
+    {
+     "role": "king",
+     "name": "Sancho",
+     "s_1": "2,healer",
+     "s_k": "2,dread",
+     "icon": "63"
+    },
+    {
+     "role": "queen",
+     "name": "Julia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Batiska"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pedro",
+     "s_1": "archer",
+     "icon": "51"
+    }
+   ],
+   "berbers": [
+    {
+     "role": "king",
+     "name": "Shafiq"
+    },
+    {
+     "role": "queen",
+     "name": "Ermina"
+    },
+    {
+     "role": "princess_1",
+     "name": "Zahirah"
+    },
+    {
+     "role": "prince_1",
+     "name": "Siwar"
+    }
+   ],
+   "brittany": [
+    {
+     "role": "king",
+     "name": "Arthur I"
+    },
+    {
+     "role": "queen",
+     "name": "Guiotte"
+    },
+    {
+     "role": "prince_1",
+     "name": "Nicolas"
+    }
+   ],
+   "bulgaria": [
+    {
+     "role": "king",
+     "name": "Kaloian",
+     "s_1": "2,learning",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Boril",
+     "s_1": "dread"
+    }
+   ],
+   "castilia": [
+    {
+     "role": "king",
+     "name": "Henry I"
+    },
+    {
+     "role": "queen",
+     "name": "Helena"
+    },
+    {
+     "role": "princess_1",
+     "name": "Suzana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ferdinand"
+    }
+   ],
+   "croatia": [
+    {
+     "role": "king",
+     "name": "Stephen",
+     "s_1": "2,farmer",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Keratsa"
+    },
+    {
+     "role": "princess_1",
+     "name": "Miroslava"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ognen"
+    }
+   ],
+   "cumans": [
+    {
+     "role": "king",
+     "name": "Ak Urdu"
+    },
+    {
+     "role": "queen",
+     "name": "Cihan"
+    },
+    {
+     "role": "princess_1",
+     "name": "Delila"
+    }
+   ],
+   "danemark": [
+    {
+     "role": "king",
+     "name": "Eric I",
+     "s_1": "2,enforcer",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Hilde"
+    },
+    {
+     "role": "princess_1",
+     "name": "Gunnhild"
+    },
+    {
+     "role": "prince_1",
+     "name": "Thorir",
+     "s_1": "dread",
+     "icon": "75"
+    },
+    {
+     "role": "prince_2",
+     "name": "Niels",
+     "s_1": "swordsman",
+     "icon": "87"
+    }
+   ],
+   "england": [
+    {
+     "role": "king",
+     "name": "Richard I",
+     "s_1": "2,conqueror",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Martha"
+    },
+    {
+     "role": "princess_1",
+     "name": "Alice"
+    }
+   ],
+   "epirus": [
+    {
+     "role": "king",
+     "name": "Michael I",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Kale"
+    },
+    {
+     "role": "princess_1",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ioannes"
+    }
+   ],
+   "fatimids": [
+    {
+     "role": "king",
+     "name": "Eshan Mahja"
+    },
+    {
+     "role": "queen",
+     "name": "Sabburah"
+    },
+    {
+     "role": "princess_1",
+     "name": "Alina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Arshad"
+    }
+   ],
+   "france": [
+    {
+     "role": "king",
+     "name": "Philip I",
+     "s_1": "2,Strategist",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Isabel"
+    },
+    {
+     "role": "princess_1",
+     "name": "Nicole"
+    },
+    {
+     "role": "princess_2",
+     "name": "Oudine"
+    },
+    {
+     "role": "prince_1",
+     "name": "Louis VI",
+     "s_1": "cavalry"
+    },
+    {
+     "role": "prince_2",
+     "name": "Marc",
+     "s_1": "learning",
+     "icon": "115"
+    }
+   ],
+   "genoa": [
+    {
+     "role": "king",
+     "name": "Simone Boccanegra"
+    },
+    {
+     "role": "queen",
+     "name": "Carmella"
+    }
+   ],
+   "germany": [
+    {
+     "role": "king",
+     "name": "Frederick I Barbarossa"
+    },
+    {
+     "role": "queen",
+     "name": "Hedwig"
+    },
+    {
+     "role": "prince_1",
+     "name": "Henry VI"
+    },
+    {
+     "role": "prince_2",
+     "name": "Volkmar"
+    }
+   ],
+   "hungary": [
+    {
+     "role": "king",
+     "name": "Stephen II",
+     "s_1": "2,cavalry",
+     "s_k": "2,dread",
+     "icon": "186"
+    },
+    {
+     "role": "queen",
+     "name": "Agata"
+    },
+    {
+     "role": "princess_1",
+     "name": "Helena"
+    },
+    {
+     "role": "princess_2",
+     "name": "Judit"
+    },
+    {
+     "role": "prince_1",
+     "name": "Tibor",
+     "s_1": "logistic",
+     "icon": "50"
+    }
+   ],
+   "ireland": [
+    {
+     "role": "king",
+     "name": "Donal III",
+     "s_1": "2,farmer",
+     "s_k": "2,dread",
+     "icon": "35"
+    },
+    {
+     "role": "queen",
+     "name": "Beatrix"
+    },
+    {
+     "role": "princess_1",
+     "name": "Lucia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Aedth",
+     "s_1": "carpenter",
+     "icon": "40"
+    },
+    {
+     "role": "prince_2",
+     "name": "Brian",
+     "s_1": "tactics",
+     "icon": "95"
+    }
+   ],
+   "italy": [
+    {
+     "role": "king",
+     "name": "Vitale",
+     "s_1": "2,taxman",
+     "s_k": "2,dread",
+     "icon": "132"
+    },
+    {
+     "role": "queen",
+     "name": "Silvia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Serena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Andrea",
+     "s_1": "archer",
+     "icon": "120"
+    },
+    {
+     "role": "prince_2",
+     "name": "Simone",
+     "s_1": "piety",
+     "icon": "42"
+    }
+   ],
+   "jerusalem": [
+    {
+     "role": "king",
+     "name": "Amaury"
+    },
+    {
+     "role": "queen",
+     "name": "Isabella"
+    },
+    {
+     "role": "prince_1",
+     "name": "Conrad"
+    }
+   ],
+   "leon": [
+    {
+     "role": "king",
+     "name": "Alfonso",
+     "s_1": "1,urban",
+     "s_k": "2,dread",
+     "icon": "165"
+    },
+    {
+     "role": "queen",
+     "name": "Belita"
+    },
+    {
+     "role": "prince_1",
+     "name": "Velasco",
+     "s_1": "leadership",
+     "icon": "158"
+    },
+    {
+     "role": "prince_2",
+     "name": "Felipe",
+     "s_1": "piety",
+     "icon": "159"
+    }
+   ],
+   "lithuania": [
+    {
+     "role": "king",
+     "name": "Ringaudas",
+     "s_1": "2,cavalry",
+     "s_k": "2,dread",
+     "icon": "65"
+    },
+    {
+     "role": "queen",
+     "name": "Anastasiia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Maksim"
+    }
+   ],
+   "nicaea": [
+    {
+     "role": "king",
+     "name": "Michael VIII Palaeologus"
+    },
+    {
+     "role": "queen",
+     "name": "Ksanti"
+    },
+    {
+     "role": "princess_1",
+     "name": "Elaiodora"
+    },
+    {
+     "role": "prince_1",
+     "name": "Andronicus"
+    }
+   ],
+   "norway": [
+    {
+     "role": "king",
+     "name": "Olav I",
+     "icon": "55"
+    },
+    {
+     "role": "queen",
+     "name": "Haldora"
+    },
+    {
+     "role": "prince_1",
+     "name": "Thorstein",
+     "icon": "24"
+    },
+    {
+     "role": "prince_2",
+     "name": "Sigmund",
+     "icon": "146"
+    }
+   ],
+   "papacy": [
+    {
+     "role": "king",
+     "name": "Lorenzo"
+    }
+   ],
+   "poland": [
+    {
+     "role": "king",
+     "name": "Mieszco III",
+     "icon": "58"
+    },
+    {
+     "role": "queen",
+     "name": "Blezha"
+    },
+    {
+     "role": "prince_1",
+     "name": "Casimir",
+     "s_1": "swordsman",
+     "icon": "74"
+    },
+    {
+     "role": "prince_2",
+     "name": "Polezh",
+     "s_1": "engineer",
+     "icon": "78"
+    }
+   ],
+   "pomerania": [
+    {
+     "role": "king",
+     "name": "Casimir I"
+    },
+    {
+     "role": "queen",
+     "name": "Gertruda"
+    },
+    {
+     "role": "prince_1",
+     "name": "Cyrek"
+    },
+    {
+     "role": "prince_2",
+     "name": "Konstanty"
+    }
+   ],
+   "portugal": [
+    {
+     "role": "king",
+     "name": "Sancho I",
+     "icon": "121"
+    },
+    {
+     "role": "queen",
+     "name": "Zeta"
+    },
+    {
+     "role": "prince_1",
+     "name": "Kirtes",
+     "icon": "124"
+    }
+   ],
+   "scotland": [
+    {
+     "role": "king",
+     "name": "Duncan"
+    },
+    {
+     "role": "queen",
+     "name": "Helen"
+    },
+    {
+     "role": "prince_1",
+     "name": "Malcolm"
+    }
+   ],
+   "seljuks": [
+    {
+     "role": "king",
+     "name": "Dana Halil"
+    },
+    {
+     "role": "queen",
+     "name": "Selime"
+    },
+    {
+     "role": "princess_1",
+     "name": "Hadije"
+    },
+    {
+     "role": "prince_1",
+     "name": "Sunduk"
+    }
+   ],
+   "serbia": [
+    {
+     "role": "king",
+     "name": "Stephen I Nemanja",
+     "icon": "1"
+    },
+    {
+     "role": "queen",
+     "name": "Militsa"
+    },
+    {
+     "role": "prince_1",
+     "name": "Stephen II"
+    },
+    {
+     "role": "prince_2",
+     "name": "Srtko"
+    }
+   ],
+   "sicily": [
+    {
+     "role": "king",
+     "name": "Guido",
+     "s_1": "2,admiral",
+     "s_k": "2,dread",
+     "icon": "43"
+    },
+    {
+     "role": "queen",
+     "name": "Alessandra"
+    },
+    {
+     "role": "princess_1",
+     "name": "Raffaela"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ruberto",
+     "s_1": "ballistics",
+     "icon": "5"
+    }
+   ],
+   "sweden": [
+    {
+     "role": "king",
+     "name": "Eric X"
+    },
+    {
+     "role": "queen",
+     "name": "Thordis"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ottar"
+    },
+    {
+     "role": "prince_2",
+     "name": "Ulf"
+    }
+   ],
+   "switzerland": [
+    {
+     "role": "king",
+     "name": "Bernhold",
+     "icon": "203"
+    },
+    {
+     "role": "queen",
+     "name": "Clara"
+    },
+    {
+     "role": "prince_1",
+     "name": "Hertwig"
+    },
+    {
+     "role": "prince_2",
+     "name": "Hugo"
+    }
+   ],
+   "teuton knights": [
+    {
+     "role": "king",
+     "name": "Sibrand"
+    }
+   ],
+   "trebizond": [
+    {
+     "role": "king",
+     "name": "Alexius I"
+    },
+    {
+     "role": "queen",
+     "name": "Eirene"
+    },
+    {
+     "role": "prince_1",
+     "name": "Isaias"
+    }
+   ],
+   "tunisia": [
+    {
+     "role": "king",
+     "name": "Abzari Humam"
+    },
+    {
+     "role": "queen",
+     "name": "Layla"
+    },
+    {
+     "role": "princess_1",
+     "name": "Femida"
+    },
+    {
+     "role": "prince_1",
+     "name": "Tasawwar"
+    }
+   ],
+   "ukraine": [
+    {
+     "role": "king",
+     "name": "Rostislav",
+     "s_1": "1,logistic",
+     "s_k": "2,dread",
+     "icon": "173"
+    },
+    {
+     "role": "queen",
+     "name": "Elizaveta"
+    },
+    {
+     "role": "princess_1",
+     "name": "Akulina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pavel",
+     "s_1": "carpenter",
+     "icon": "50"
+    },
+    {
+     "role": "prince_2",
+     "name": "Grechin",
+     "s_1": "dread",
+     "icon": "4"
+    }
+   ],
+   "venice": [
+    {
+     "role": "king",
+     "name": "Henry Dandolo"
+    },
+    {
+     "role": "queen",
+     "name": "Bella"
+    }
+   ],
+   "wales": [
+    {
+     "role": "king",
+     "name": "Llewelyn II"
+    },
+    {
+     "role": "queen",
+     "name": "Gunnilda"
+    },
+    {
+     "role": "prince_1",
+     "name": "Albin"
+    }
+   ]
+  },
+  "1200": {
+   "Anatolia": [
+    {
+     "role": "king",
+     "name": "Ahmad",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Meleka"
+    },
+    {
+     "role": "princess_1",
+     "name": "Zahra"
+    },
+    {
+     "role": "prince_1",
+     "name": "Abzari",
+     "s_1": "admiral"
+    }
+   ],
+   "Armenia": [
+    {
+     "role": "king",
+     "name": "Ashot III",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Anahid"
+    },
+    {
+     "role": "prince_1",
+     "name": "Mesrop"
+    }
+   ],
+   "Athens": [
+    {
+     "role": "king",
+     "name": "Raymond"
+    },
+    {
+     "role": "queen",
+     "name": "Beate"
+    },
+    {
+     "role": "prince_1",
+     "name": "Bero"
+    }
+   ],
+   "Austria": [
+    {
+     "role": "king",
+     "name": "Leopold VI",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Agnete"
+    },
+    {
+     "role": "princess_1",
+     "name": "Methild"
+    },
+    {
+     "role": "prince_1",
+     "name": "Claus"
+    },
+    {
+     "role": "prince_2",
+     "name": "Erasmus"
+    }
+   ],
+   "Bdin": [
+    {
+     "role": "king",
+     "name": "Ivan Stracimir",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Teodora"
+    },
+    {
+     "role": "princess_1",
+     "name": "Gergana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Elemag"
+    }
+   ],
+   "Bohemia": [
+    {
+     "role": "king",
+     "name": "Charles I",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Petra"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pavel"
+    }
+   ],
+   "Bosnia": [
+    {
+     "role": "king",
+     "name": "Tvrtko I",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Branimira"
+    },
+    {
+     "role": "prince_1",
+     "name": "Slavac"
+    },
+    {
+     "role": "prince_2",
+     "name": "Kulin"
+    }
+   ],
+   "Brandenburg": [
+    {
+     "role": "king",
+     "name": "Henry I",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Gertud"
+    },
+    {
+     "role": "princess_1",
+     "name": "Sophia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Henry II",
+     "s_1": "admiral"
+    }
+   ],
+   "Burgundy": [
+    {
+     "role": "king",
+     "name": "Hugh V",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Barbara"
+    },
+    {
+     "role": "princess_1",
+     "name": "Symonne"
+    },
+    {
+     "role": "prince_1",
+     "name": "Eudo"
+    }
+   ],
+   "Cyprus": [
+    {
+     "role": "king",
+     "name": "Peter I",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Brida"
+    },
+    {
+     "role": "princess_1",
+     "name": "Gertud"
+    },
+    {
+     "role": "prince_1",
+     "name": "Henry II",
+     "s_1": "admiral"
+    }
+   ],
+   "Dobrudzha": [
+    {
+     "role": "king",
+     "name": "Delian",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Svetoslava"
+    },
+    {
+     "role": "prince_1",
+     "name": "Teodor",
+     "s_1": "admiral"
+    }
+   ],
+   "Finland": [
+    {
+     "role": "king",
+     "name": "Eric",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Ingebjorg"
+    },
+    {
+     "role": "prince_1",
+     "name": "Eyjolf"
+    }
+   ],
+   "Gelre": [
+    {
+     "role": "king",
+     "name": "Louis III"
+    },
+    {
+     "role": "queen",
+     "name": "Marie"
+    },
+    {
+     "role": "princess_1",
+     "name": "Juliote"
+    },
+    {
+     "role": "prince_1",
+     "name": "Robinet"
+    }
+   ],
+   "Genoa": [
+    {
+     "role": "king",
+     "name": "Giovanni di Murta"
+    }
+   ],
+   "Georgia": [
+    {
+     "role": "king",
+     "name": "Bagrat V"
+    },
+    {
+     "role": "queen",
+     "name": "Mariam"
+    },
+    {
+     "role": "princess_1",
+     "name": "Amelia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Nino"
+    },
+    {
+     "role": "prince_2",
+     "name": "Ramaz"
+    }
+   ],
+   "Golden Horde": [
+    {
+     "role": "king",
+     "name": "Jani Beg I",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Berfane"
+    },
+    {
+     "role": "princess_1",
+     "name": "Cane"
+    },
+    {
+     "role": "prince_1",
+     "name": "Tole"
+    }
+   ],
+   "Hannover": [
+    {
+     "role": "king",
+     "name": "Bernhold",
+     "s_1": "2,craftsman"
+    },
+    {
+     "role": "queen",
+     "name": "Meleka"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ulrich"
+    }
+   ],
+   "Ilkhanids": [
+    {
+     "role": "king",
+     "name": "Ibrahim",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Amelia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Rayyan"
+    },
+    {
+     "role": "prince_2",
+     "name": "Riaz"
+    }
+   ],
+   "Karaman": [
+    {
+     "role": "king",
+     "name": "Ahmed"
+    },
+    {
+     "role": "queen",
+     "name": "Aaliyah"
+    },
+    {
+     "role": "princess_1",
+     "name": "Amal"
+    },
+    {
+     "role": "prince_1",
+     "name": "Dinar"
+    }
+   ],
+   "Kazan": [
+    {
+     "role": "king",
+     "name": "Ulugh Mohammed"
+    },
+    {
+     "role": "queen",
+     "name": "Femida"
+    },
+    {
+     "role": "princess_1",
+     "name": "Reza"
+    },
+    {
+     "role": "prince_1",
+     "name": "Eliza"
+    }
+   ],
+   "Moldavia": [
+    {
+     "role": "king",
+     "name": "Latcu"
+    },
+    {
+     "role": "queen",
+     "name": "Floarea"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pirvu"
+    },
+    {
+     "role": "prince_2",
+     "name": "Tepes"
+    }
+   ],
+   "Morocco": [
+    {
+     "role": "king",
+     "name": "Mohammed"
+    },
+    {
+     "role": "queen",
+     "name": "Anum"
+    },
+    {
+     "role": "princess_1",
+     "name": "Selina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Feroz"
+    }
+   ],
+   "Munster": [
+    {
+     "role": "king",
+     "name": "Brian IV"
+    },
+    {
+     "role": "queen",
+     "name": "Agnes"
+    },
+    {
+     "role": "prince_1",
+     "name": "Garnot"
+    }
+   ],
+   "Muskovy": [
+    {
+     "role": "king",
+     "name": "Vasilij",
+     "icon": "68"
+    },
+    {
+     "role": "queen",
+     "name": "Swetla"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vsevolod",
+     "icon": "64"
+    },
+    {
+     "role": "prince_2",
+     "name": "Ivan",
+     "icon": "80"
+    }
+   ],
+   "Naples": [
+    {
+     "role": "king",
+     "name": "Robert"
+    },
+    {
+     "role": "queen",
+     "name": "Jana"
+    },
+    {
+     "role": "princess_1",
+     "name": "Joanna"
+    }
+   ],
+   "Navarra": [
+    {
+     "role": "king",
+     "name": "Charles II"
+    },
+    {
+     "role": "queen",
+     "name": "Helena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Alfonso"
+    }
+   ],
+   "Novgorod": [
+    {
+     "role": "king",
+     "name": "Demetrius"
+    },
+    {
+     "role": "queen",
+     "name": "Ekaterina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Georgii"
+    }
+   ],
+   "Ottomans": [
+    {
+     "role": "king",
+     "name": "Murad I"
+    },
+    {
+     "role": "queen",
+     "name": "Husni"
+    },
+    {
+     "role": "princess_1",
+     "name": "Amal"
+    },
+    {
+     "role": "prince_1",
+     "name": "Beyazid I"
+    },
+    {
+     "role": "prince_2",
+     "name": "Dilman"
+    }
+   ],
+   "Palatinat": [
+    {
+     "role": "king",
+     "name": "Berthelmus"
+    },
+    {
+     "role": "queen",
+     "name": "Eyda"
+    },
+    {
+     "role": "prince_1",
+     "name": "Erasmus"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ulrich"
+    }
+   ],
+   "Provance": [
+    {
+     "role": "king",
+     "name": "John II"
+    },
+    {
+     "role": "queen",
+     "name": "Gillette"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pierre"
+    },
+    {
+     "role": "prince_1",
+     "name": "Jaques"
+    }
+   ],
+   "Tuscany": [
+    {
+     "role": "king",
+     "name": "Vitale",
+     "s_1": "2,taxman",
+     "s_k": "2,dread",
+     "icon": "132"
+    },
+    {
+     "role": "queen",
+     "name": "Silvia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Serena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Andrea",
+     "s_1": "archer",
+     "icon": "120"
+    },
+    {
+     "role": "prince_2",
+     "name": "Simone",
+     "s_1": "piety",
+     "icon": "42"
+    }
+   ],
+   "algeires": [
+    {
+     "role": "king",
+     "name": "Hammad",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Monera"
+    },
+    {
+     "role": "prince_1",
+     "name": "Sayhan",
+     "s_1": "admiral"
+    }
+   ],
+   "aragon": [
+    {
+     "role": "king",
+     "name": "James I",
+     "s_1": "2,healer",
+     "s_k": "2,dread",
+     "icon": "63"
+    },
+    {
+     "role": "queen",
+     "name": "Belita"
+    },
+    {
+     "role": "princess_1",
+     "name": "Elvira"
+    },
+    {
+     "role": "prince_1",
+     "name": "Peter",
+     "s_1": "archer",
+     "icon": "51"
+    }
+   ],
+   "brittany": [
+    {
+     "role": "king",
+     "name": "Charles"
+    },
+    {
+     "role": "queen",
+     "name": "Collette"
+    },
+    {
+     "role": "prince_1",
+     "name": "Eustace"
+    }
+   ],
+   "byzantia": [
+    {
+     "role": "king",
+     "name": "Andronicus III",
+     "s_1": "2,conqueror",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Theodora"
+    },
+    {
+     "role": "princess_1",
+     "name": "Elena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Irini",
+     "s_1": "healer"
+    },
+    {
+     "role": "prince_2",
+     "name": "Markos",
+     "s_1": "strategist"
+    }
+   ],
+   "castilia": [
+    {
+     "role": "king",
+     "name": "Peter"
+    },
+    {
+     "role": "queen",
+     "name": "Estevania"
+    },
+    {
+     "role": "prince_1",
+     "name": "Gil"
+    },
+    {
+     "role": "prince_2",
+     "name": "Francisco"
+    }
+   ],
+   "croatia": [
+    {
+     "role": "king",
+     "name": "Almos",
+     "s_1": "2,farmer",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vladislav",
+     "s_1": "leadership"
+    }
+   ],
+   "danemark": [
+    {
+     "role": "king",
+     "name": "Christopher I",
+     "s_1": "2,enforcer",
+     "s_k": "2,dread",
+     "icon": "27"
+    },
+    {
+     "role": "queen",
+     "name": "Asa"
+    },
+    {
+     "role": "princess_1",
+     "name": "Astrid"
+    },
+    {
+     "role": "prince_1",
+     "name": "Eric",
+     "s_1": "dread",
+     "icon": "75"
+    }
+   ],
+   "england": [
+    {
+     "role": "king",
+     "name": "Edward III",
+     "s_1": "2,conqueror",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Margaret"
+    },
+    {
+     "role": "prince_1",
+     "name": "Richard II",
+     "s_1": "leadership",
+     "icon": "22"
+    }
+   ],
+   "fez": [
+    {
+     "role": "king",
+     "name": "Abdallah",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Rafiah"
+    },
+    {
+     "role": "princess_1",
+     "name": "Mysha"
+    },
+    {
+     "role": "prince_1",
+     "name": "Suheb"
+    }
+   ],
+   "france": [
+    {
+     "role": "king",
+     "name": "Philip VI",
+     "s_1": "2,Strategist",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Katherine"
+    },
+    {
+     "role": "princess_1",
+     "name": "Isabel"
+    },
+    {
+     "role": "prince_1",
+     "name": "John II"
+    },
+    {
+     "role": "prince_2",
+     "name": "Bernard"
+    }
+   ],
+   "germany": [
+    {
+     "role": "king",
+     "name": "Albert II",
+     "s_1": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Brigitta"
+    },
+    {
+     "role": "princess_1",
+     "name": "Clara"
+    },
+    {
+     "role": "prince_1",
+     "name": "Frederick",
+     "s_1": "engineer"
+    },
+    {
+     "role": "prince_2",
+     "name": "Volkmar",
+     "s_1": "engineer"
+    }
+   ],
+   "granada": [
+    {
+     "role": "king",
+     "name": "Aalam",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Aleena"
+    },
+    {
+     "role": "princess_1",
+     "name": "Khudrah"
+    },
+    {
+     "role": "prince_1",
+     "name": "Dinar"
+    }
+   ],
+   "hungary": [
+    {
+     "role": "king",
+     "name": "Bela IV",
+     "s_1": "2,cavalry",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Agata"
+    },
+    {
+     "role": "prince_1",
+     "name": "Stephen IV",
+     "s_1": "logistic",
+     "icon": "50"
+    },
+    {
+     "role": "prince_2",
+     "name": "Zoltan"
+    }
+   ],
+   "ireland": [
+    {
+     "role": "king",
+     "name": "Niall VI"
+    },
+    {
+     "role": "queen",
+     "name": "Mary-Ann"
+    },
+    {
+     "role": "princess_1",
+     "name": "Beatrice"
+    },
+    {
+     "role": "prince_1",
+     "name": "Niall VII"
+    },
+    {
+     "role": "prince_2",
+     "name": "Donal"
+    }
+   ],
+   "leinster": [
+    {
+     "role": "king",
+     "name": "Donal VII"
+    },
+    {
+     "role": "queen",
+     "name": "Edith"
+    },
+    {
+     "role": "prince_1",
+     "name": "Simon"
+    }
+   ],
+   "lithuania": [
+    {
+     "role": "king",
+     "name": "Algirdas",
+     "s_1": "2,cavalry",
+     "s_k": "2,dread",
+     "icon": "65"
+    },
+    {
+     "role": "queen",
+     "name": "Domna"
+    },
+    {
+     "role": "prince_1",
+     "name": "Iosif"
+    }
+   ],
+   "lombardy": [
+    {
+     "role": "king",
+     "name": "Barnabas"
+    },
+    {
+     "role": "queen",
+     "name": "Dolce"
+    },
+    {
+     "role": "prince_1",
+     "name": "Simone"
+    }
+   ],
+   "mameluks": [
+    {
+     "role": "king",
+     "name": "Ahmed",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread",
+     "icon": "12"
+    },
+    {
+     "role": "queen",
+     "name": "Meleka"
+    },
+    {
+     "role": "princess_1",
+     "name": "Reza"
+    },
+    {
+     "role": "prince_1",
+     "name": "Elwin",
+     "s_1": "admiral",
+     "icon": "113"
+    }
+   ],
+   "norway": [
+    {
+     "role": "king",
+     "name": "Haakon VI",
+     "icon": "55"
+    },
+    {
+     "role": "queen",
+     "name": "Haldora"
+    },
+    {
+     "role": "prince_1",
+     "name": "Olav"
+    },
+    {
+     "role": "prince_2",
+     "name": "Eric"
+    }
+   ],
+   "papacy": [
+    {
+     "role": "king",
+     "name": "Bartolo"
+    }
+   ],
+   "poland": [
+    {
+     "role": "king",
+     "name": "Wladislaw",
+     "icon": "58"
+    },
+    {
+     "role": "queen",
+     "name": "Melena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Wladislaw"
+    },
+    {
+     "role": "prince_2",
+     "name": "Boleslaw"
+    }
+   ],
+   "portugal": [
+    {
+     "role": "king",
+     "name": "Pedro",
+     "s_1": "2,admiral",
+     "s_k": "2,dread",
+     "icon": "121"
+    },
+    {
+     "role": "queen",
+     "name": "Huava"
+    },
+    {
+     "role": "prince_1",
+     "name": "Cortez"
+    }
+   ],
+   "savoy": [
+    {
+     "role": "king",
+     "name": "Amadeus VI"
+    },
+    {
+     "role": "queen",
+     "name": "Elizabeth"
+    },
+    {
+     "role": "prince_1",
+     "name": "Robert"
+    }
+   ],
+   "scotland": [
+    {
+     "role": "king",
+     "name": "Robert II"
+    },
+    {
+     "role": "queen",
+     "name": "Elizabeth"
+    },
+    {
+     "role": "prince_1",
+     "name": "Robert III"
+    }
+   ],
+   "seljuks": [
+    {
+     "role": "king",
+     "name": "Yusuf Ismail"
+    },
+    {
+     "role": "queen",
+     "name": "Ayshe"
+    },
+    {
+     "role": "prince_1",
+     "name": "Hamid Muharrem"
+    }
+   ],
+   "serbia": [
+    {
+     "role": "king",
+     "name": "Uros IV"
+    },
+    {
+     "role": "queen",
+     "name": "Anita"
+    },
+    {
+     "role": "princess_1",
+     "name": "Nemana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vladislav"
+    }
+   ],
+   "smolensk": [
+    {
+     "role": "king",
+     "name": "Swetoslaw"
+    },
+    {
+     "role": "queen",
+     "name": "Evdokiia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Zhiroslav"
+    }
+   ],
+   "suzdal": [
+    {
+     "role": "king",
+     "name": "Aleksei"
+    },
+    {
+     "role": "queen",
+     "name": "Dedenia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Sidor"
+    },
+    {
+     "role": "prince_2",
+     "name": "Stepan"
+    }
+   ],
+   "sweden": [
+    {
+     "role": "king",
+     "name": "Magnus II"
+    },
+    {
+     "role": "queen",
+     "name": "Hilde"
+    },
+    {
+     "role": "prince_1",
+     "name": "Njal"
+    },
+    {
+     "role": "prince_2",
+     "name": "Alf"
+    }
+   ],
+   "switzerland": [
+    {
+     "role": "king",
+     "name": "Hugo"
+    },
+    {
+     "role": "queen",
+     "name": "Helena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Henry"
+    },
+    {
+     "role": "prince_2",
+     "name": "Albert"
+    }
+   ],
+   "teuton knights": [
+    {
+     "role": "king",
+     "name": "Winrich von Kniprode"
+    }
+   ],
+   "trebizond": [
+    {
+     "role": "king",
+     "name": "Michael"
+    },
+    {
+     "role": "queen",
+     "name": "Ioanno"
+    },
+    {
+     "role": "prince_1",
+     "name": "Alexandros"
+    }
+   ],
+   "tunisia": [
+    {
+     "role": "king",
+     "name": "Ibrahim II"
+    },
+    {
+     "role": "queen",
+     "name": "Eliza"
+    },
+    {
+     "role": "prince_1",
+     "name": "Seif"
+    }
+   ],
+   "turnovo": [
+    {
+     "role": "king",
+     "name": "Ivan Shishman"
+    },
+    {
+     "role": "queen",
+     "name": "Anna-teodora"
+    },
+    {
+     "role": "prince_1",
+     "name": "Mikhail"
+    },
+    {
+     "role": "prince_2",
+     "name": "Radomir"
+    }
+   ],
+   "ulster": [
+    {
+     "role": "king",
+     "name": "Lionel"
+    },
+    {
+     "role": "queen",
+     "name": "Anna"
+    },
+    {
+     "role": "princess_1",
+     "name": "Emma"
+    },
+    {
+     "role": "prince_1",
+     "name": "Philip"
+    }
+   ],
+   "venice": [
+    {
+     "role": "king",
+     "name": "Andrew Dandolo"
+    },
+    {
+     "role": "queen",
+     "name": "Tita"
+    }
+   ],
+   "wales": [
+    {
+     "role": "king",
+     "name": "Edward",
+     "s_1": "2,Archer",
+     "s_k": "2,dread",
+     "icon": "155"
+    },
+    {
+     "role": "queen",
+     "name": "Alice"
+    },
+    {
+     "role": "princess_1",
+     "name": "Christiana"
+    },
+    {
+     "role": "princess_2",
+     "name": "Mabel"
+    },
+    {
+     "role": "prince_1",
+     "name": "Richard",
+     "s_1": "ballistics",
+     "icon": "101"
+    }
+   ],
+   "wallachia": [
+    {
+     "role": "king",
+     "name": "Mircea",
+     "s_1": "2,Farmer",
+     "s_k": "2,dread",
+     "icon": "11"
+    },
+    {
+     "role": "queen",
+     "name": "Petra"
+    },
+    {
+     "role": "princess_1",
+     "name": "Prespa"
+    },
+    {
+     "role": "prince_1",
+     "name": "Roman",
+     "s_1": "blacksmith",
+     "icon": "46"
+    }
+   ]
+  },
+  "800": {
+   "Armenia": [
+    {
+     "role": "king",
+     "name": "Gagik"
+    },
+    {
+     "role": "queen",
+     "name": "Miriam"
+    },
+    {
+     "role": "prince_1",
+     "name": "Hagop"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vartan"
+    }
+   ],
+   "Bohemia": [
+    {
+     "role": "king",
+     "name": "Boleslav III",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Hanna"
+    },
+    {
+     "role": "prince_1",
+     "name": "Yaromir"
+    }
+   ],
+   "Bosnia": [
+    {
+     "role": "king",
+     "name": "Boric"
+    },
+    {
+     "role": "queen",
+     "name": "Miroslava"
+    },
+    {
+     "role": "prince_1",
+     "name": "Iljko"
+    }
+   ],
+   "Burgundy": [
+    {
+     "role": "king",
+     "name": "Henry"
+    },
+    {
+     "role": "queen",
+     "name": "Lucia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Barbara"
+    },
+    {
+     "role": "prince_1",
+     "name": "Robert"
+    }
+   ],
+   "Georgia": [
+    {
+     "role": "king",
+     "name": "George I"
+    },
+    {
+     "role": "queen",
+     "name": "Miriam"
+    },
+    {
+     "role": "princess_1",
+     "name": "Margarid"
+    },
+    {
+     "role": "prince_1",
+     "name": "Bagrat IV"
+    },
+    {
+     "role": "prince_2",
+     "name": "Sahak"
+    }
+   ],
+   "Highlands": [
+    {
+     "role": "king",
+     "name": "Edgar"
+    },
+    {
+     "role": "queen",
+     "name": "Margaret"
+    },
+    {
+     "role": "prince_1",
+     "name": "Olav"
+    }
+   ],
+   "Munster": [
+    {
+     "role": "king",
+     "name": "Godfrey"
+    },
+    {
+     "role": "queen",
+     "name": "Lucia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Fulke"
+    }
+   ],
+   "Muskovy": [
+    {
+     "role": "king",
+     "name": "Nikita"
+    },
+    {
+     "role": "queen",
+     "name": "Nadya"
+    },
+    {
+     "role": "prince_1",
+     "name": "Oleg"
+    },
+    {
+     "role": "prince_2",
+     "name": "Ivan"
+    }
+   ],
+   "Novgorod": [
+    {
+     "role": "king",
+     "name": "Yaroslav"
+    },
+    {
+     "role": "queen",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vadim"
+    }
+   ],
+   "abassids": [
+    {
+     "role": "king",
+     "name": "Abu Dja'far"
+    },
+    {
+     "role": "queen",
+     "name": "Alesha"
+    },
+    {
+     "role": "princess_1",
+     "name": "A'idah"
+    },
+    {
+     "role": "prince_1",
+     "name": "Amr Zain"
+    }
+   ],
+   "anglia": [
+    {
+     "role": "king",
+     "name": "Geoffrey Everard"
+    },
+    {
+     "role": "queen",
+     "name": "Mabel"
+    },
+    {
+     "role": "princess_1",
+     "name": "Alviva"
+    },
+    {
+     "role": "prince_1",
+     "name": "Harold"
+    }
+   ],
+   "berbers": [
+    {
+     "role": "king",
+     "name": "Deen"
+    },
+    {
+     "role": "queen",
+     "name": "A'ishah"
+    },
+    {
+     "role": "prince_1",
+     "name": "Amr"
+    }
+   ],
+   "brittany": [
+    {
+     "role": "king",
+     "name": "Alan III"
+    },
+    {
+     "role": "queen",
+     "name": "Juliote"
+    },
+    {
+     "role": "princess_1",
+     "name": "Marie"
+    },
+    {
+     "role": "prince_1",
+     "name": "Conan II"
+    }
+   ],
+   "bulgaria": [
+    {
+     "role": "king",
+     "name": "Samuil",
+     "s_1": "2,learning",
+     "s_k": "2,dread",
+     "icon": "76"
+    },
+    {
+     "role": "queen",
+     "name": "Maria"
+    },
+    {
+     "role": "princess_1",
+     "name": "Irina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Gavril-Radomir",
+     "s_1": "dread",
+     "icon": "169"
+    }
+   ],
+   "byzantia": [
+    {
+     "role": "king",
+     "name": "Basilius",
+     "s_1": "2,conqueror",
+     "s_k": "2,dread",
+     "icon": "243"
+    },
+    {
+     "role": "queen",
+     "name": "Ksanti"
+    },
+    {
+     "role": "princess_1",
+     "name": "Elena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ioan",
+     "s_1": "healer",
+     "icon": "250"
+    },
+    {
+     "role": "prince_2",
+     "name": "Skilitsa",
+     "s_1": "strategist",
+     "icon": "269"
+    }
+   ],
+   "cordoba": [
+    {
+     "role": "king",
+     "name": "Abd al-Rahman V",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Aisha"
+    },
+    {
+     "role": "princess_1",
+     "name": "Ermina"
+    },
+    {
+     "role": "prince_1",
+     "name": "Mohammed III",
+     "s_1": "admiral"
+    }
+   ],
+   "croatia": [
+    {
+     "role": "king",
+     "name": "Drzislav",
+     "s_1": "2,farmer",
+     "s_k": "2,dread",
+     "icon": "3"
+    },
+    {
+     "role": "queen",
+     "name": "Lidia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Elena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vladislav",
+     "s_1": "leadership",
+     "icon": "17"
+    },
+    {
+     "role": "prince_2",
+     "name": "Goran",
+     "s_1": "blacksmith",
+     "icon": "29"
+    }
+   ],
+   "danemark": [
+    {
+     "role": "king",
+     "name": "Cnut II",
+     "s_1": "2,enforcer",
+     "s_k": "2,dread",
+     "icon": "27"
+    },
+    {
+     "role": "queen",
+     "name": "Astrid"
+    },
+    {
+     "role": "princess_1",
+     "name": "Gerd"
+    },
+    {
+     "role": "princess_2",
+     "name": "Asa"
+    },
+    {
+     "role": "prince_1",
+     "name": "Cnut III",
+     "s_1": "dread",
+     "icon": "75"
+    },
+    {
+     "role": "prince_2",
+     "name": "Ottar",
+     "s_1": "swordsman",
+     "icon": "87"
+    }
+   ],
+   "england": [
+    {
+     "role": "king",
+     "name": "William",
+     "s_1": "2,conqueror",
+     "s_k": "2,dread",
+     "icon": "26"
+    },
+    {
+     "role": "queen",
+     "name": "Edith"
+    },
+    {
+     "role": "princess_1",
+     "name": "Agnes"
+    },
+    {
+     "role": "prince_1",
+     "name": "Edward",
+     "s_1": "leadership",
+     "icon": "22"
+    },
+    {
+     "role": "prince_2",
+     "name": "John",
+     "s_1": "archer",
+     "icon": "2"
+    }
+   ],
+   "fatimids": [
+    {
+     "role": "king",
+     "name": "Abdallah",
+     "s_1": "2,craftsman",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Rafiah"
+    },
+    {
+     "role": "princess_1",
+     "name": "Mysha"
+    },
+    {
+     "role": "prince_1",
+     "name": "Suheb"
+    }
+   ],
+   "france": [
+    {
+     "role": "king",
+     "name": "Hugo Capet",
+     "s_1": "2,Strategist",
+     "s_k": "2,dread",
+     "icon": "18"
+    },
+    {
+     "role": "queen",
+     "name": "Margot"
+    },
+    {
+     "role": "princess_1",
+     "name": "Nicole"
+    },
+    {
+     "role": "prince_1",
+     "name": "Pierre",
+     "s_1": "cavalry",
+     "icon": "33"
+    },
+    {
+     "role": "prince_2",
+     "name": "Gilles",
+     "s_1": "learning",
+     "icon": "115"
+    },
+    {
+     "role": "prince_3",
+     "name": "Adam",
+     "s_1": "siegecraft",
+     "icon": "44"
+    }
+   ],
+   "germany": [
+    {
+     "role": "king",
+     "name": "Otto I",
+     "s_1": "2,dread",
+     "s_k": "2,dread",
+     "icon": "36"
+    },
+    {
+     "role": "queen",
+     "name": "Edith"
+    },
+    {
+     "role": "princess_1",
+     "name": "Judda"
+    },
+    {
+     "role": "prince_1",
+     "name": "Henry",
+     "s_1": "engineer",
+     "icon": "7"
+    },
+    {
+     "role": "prince_2",
+     "name": "Albrecht",
+     "s_1": "blacksmith",
+     "icon": "54"
+    }
+   ],
+   "hungary": [
+    {
+     "role": "king",
+     "name": "Geza I",
+     "s_1": "2,cavalry",
+     "s_k": "2,dread",
+     "icon": "186"
+    },
+    {
+     "role": "queen",
+     "name": "Arabella"
+    },
+    {
+     "role": "princess_1",
+     "name": "Tesla"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ishtvan",
+     "s_1": "logistic",
+     "icon": "50"
+    }
+   ],
+   "italy": [
+    {
+     "role": "king",
+     "name": "Arduin",
+     "s_1": "2,taxman",
+     "s_k": "2,dread",
+     "icon": "132"
+    },
+    {
+     "role": "queen",
+     "name": "Silvia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Serena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Andrea",
+     "s_1": "archer",
+     "icon": "120"
+    },
+    {
+     "role": "prince_2",
+     "name": "Simone",
+     "s_1": "piety",
+     "icon": "42"
+    }
+   ],
+   "kazan": [
+    {
+     "role": "king",
+     "name": "Talib ibn Ahmad",
+     "s_1": "1,logistic",
+     "s_k": "2,dread",
+     "icon": "173"
+    },
+    {
+     "role": "queen",
+     "name": "Ursulla"
+    },
+    {
+     "role": "princess_1",
+     "name": "Margreth"
+    },
+    {
+     "role": "prince_1",
+     "name": "Hassan",
+     "s_1": "carpenter",
+     "icon": "50"
+    },
+    {
+     "role": "prince_2",
+     "name": "Nasr",
+     "s_1": "dread",
+     "icon": "4"
+    }
+   ],
+   "khazars": [
+    {
+     "role": "king",
+     "name": "Georgius Tzul"
+    },
+    {
+     "role": "queen",
+     "name": "Aziz"
+    },
+    {
+     "role": "prince_1",
+     "name": "Aziz"
+    }
+   ],
+   "kiev": [
+    {
+     "role": "king",
+     "name": "Volkmar",
+     "s_1": "1,logistic",
+     "s_k": "2,dread"
+    },
+    {
+     "role": "queen",
+     "name": "Ursulla"
+    },
+    {
+     "role": "princess_1",
+     "name": "Margreth"
+    },
+    {
+     "role": "prince_1",
+     "name": "Wendel",
+     "s_1": "carpenter",
+     "icon": "50"
+    },
+    {
+     "role": "prince_2",
+     "name": "Gelig",
+     "s_1": "dread",
+     "icon": "4"
+    }
+   ],
+   "leinster": [
+    {
+     "role": "king",
+     "name": "Donal II"
+    },
+    {
+     "role": "queen",
+     "name": "Estrild"
+    },
+    {
+     "role": "prince_1",
+     "name": "Alan"
+    }
+   ],
+   "leon": [
+    {
+     "role": "king",
+     "name": "Alfonso"
+    },
+    {
+     "role": "queen",
+     "name": "Juana"
+    },
+    {
+     "role": "princess_1",
+     "name": "Helena"
+    },
+    {
+     "role": "prince_1",
+     "name": "Bermudo"
+    },
+    {
+     "role": "prince_2",
+     "name": "Lopez"
+    }
+   ],
+   "lithuania": [
+    {
+     "role": "king",
+     "name": "Vladimir",
+     "s_1": "2,cavalry",
+     "s_k": "2,dread",
+     "icon": "65"
+    },
+    {
+     "role": "queen",
+     "name": "Dunia"
+    },
+    {
+     "role": "prince_1",
+     "name": "Peter",
+     "s_1": "dread",
+     "icon": "73"
+    }
+   ],
+   "lotharingia": [
+    {
+     "role": "king",
+     "name": "Frederick II"
+    },
+    {
+     "role": "queen",
+     "name": "Eva"
+    },
+    {
+     "role": "prince_1",
+     "name": "Frederick III"
+    }
+   ],
+   "lothian": [
+    {
+     "role": "king",
+     "name": "Girig II"
+    },
+    {
+     "role": "queen",
+     "name": "Lilith"
+    },
+    {
+     "role": "princess_1",
+     "name": "Emma"
+    },
+    {
+     "role": "prince_1",
+     "name": "Malcolm II"
+    }
+   ],
+   "normandy": [
+    {
+     "role": "king",
+     "name": "William",
+     "s_1": "2,conqueror",
+     "s_k": "2,dread",
+     "icon": "26"
+    },
+    {
+     "role": "queen",
+     "name": "Edith"
+    },
+    {
+     "role": "princess_1",
+     "name": "Agnes"
+    },
+    {
+     "role": "prince_1",
+     "name": "Edward",
+     "s_1": "leadership",
+     "icon": "22"
+    },
+    {
+     "role": "prince_2",
+     "name": "John",
+     "s_1": "archer",
+     "icon": "2"
+    }
+   ],
+   "norway": [
+    {
+     "role": "king",
+     "name": "Harald II",
+     "s_1": "2,admiral",
+     "s_k": "2,dread",
+     "icon": "55"
+    },
+    {
+     "role": "queen",
+     "name": "Haldora"
+    },
+    {
+     "role": "prince_1",
+     "name": "Thorstein",
+     "s_1": "leadership",
+     "icon": "24"
+    },
+    {
+     "role": "prince_2",
+     "name": "Sigmund",
+     "s_1": "tactics",
+     "icon": "146"
+    }
+   ],
+   "pamplona": [
+    {
+     "role": "king",
+     "name": "Sancho III"
+    },
+    {
+     "role": "queen",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Garcia IV"
+    },
+    {
+     "role": "prince_2",
+     "name": "Alphonso"
+    }
+   ],
+   "papacy": [
+    {
+     "role": "king",
+     "name": "Guiliano"
+    }
+   ],
+   "pechenegs": [
+    {
+     "role": "king",
+     "name": "Sartaq"
+    },
+    {
+     "role": "queen",
+     "name": "Edla"
+    },
+    {
+     "role": "prince_1",
+     "name": "Tole"
+    }
+   ],
+   "poland": [
+    {
+     "role": "king",
+     "name": "Boleslaw",
+     "s_1": "2,strategist",
+     "s_k": "2,dread",
+     "icon": "58"
+    },
+    {
+     "role": "queen",
+     "name": "Blezha"
+    },
+    {
+     "role": "prince_1",
+     "name": "Wladislaw",
+     "s_1": "swordsman",
+     "icon": "74"
+    },
+    {
+     "role": "prince_2",
+     "name": "Polezh",
+     "s_1": "engineer",
+     "icon": "78"
+    }
+   ],
+   "ryazan": [
+    {
+     "role": "king",
+     "name": "Swetoslaw",
+     "icon": "68"
+    },
+    {
+     "role": "queen",
+     "name": "Swetla"
+    },
+    {
+     "role": "prince_1",
+     "name": "Vsevolod",
+     "icon": "64"
+    },
+    {
+     "role": "prince_2",
+     "name": "Ivan",
+     "icon": "80"
+    }
+   ],
+   "scotland": [
+    {
+     "role": "king",
+     "name": "John",
+     "s_1": "2,logistic",
+     "s_k": "2,dread",
+     "icon": "161"
+    },
+    {
+     "role": "queen",
+     "name": "Emma"
+    },
+    {
+     "role": "prince_1",
+     "name": "David",
+     "s_1": "swordsman",
+     "icon": "116"
+    }
+   ],
+   "sicily": [
+    {
+     "role": "king",
+     "name": "Djafar"
+    },
+    {
+     "role": "queen",
+     "name": "Raffaela"
+    },
+    {
+     "role": "princess_1",
+     "name": "Sofya"
+    },
+    {
+     "role": "prince_1",
+     "name": "Ahmad II"
+    }
+   ],
+   "spain": [
+    {
+     "role": "king",
+     "name": "Felippe"
+    },
+    {
+     "role": "queen",
+     "name": "Auria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Johan"
+    }
+   ],
+   "sweden": [
+    {
+     "role": "king",
+     "name": "Olaf"
+    },
+    {
+     "role": "queen",
+     "name": "Aud"
+    },
+    {
+     "role": "prince_1",
+     "name": "Anund"
+    },
+    {
+     "role": "prince_2",
+     "name": "Eirik"
+    }
+   ],
+   "ulster": [
+    {
+     "role": "king",
+     "name": "Niall I"
+    },
+    {
+     "role": "queen",
+     "name": "Edith"
+    },
+    {
+     "role": "princess_1",
+     "name": "Beatrix"
+    },
+    {
+     "role": "prince_1",
+     "name": "Aedh III"
+    }
+   ],
+   "wales": [
+    {
+     "role": "king",
+     "name": "Conan II"
+    },
+    {
+     "role": "queen",
+     "name": "Agnes"
+    },
+    {
+     "role": "princess_1",
+     "name": "Christiana"
+    },
+    {
+     "role": "prince_1",
+     "name": "Cadel II"
+    }
+   ],
+   "wessex": [
+    {
+     "role": "king",
+     "name": "Godwin"
+    },
+    {
+     "role": "queen",
+     "name": "Joana"
+    },
+    {
+     "role": "princess_1",
+     "name": "Helen"
+    },
+    {
+     "role": "prince_1",
+     "name": "Harold"
+    },
+    {
+     "role": "prince_2",
+     "name": "Edward"
+    }
+   ],
+   "york": [
+    {
+     "role": "king",
+     "name": "Robert"
+    },
+    {
+     "role": "queen",
+     "name": "Beatrix"
+    },
+    {
+     "role": "princess_1",
+     "name": "Mabel"
+    },
+    {
+     "role": "prince_1",
+     "name": "Reginald"
+    }
+   ],
+   "zenata": [
+    {
+     "role": "king",
+     "name": "Abzari"
+    },
+    {
+     "role": "queen",
+     "name": "Naseemah"
+    },
+    {
+     "role": "prince_1",
+     "name": "Baqir"
+    }
+   ],
+   "zeta": [
+    {
+     "role": "king",
+     "name": "Stephen"
+    },
+    {
+     "role": "queen",
+     "name": "Nia"
+    },
+    {
+     "role": "princess_1",
+     "name": "Maria"
+    },
+    {
+     "role": "prince_1",
+     "name": "Dragomir"
+    }
+   ],
+   "zirid": [
+    {
+     "role": "king",
+     "name": "Feroz"
+    },
+    {
+     "role": "queen",
+     "name": "Sabburah"
+    },
+    {
+     "role": "princess_1",
+     "name": "Mysha"
+    },
+    {
+     "role": "prince_1",
+     "name": "Humam"
+    }
+   ]
+  }
+ },
+ "royal_families_source": "Maps/Europe/kings/<kingdom>;<period>.txt"
+}
