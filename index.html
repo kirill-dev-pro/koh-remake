@@ -8,9 +8,9 @@
        фичи wasm — те, что rustc включает для wasm32-unknown-unknown по умолчанию -->
   
 <script type="module">
-import init, * as bindings from '/koh-4511f7cbee188af6.js';
+import init, * as bindings from '/koh-5b801e84dd146c58.js';
 
-const wasm = await init({ module_or_path: '/koh-3a201b302c33b59e_bg.wasm' });
+const wasm = await init({ module_or_path: '/koh-75f3b3da25ed3fbc_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -35,7 +35,23 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #koh-movie div { position: absolute; left: 0; right: 0; bottom: 1.2vh; text-align: center; color: #8d8068;
       font: 13px Georgia, serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="/koh-4511f7cbee188af6.js" crossorigin="anonymous" integrity="sha384-ofej/LReCngvlTT+YSZ1V8Hmcss++e+6dfdVOGDNRkGQYFfjg1GaAIsEPgEE9hHb"><link rel="preload" href="/koh-3a201b302c33b59e_bg.wasm" crossorigin="anonymous" integrity="sha384-Zu3x5JH89QrsZ4Eujv5ZdPc1KddVAsqKCFZH5LO7Dn9Kgbm7fidgEGDJ2nvB7jVx" as="fetch" type="application/wasm"></head>
+  <script>
+    // звук (Q24): Bevy/cpal заводит AudioContext до первого жеста игрока — браузер держит его
+    // «suspended». Запоминаем контексты и будим их на первом щелчке/клавише; `__kohAudio` — для смоука.
+    (() => {
+      const Orig = window.AudioContext || window.webkitAudioContext;
+      if (!Orig) return;
+      const all = [];
+      class KohAudioContext extends Orig {
+        constructor(...a) { super(...a); all.push(this); }
+      }
+      window.AudioContext = KohAudioContext;
+      const wake = () => all.forEach(c => { if (c.state === 'suspended') c.resume().catch(() => {}); });
+      for (const e of ['pointerdown', 'keydown', 'touchend']) addEventListener(e, wake, { capture: true });
+      window.__kohAudio = { contexts: all, state: () => all.map(c => c.state).join(',') || 'none', wake };
+    })();
+  </script>
+<link rel="modulepreload" href="/koh-5b801e84dd146c58.js" crossorigin="anonymous" integrity="sha384-ppRAClY2u4SQR0dyXRGYAyxyhgq55FxethNEVC9OtWcGasX5C2+5024YT23h+KLw"><link rel="preload" href="/koh-75f3b3da25ed3fbc_bg.wasm" crossorigin="anonymous" integrity="sha384-+lXP3ugxQ/t77vHPtf5R7X2fr2a02Yr447dBzvI6FHnBU4Uvj5Xs8X0b8Pmdbi7r" as="fetch" type="application/wasm"></head>
 <body>
   <div id="koh-title"><span>Knights of Honor — загрузка…</span></div>
   <div id="koh-movie"><video playsinline preload="auto"></video>
