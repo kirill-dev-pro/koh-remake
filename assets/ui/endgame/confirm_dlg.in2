@@ -1,0 +1,54 @@
+[window]
+class = CConirmationDlg
+style = WL_TRANSPARENT
+wndrectwh = -1,-1,297,171
+backimage = Images/Screens/Dialogs/ConfirmDlg/back.rle
+
+[title]
+class = CBButton
+wndrectwh = 19,22,257,26
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 192,192,192,255
+shadowoffset = 1,1
+font = old_eng_16
+text = confirmation;title
+id = 1
+[/title]
+
+[text]
+class = CBButton
+wndrectwh = 23,47,250,80
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET|BL_MULTILINE|BL_CENTERALIGN|BL_CENTERVALIGN
+textcolor = 0,0,0,255
+shadowcolor = 192,192,192,255
+shadowoffset = 1,1
+font = mon_cor_14
+id = 2
+[/text]
+
+[yes]
+class = CBButton
+wndrectwh = 25,127,120,26
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+textcolor = 245,227,168,255
+shadowcolor = 0,0,0,100
+shadowoffset = 1,1
+font = mon_cor_14
+text = confirmation;yes
+id = 3
+[/yes]
+
+[no]
+class = CBButton
+wndrectwh = 151,127,120,26
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+textcolor = 245,227,168,255
+shadowcolor = 0,0,0,100
+shadowoffset = 1,1
+font = mon_cor_14
+text = confirmation;no
+id = 4
+[/no]
+
+[/window]

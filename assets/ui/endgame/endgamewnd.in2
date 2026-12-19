@@ -1,0 +1,43 @@
+[window]
+class = CEndGameWnd
+style = WL_GRABFOCUS|WL_TRANSPARENT
+wndrectwh = 0,0,1024,768
+;backimage = images/screens/scorewnd/lose_win_game_4bgr_concept4_border.bmp
+
+
+[title]
+class = CBButton
+wndrectwh = 364,78,300,36
+textcolor = 217,189,131,255
+font = old_eng_22
+style = WL_TRANSPARENT|BL_NOAUTOBACK|WL_NOMOUSETARGET
+id = 1001
+text = endgamewnd;victory
+[/title]
+
+[btn_quit]
+class = CBButton
+wndrectwh = 465,662,100,21
+textcolor = 217,189,131,255
+font = mon_cor_14
+image = images/screens/scorewnd/cont_button.rle
+imagesize = 1,1
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_SOLID
+id = 1000
+text = endgamewnd;btn_continue
+[/btn_quit]
+
+[text]
+class = CBButton
+wndrectwh = 0,128,1024,512
+textcolor = 255,255,255,255
+textoffset = 0,0
+shadowcolor = 0,0,0,80
+shadowoffset = 2,2
+font = old_eng_22
+id = 1002
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_MULTILINE|BL_CENTERALIGN|BL_CENTERVALIGN|WL_NOMOUSETARGET|BL_DRAWSHADOW
+text = endgamewnd;text_win
+[/text]
+
+[/window]

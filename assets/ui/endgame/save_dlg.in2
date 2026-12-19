@@ -1,0 +1,110 @@
+[window]
+class = CSaveGameDlg
+style = WL_TRANSPARENT|WL_GRABFOCUS
+wndrectwh = 299,163,432,369
+font = loadsavedlg
+backimage = images/screens/playwnd/save dlg/back.rle
+
+[title]
+class = CBButton
+wndrectwh = 110,17,200,25
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 245,227,168,255
+shadowcolor = 0,0,0,80
+shadowoffset = 1,1
+font = mon_cor_16
+text = save_dlg;game_save
+[/title]
+
+[date]
+class = CBButton
+wndrectwh = 22,58,100,22
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 245,237,188,80
+shadowoffset = 1,1
+font = mon_cor_16
+text = load_dlg;date
+[/date]
+
+[name]
+class = CBButton
+wndrectwh = 130,58,270,22
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW|WL_NOMOUSETARGET
+textcolor = 0,0,0,255
+shadowcolor = 245,237,188,80
+shadowoffset = 1,1
+font = mon_cor_16
+text = load_dlg;name
+[/name]
+
+[game_list]
+class = CBListBox
+wndrectwh = 16,86,423,221
+textcolor = 59,54,24,255
+style = WL_TRANSPARENT
+id = 3333
+  [child_0]
+  class = CBScrollBar
+  style = 1179665
+  textcolor = 0,0,0,0
+  backcolor = 0,0,0,0
+  btns_stateorder = NRS
+  backimage = images/screens/playwnd/load dlg/slider.bmp
+  backoffset = 5,5
+  prev_image = images/screens/playwnd/load dlg/arrow_up.rle
+  prev_imagesize = 3,1
+  next_image = images/screens/playwnd/load dlg/arrow_down.rle
+  next_imagesize = 3,1
+  thumb_image = images/screens/playwnd/load dlg/slider.rle
+  thumb_imagesize = 1,1
+  [/child_0]
+helpid = savedlg_gamelist
+[/game_list]
+
+[child_2]
+class = CBEdit
+wndrectwh = 17,311,390,16
+font = arial_10
+style = WL_TRANSPARENT|EL_NOBACK|WL_GRABFOCUS
+clrbacksel = 0,255,0,50
+clrtextsel = 200,255,200,255
+textcolor = 255,255,255,255
+maxchars = 60
+id = 4444
+text = save_dlg;game_name
+helpid = savedlg_editname
+[/child_2]
+
+[save]
+class = CBButton
+wndrectwh = 159,341,100,22
+style = WL_TRANSPARENT|BL_NOAUTOBACK|BL_DRAWSHADOW
+font = mon_cor_16
+textcolor = 245,227,168,255
+id = 1001
+text = save_dlg;me_save
+helpid = savedlg_save
+[/save]
+
+[delete]
+class = CBButton
+wndrectwh = 325,335,35,34
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+imagesize = 2,1
+image = Images/Screens/PlayWnd/load dlg/delete.rle
+id = 1014
+helpid = savedlg_delete
+[/delete]
+
+[back]
+class = CBButton
+wndrectwh = 365,335,35,34
+style = WL_TRANSPARENT|BL_NOAUTOBACK
+imagesize = 2,1
+image = Images/Screens/PlayWnd/load dlg/but_close.rle
+id = 9999
+helpid = savedlg_back
+[/back]
+
+[/window]
