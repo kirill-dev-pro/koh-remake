@@ -51,6 +51,59 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       window.__kohAudio = { contexts: all, state: () => all.map(c => c.state).join(',') || 'none', wake };
     })();
   </script>
+  <script>
+    // диагностика старта (2026-12-20, iPad висит на заставке): fetch и WebAssembly.instantiate*
+    // с прошедшим временем — атрибуты на <html>, заставка показывает их: download → headers →
+    // тело N МБ → instantiate → compiled → движок. На телефоне видно, где стоит, без консоли.
+    // Один повтор при обрыве fetch — мобильная сеть рвёт соединение без ошибки страницы.
+    (() => {
+      const t0 = performance.now();
+      const sec = () => Math.round((performance.now() - t0) / 1000);
+      const mark = (k, v) => { const r = document.documentElement; if (r) r.setAttribute(k, v); };
+      const of = window.fetch;
+      const get = (input, init) => of.call(window, input, init).then((r) => {
+        mark('data-koh-net', `wasm · headers ${sec()} s`);
+        const copy = r.clone(); // tee на response.body ломает instantiateStreaming («already read»)
+        if (copy.body) {
+          const rd = copy.body.getReader();
+          let got = 0;
+          const pump = () => rd.read().then(({ done, value }) => {
+            if (done) { mark('data-koh-net', `wasm · ${Math.round(got / 1048576)} МБ · ${sec()} s`); return; }
+            got += value ? value.length : 0;
+            mark('data-koh-net', `wasm · ${Math.round(got / 1048576)} МБ · ${sec()} s`);
+            pump();
+          }).catch(() => {});
+          pump();
+        }
+        return r;
+      }, () => { throw new Error('wasm fetch failed at ' + sec() + 's'); });
+      window.fetch = function (input, init) {
+        const u = typeof input === 'string' ? input : (input && input.url) || '';
+        if (!u.endsWith('.wasm')) return of.call(window, input, init);
+        mark('data-koh-net', `wasm · download ${sec()} s`);
+        return get(input, init).catch(() => {
+          mark('data-koh-net', `wasm · retry ${sec()} s`);
+          return get(input, init);
+        });
+      };
+      for (const fn of ['instantiate', 'instantiateStreaming']) {
+        const o = WebAssembly[fn];
+        if (!o) continue;
+        WebAssembly[fn] = function (...a) {
+          mark('data-koh-net', `wasm · instantiate ${sec()} s`);
+          return o.apply(WebAssembly, a).then((v) => {
+            mark('data-koh-net', `wasm · compiled ${sec()} s`);
+            return v;
+          });
+        };
+      }
+      addEventListener('TrunkApplicationStarted', () => {
+        mark('data-koh-net', `engine started · ${sec()} s`);
+        const r = document.documentElement;
+        if (r && (r.getAttribute('data-koh-stage') || 'wasm') === 'wasm') r.setAttribute('data-koh-stage', 'движок');
+      });
+    })();
+  </script>
 <link rel="modulepreload" href="/koh-a472afac8b804ed7.js" crossorigin="anonymous" integrity="sha384-1XdcWOrhcKeR9XVCsqX1H+YmLsSjSrxjk3VnzzjLXMjLdhbxf7yUheeTzm4q/hTL"><link rel="preload" href="/koh-e7bc239c3b398803_bg.wasm" crossorigin="anonymous" integrity="sha384-Ge2JalJlTCFVeG62rOK8guyCXn+/m1Y5FRce7D1e5GPaycNFDlKiUJ4QRUeW/WPR" as="fetch" type="application/wasm"></head>
 <body>
   <div id="koh-title"><span id="koh-stage">Knights of Honor — загрузка…</span></div>
@@ -82,10 +135,12 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       const setStage = () => {
         if (!stageEl.isConnected) return;
         const s = document.documentElement.getAttribute('data-koh-stage') || 'wasm';
+        const net = document.documentElement.getAttribute('data-koh-net');
         const n = performance.getEntriesByType('resource').length;
-        stageEl.textContent = 'Knights of Honor — загрузка… · ' + s + (n > 40 ? ' · ' + n + ' ресурсов' : '');
+        stageEl.textContent = 'Knights of Honor — загрузка… · ' + s +
+          (net ? ' · ' + net : '') + (n > 40 ? ' · ' + n + ' ресурсов' : '');
       };
-      new MutationObserver(setStage).observe(document.documentElement, { attributes: true, attributeFilter: ['data-koh-stage'] });
+      new MutationObserver(setStage).observe(document.documentElement, { attributes: true, attributeFilter: ['data-koh-stage', 'data-koh-net'] });
       const stageTick = setInterval(() => {
         if (!stageEl.isConnected) { clearInterval(stageTick); return; }
         setStage();
