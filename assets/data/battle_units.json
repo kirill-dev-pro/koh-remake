@@ -1,0 +1,3276 @@
+{
+ "militia": {
+  "sheet": "militia",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 5,
+  "form_rnd": 12,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1350
+   },
+   "walk": {
+    "ms": 800,
+    "hit": 720
+   },
+   "run": {
+    "ms": 700,
+    "hit": 630
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 630
+   },
+   "fight": {
+    "ms": 560,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 720,
+    "hit": 540
+   },
+   "die": {
+    "ms": 15590,
+    "hit": 1590
+   }
+  }
+ },
+ "swordsman": {
+  "sheet": "swordsman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 350
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 630,
+    "hit": 630
+   },
+   "die": {
+    "ms": 23448,
+    "hit": 1448
+   }
+  }
+ },
+ "man at arms": {
+  "sheet": "man_at_arms",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1400,
+    "hit": 1260
+   },
+   "walk": {
+    "ms": 800,
+    "hit": 640
+   },
+   "run": {
+    "ms": 800,
+    "hit": 720
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 630
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 770
+   },
+   "fight1": {
+    "ms": 750,
+    "hit": 550
+   },
+   "die": {
+    "ms": 21090,
+    "hit": 1590
+   }
+  }
+ },
+ "templar": {
+  "sheet": "templar",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1400,
+    "hit": 700
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 180
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 300
+   },
+   "fight": {
+    "ms": 850,
+    "hit": 450
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 630
+   },
+   "die": {
+    "ms": 28000,
+    "hit": 4500
+   }
+  }
+ },
+ "highlander": {
+  "sheet": "highlander",
+  "walk": 40,
+  "run": 70,
+  "charge": 93,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1040
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 600,
+    "hit": 120
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 560
+   },
+   "fight": {
+    "ms": 1120,
+    "hit": 640
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 490
+   },
+   "die": {
+    "ms": 22473,
+    "hit": 1473
+   }
+  }
+ },
+ "norman": {
+  "sheet": "norman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1040
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 600,
+    "hit": 120
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 720,
+    "hit": 480
+   },
+   "fight1": {
+    "ms": 600,
+    "hit": 480
+   },
+   "die": {
+    "ms": 29400,
+    "hit": 4400
+   }
+  }
+ },
+ "teutonic champion": {
+  "sheet": "teutonic_champion",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1200
+   },
+   "walk": {
+    "ms": 1200,
+    "hit": 960
+   },
+   "run": {
+    "ms": 800,
+    "hit": 640
+   },
+   "charge": {
+    "ms": 800,
+    "hit": 640
+   },
+   "fight": {
+    "ms": 1320,
+    "hit": 480
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 480
+   },
+   "die": {
+    "ms": 24905,
+    "hit": 1905
+   }
+  }
+ },
+ "viking": {
+  "sheet": "viking",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1200,
+    "hit": 960
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 180
+   },
+   "run": {
+    "ms": 600,
+    "hit": 120
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 770,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 1190,
+    "hit": 560
+   },
+   "die": {
+    "ms": 25600,
+    "hit": 5100
+   }
+  }
+ },
+ "saracen": {
+  "sheet": "saracen",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1400,
+    "hit": 1120
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 180
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 980,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 1050,
+    "hit": 560
+   },
+   "die": {
+    "ms": 24330,
+    "hit": 1330
+   }
+  }
+ },
+ "spearman": {
+  "sheet": "spearman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 300
+   },
+   "fight": {
+    "ms": 600,
+    "hit": 300
+   },
+   "fight1": {
+    "ms": 600,
+    "hit": 300
+   },
+   "die": {
+    "ms": 16539,
+    "hit": 4539
+   }
+  }
+ },
+ "halberdier": {
+  "sheet": "halberdier",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1300
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 300
+   },
+   "fight": {
+    "ms": 650,
+    "hit": 450
+   },
+   "fight1": {
+    "ms": 560,
+    "hit": 420
+   },
+   "die": {
+    "ms": 19448,
+    "hit": 905
+   }
+  }
+ },
+ "archer": {
+  "sheet": "archer",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 720,
+    "hit": 420
+   },
+   "shoot": {
+    "ms": 1040,
+    "hit": 880
+   },
+   "die": {
+    "ms": 28358,
+    "hit": 1358
+   }
+  }
+ },
+ "crossbowman": {
+  "sheet": "crossbowman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 200,
+  "max_range": 600,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 180
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "fight": {
+    "ms": 720,
+    "hit": 540
+   },
+   "fight1": {
+    "ms": 550,
+    "hit": 300
+   },
+   "shoot": {
+    "ms": 2040,
+    "hit": 240
+   },
+   "die": {
+    "ms": 24330,
+    "hit": 4330
+   }
+  }
+ },
+ "longbowman": {
+  "sheet": "longbowman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 800,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1300
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 770,
+    "hit": 770
+   },
+   "shoot": {
+    "ms": 1300,
+    "hit": 1100
+   },
+   "die": {
+    "ms": 24176,
+    "hit": 12176
+   }
+  }
+ },
+ "janissary": {
+  "sheet": "janissary",
+  "walk": 40,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "fight": {
+    "ms": 600,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 1200,
+    "hit": 560
+   },
+   "shoot": {
+    "ms": 1360,
+    "hit": 1120
+   },
+   "die": {
+    "ms": 33100,
+    "hit": 4600
+   }
+  }
+ },
+ "cavalry": {
+  "sheet": "cavalry",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 3,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 480,
+    "hit": 240
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 240
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 660
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 540
+   },
+   "die": {
+    "ms": 26000,
+    "hit": 2500
+   }
+  }
+ },
+ "hobilar": {
+  "sheet": "hobilar",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1300
+   },
+   "walk": {
+    "ms": 560,
+    "hit": 280
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 880,
+    "hit": 480
+   },
+   "fight1": {
+    "ms": 880,
+    "hit": 880
+   },
+   "die": {
+    "ms": 31300,
+    "hit": 6300
+   }
+  }
+ },
+ "mongol": {
+  "sheet": "mongol",
+  "walk": 70,
+  "run": 140,
+  "charge": 186,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 3,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1300
+   },
+   "walk": {
+    "ms": 560,
+    "hit": 280
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "fight": {
+    "ms": 780,
+    "hit": 780
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 420
+   },
+   "shoot": {
+    "ms": 1200,
+    "hit": 960
+   },
+   "die": {
+    "ms": 29176,
+    "hit": 7176
+   }
+  }
+ },
+ "horse archer": {
+  "sheet": "horse_archer",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1300
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 720
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 720
+   },
+   "shoot": {
+    "ms": 1200,
+    "hit": 880
+   },
+   "die": {
+    "ms": 37400,
+    "hit": 4400
+   }
+  }
+ },
+ "cataphract": {
+  "sheet": "cataphract",
+  "walk": 60,
+  "run": 110,
+  "charge": 146,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 3,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 700,
+    "hit": 700
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 600,
+    "hit": 300
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 240
+   },
+   "fight": {
+    "ms": 980,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 980,
+    "hit": 630
+   },
+   "die": {
+    "ms": 19720,
+    "hit": 4720
+   }
+  }
+ },
+ "feudal knight": {
+  "sheet": "feudal_knight",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 840,
+    "hit": 420
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 240
+   },
+   "fight": {
+    "ms": 780,
+    "hit": 540
+   },
+   "fight1": {
+    "ms": 540,
+    "hit": 300
+   },
+   "die": {
+    "ms": 31090,
+    "hit": 1590
+   }
+  }
+ },
+ "boyar": {
+  "sheet": "boyar",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1200,
+    "hit": 600
+   },
+   "walk": {
+    "ms": 840,
+    "hit": 420
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 630,
+    "hit": 490
+   },
+   "fight1": {
+    "ms": 1260,
+    "hit": 1120
+   },
+   "die": {
+    "ms": 29176,
+    "hit": 7176
+   }
+  }
+ },
+ "camel rider": {
+  "sheet": "camel_rider",
+  "walk": 60,
+  "run": 110,
+  "charge": 146,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1300,
+    "hit": 1300
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 770,
+    "hit": 770
+   },
+   "fight1": {
+    "ms": 660,
+    "hit": 420
+   },
+   "die": {
+    "ms": 25177,
+    "hit": 1086
+   }
+  }
+ },
+ "ladderman": {
+  "sheet": "ladderman",
+  "walk": 30,
+  "run": 50,
+  "charge": 66,
+  "mounted": 0,
+  "siege": 1,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 2,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 500
+   },
+   "run": {
+    "ms": 1000,
+    "hit": 500
+   },
+   "die": {
+    "ms": 17482,
+    "hit": 4482
+   }
+  }
+ },
+ "castle guard": {
+  "sheet": "castle_guard",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1200
+   },
+   "walk": {
+    "ms": 1100,
+    "hit": 220
+   },
+   "run": {
+    "ms": 600,
+    "hit": 120
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 1400,
+    "hit": 770
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 700
+   },
+   "die": {
+    "ms": 25177,
+    "hit": 11177
+   }
+  }
+ },
+ "knight guard": {
+  "sheet": "knight_guard",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 3,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1100,
+    "hit": 1100
+   },
+   "walk": {
+    "ms": 560,
+    "hit": 520
+   },
+   "run": {
+    "ms": 360,
+    "hit": 360
+   },
+   "charge": {
+    "ms": 360,
+    "hit": 360
+   },
+   "fight": {
+    "ms": 650,
+    "hit": 650
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 650
+   },
+   "die": {
+    "ms": 29500,
+    "hit": 9500
+   }
+  }
+ },
+ "knight": {
+  "sheet": "knight1",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 3,
+  "form_rnd": 4,
+  "battle_pos": 3,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 450
+   },
+   "run": {
+    "ms": 720,
+    "hit": 540
+   },
+   "fight": {
+    "ms": 700,
+    "hit": 350
+   },
+   "fight1": {
+    "ms": 650,
+    "hit": 400
+   },
+   "die": {
+    "ms": 24720,
+    "hit": 4720
+   }
+  }
+ },
+ "ballista": {
+  "sheet": "ballista",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 1,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 2,
+  "hashealth": 1,
+  "hp": 600,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 700,
+  "dispersion": 16,
+  "projectile": "arrow_ballista",
+  "shot_speed": 600,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1000,
+    "hit": 1000
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 1000
+   },
+   "shoot": {
+    "ms": 1300,
+    "hit": 800
+   },
+   "die": {
+    "ms": 12700,
+    "hit": 700
+   }
+  }
+ },
+ "catapult": {
+  "sheet": "catapult_siege",
+  "walk": 30,
+  "run": 45,
+  "charge": 45,
+  "mounted": 0,
+  "siege": 1,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 2,
+  "hashealth": 1,
+  "hp": 1000,
+  "ranged": 1,
+  "min_range": 400,
+  "max_range": 850,
+  "dispersion": 32,
+  "projectile": "arrow_treb",
+  "shot_speed": 300,
+  "shot_radius": 32,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1000,
+    "hit": 1000
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 1000
+   },
+   "shoot": {
+    "ms": 2900,
+    "hit": 2300
+   },
+   "die": {
+    "ms": 1100,
+    "hit": 700
+   }
+  }
+ },
+ "trebuchet": {
+  "sheet": "trebuchet",
+  "walk": 30,
+  "run": 45,
+  "charge": 45,
+  "mounted": 0,
+  "siege": 1,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 2,
+  "hashealth": 1,
+  "hp": 2000,
+  "ranged": 1,
+  "min_range": 400,
+  "max_range": 1100,
+  "dispersion": 64,
+  "projectile": "treb_projectile",
+  "shot_speed": 300,
+  "shot_radius": 32,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1080,
+    "hit": 720
+   },
+   "walk": {
+    "ms": 2400,
+    "hit": 1200
+   },
+   "shoot": {
+    "ms": 3600,
+    "hit": 1500
+   },
+   "die": {
+    "ms": 19720,
+    "hit": 9860
+   }
+  }
+ },
+ "catapult tower": {
+  "sheet": "catapult",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 1,
+  "hp": 2000,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 800,
+  "dispersion": 32,
+  "projectile": "arrow_treb",
+  "shot_speed": 300,
+  "shot_radius": 32,
+  "shots": [
+   3,
+   6
+  ],
+  "anims": {
+   "idle": {
+    "ms": 100,
+    "hit": 50
+   },
+   "shoot": {
+    "ms": 2250,
+    "hit": 450
+   },
+   "die": {
+    "ms": 15453,
+    "hit": 3453
+   }
+  }
+ },
+ "battering ram": {
+  "sheet": "battering_ram",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 1,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 2,
+  "hashealth": 1,
+  "hp": 4000,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1000,
+    "hit": 1000
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 1000
+   },
+   "fight": {
+    "ms": 1200,
+    "hit": 500
+   },
+   "die": {
+    "ms": 13812,
+    "hit": 1450
+   }
+  }
+ },
+ "ballista tower": {
+  "sheet": "tower",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 1,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 900,
+  "dispersion": 16,
+  "projectile": "arrow_ballista",
+  "shot_speed": 600,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 100,
+    "hit": 50
+   },
+   "fight": {
+    "ms": 2250,
+    "hit": 450
+   }
+  }
+ },
+ "guard_towerunit": {
+  "sheet": "tower",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 1,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 700,
+  "dispersion": 16,
+  "projectile": "arrow_ballista",
+  "shot_speed": 600,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 100,
+    "hit": 50
+   },
+   "fight": {
+    "ms": 2250,
+    "hit": 450
+   }
+  }
+ },
+ "desert archer": {
+  "sheet": "desert_archer",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 500
+   },
+   "run": {
+    "ms": 700,
+    "hit": 350
+   },
+   "fight": {
+    "ms": 800,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 1200,
+    "hit": 960
+   },
+   "shoot": {
+    "ms": 1440,
+    "hit": 1120
+   },
+   "die": {
+    "ms": 23996,
+    "hit": 905
+   }
+  }
+ },
+ "desert cavalry": {
+  "sheet": "desert_cavalry",
+  "walk": 70,
+  "run": 140,
+  "charge": 186,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 700,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 1020,
+    "hit": 840
+   },
+   "die": {
+    "ms": 29176,
+    "hit": 7176
+   }
+  }
+ },
+ "varangian": {
+  "sheet": "varangian",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1200
+   },
+   "walk": {
+    "ms": 1100,
+    "hit": 220
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "charge": {
+    "ms": 800,
+    "hit": 640
+   },
+   "fight": {
+    "ms": 770,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 1080,
+    "hit": 480
+   },
+   "die": {
+    "ms": 27187,
+    "hit": 13593
+   }
+  }
+ },
+ "pronoi": {
+  "sheet": "pronoi",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1200,
+    "hit": 600
+   },
+   "walk": {
+    "ms": 840,
+    "hit": 420
+   },
+   "run": {
+    "ms": 720,
+    "hit": 720
+   },
+   "charge": {
+    "ms": 720,
+    "hit": 720
+   },
+   "fight": {
+    "ms": 720,
+    "hit": 720
+   },
+   "fight1": {
+    "ms": 1440,
+    "hit": 720
+   },
+   "die": {
+    "ms": 29176,
+    "hit": 7176
+   }
+  }
+ },
+ "steppe cavalry": {
+  "sheet": "steppe_cavalry",
+  "walk": 70,
+  "run": 140,
+  "charge": 186,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 3,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 600,
+    "hit": 300
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 240
+   },
+   "fight": {
+    "ms": 750,
+    "hit": 550
+   },
+   "fight1": {
+    "ms": 1120,
+    "hit": 840
+   },
+   "shoot": {
+    "ms": 1050,
+    "hit": 770
+   },
+   "die": {
+    "ms": 35996,
+    "hit": 18996
+   }
+  }
+ },
+ "ghulam cavalry": {
+  "sheet": "ghulam_cavalry",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 480,
+    "hit": 480
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 600
+   },
+   "fight": {
+    "ms": 630,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 540,
+    "hit": 360
+   },
+   "die": {
+    "ms": 33177,
+    "hit": 1086
+   }
+  }
+ },
+ "desert spearman": {
+  "sheet": "desert_spearman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 2000,
+    "hit": 1000
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 500
+   },
+   "run": {
+    "ms": 700,
+    "hit": 350
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 350
+   },
+   "fight": {
+    "ms": 770,
+    "hit": 490
+   },
+   "fight1": {
+    "ms": 910,
+    "hit": 490
+   },
+   "die": {
+    "ms": 24087,
+    "hit": 4087
+   }
+  }
+ },
+ "slav bowman": {
+  "sheet": "slav_bowman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 600,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "fight": {
+    "ms": 720,
+    "hit": 540
+   },
+   "fight1": {
+    "ms": 780,
+    "hit": 420
+   },
+   "shoot": {
+    "ms": 1900,
+    "hit": 1400
+   },
+   "die": {
+    "ms": 33800,
+    "hit": 16900
+   }
+  }
+ },
+ "slav axeman": {
+  "sheet": "slav_axeman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1200
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 180
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 560
+   },
+   "fight": {
+    "ms": 880,
+    "hit": 640
+   },
+   "fight1": {
+    "ms": 1040,
+    "hit": 640
+   },
+   "die": {
+    "ms": 38000,
+    "hit": 23000
+   }
+  }
+ },
+ "roman infantry": {
+  "sheet": "roman_infantry",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1400,
+    "hit": 1120
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 560
+   },
+   "fight": {
+    "ms": 880,
+    "hit": 640
+   },
+   "fight1": {
+    "ms": 960,
+    "hit": 800
+   },
+   "die": {
+    "ms": 39300,
+    "hit": 6300
+   }
+  }
+ },
+ "heavy crossbow": {
+  "sheet": "heavy_crossbow",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 200,
+  "max_range": 600,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "fight": {
+    "ms": 770,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 630
+   },
+   "shoot": {
+    "ms": 2040,
+    "hit": 240
+   },
+   "die": {
+    "ms": 24330,
+    "hit": 4330
+   }
+  }
+ },
+ "jinetes": {
+  "sheet": "jinetes",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 700
+   },
+   "run": {
+    "ms": 600,
+    "hit": 600
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 800,
+    "hit": 640
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 560
+   },
+   "die": {
+    "ms": 29310,
+    "hit": 4300
+   }
+  }
+ },
+ "heavy archer": {
+  "sheet": "heavy_archer",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "fight": {
+    "ms": 880,
+    "hit": 640
+   },
+   "fight1": {
+    "ms": 960,
+    "hit": 640
+   },
+   "shoot": {
+    "ms": 1040,
+    "hit": 880
+   },
+   "die": {
+    "ms": 24267,
+    "hit": 4267
+   }
+  }
+ },
+ "heavy swordsman": {
+  "sheet": "heavy_swordsman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "charge": {
+    "ms": 800,
+    "hit": 400
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 900,
+    "hit": 720
+   },
+   "die": {
+    "ms": 24357,
+    "hit": 4357
+   }
+  }
+ },
+ "spahia": {
+  "sheet": "spahia",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 840,
+    "hit": 660
+   },
+   "run": {
+    "ms": 720,
+    "hit": 360
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 300
+   },
+   "fight": {
+    "ms": 700,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 420
+   },
+   "die": {
+    "ms": 25177,
+    "hit": 9177
+   }
+  }
+ },
+ "akyndjia": {
+  "sheet": "akyndjia",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 500
+   },
+   "run": {
+    "ms": 800,
+    "hit": 400
+   },
+   "charge": {
+    "ms": 600,
+    "hit": 300
+   },
+   "fight": {
+    "ms": 600,
+    "hit": 480
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 600
+   },
+   "die": {
+    "ms": 30130,
+    "hit": 4130
+   }
+  }
+ },
+ "bowman": {
+  "sheet": "bowman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 250,
+  "max_range": 600,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 700,
+    "hit": 210
+   },
+   "fight": {
+    "ms": 720,
+    "hit": 600
+   },
+   "fight1": {
+    "ms": 780,
+    "hit": 600
+   },
+   "shoot": {
+    "ms": 1520,
+    "hit": 1120
+   },
+   "die": {
+    "ms": 31406,
+    "hit": 1406
+   }
+  }
+ },
+ "axeman": {
+  "sheet": "axeman",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1200
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 180
+   },
+   "run": {
+    "ms": 700,
+    "hit": 210
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 560
+   },
+   "fight": {
+    "ms": 880,
+    "hit": 640
+   },
+   "fight1": {
+    "ms": 1040,
+    "hit": 640
+   },
+   "die": {
+    "ms": 38000,
+    "hit": 23000
+   }
+  }
+ },
+ "crusader cavalry": {
+  "sheet": "crusader_cavalry",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 840,
+    "hit": 540
+   },
+   "run": {
+    "ms": 600,
+    "hit": 450
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 360
+   },
+   "fight": {
+    "ms": 780,
+    "hit": 480
+   },
+   "fight1": {
+    "ms": 630,
+    "hit": 420
+   },
+   "die": {
+    "ms": 31090,
+    "hit": 1590
+   }
+  }
+ },
+ "crusader infantry": {
+  "sheet": "crusader_infantry",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 1040
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 700,
+    "hit": 140
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 560
+   },
+   "fight": {
+    "ms": 1260,
+    "hit": 980
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 420
+   },
+   "die": {
+    "ms": 23267,
+    "hit": 7267
+   }
+  }
+ },
+ "crusader crossbow": {
+  "sheet": "crusader_crossbow",
+  "walk": 30,
+  "run": 60,
+  "charge": 80,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 200,
+  "max_range": 700,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1300,
+    "hit": 650
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 800
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 910,
+    "hit": 560
+   },
+   "shoot": {
+    "ms": 2040,
+    "hit": 240
+   },
+   "die": {
+    "ms": 24330,
+    "hit": 4330
+   }
+  }
+ },
+ "mameluk": {
+  "sheet": "mameluk",
+  "walk": 70,
+  "run": 120,
+  "charge": 160,
+  "mounted": 1,
+  "siege": 0,
+  "spacing": 40,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1200,
+    "hit": 600
+   },
+   "walk": {
+    "ms": 700,
+    "hit": 350
+   },
+   "run": {
+    "ms": 480,
+    "hit": 480
+   },
+   "charge": {
+    "ms": 480,
+    "hit": 480
+   },
+   "fight": {
+    "ms": 630,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 540,
+    "hit": 360
+   },
+   "die": {
+    "ms": 28177,
+    "hit": 1086
+   }
+  }
+ },
+ "militia_club&shield": {
+  "sheet": "psntarm_club_shield",
+  "walk": 30,
+  "run": 45,
+  "charge": 45,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 5,
+  "form_rnd": 12,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1350
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 800
+   },
+   "run": {
+    "ms": 800,
+    "hit": 720
+   },
+   "fight": {
+    "ms": 1040,
+    "hit": 880
+   },
+   "die": {
+    "ms": 25358,
+    "hit": 16358
+   }
+  }
+ },
+ "militia_club": {
+  "sheet": "psntarm_club",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 5,
+  "form_rnd": 12,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1350
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 800
+   },
+   "run": {
+    "ms": 800,
+    "hit": 720
+   },
+   "fight": {
+    "ms": 960,
+    "hit": 880
+   },
+   "fight1": {
+    "ms": 960,
+    "hit": 880
+   },
+   "die": {
+    "ms": 25358,
+    "hit": 16358
+   }
+  }
+ },
+ "militia_sword&shield": {
+  "sheet": "psntarm_sword_shield",
+  "walk": 30,
+  "run": 45,
+  "charge": 45,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 5,
+  "form_rnd": 12,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1350
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 800
+   },
+   "run": {
+    "ms": 800,
+    "hit": 720
+   },
+   "fight": {
+    "ms": 1040,
+    "hit": 880
+   },
+   "fight1": {
+    "ms": 700,
+    "hit": 700
+   },
+   "die": {
+    "ms": 25358,
+    "hit": 16358
+   }
+  }
+ },
+ "militia_sword": {
+  "sheet": "psntarm_sword",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 5,
+  "form_rnd": 12,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1350
+   },
+   "walk": {
+    "ms": 900,
+    "hit": 800
+   },
+   "run": {
+    "ms": 800,
+    "hit": 720
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 770
+   },
+   "fight1": {
+    "ms": 840,
+    "hit": 770
+   },
+   "die": {
+    "ms": 25358,
+    "hit": 16358
+   }
+  }
+ },
+ "turkic archer": {
+  "sheet": "archer",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 2,
+  "form_rnd": 4,
+  "battle_pos": 1,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 1,
+  "min_range": 300,
+  "max_range": 800,
+  "dispersion": 32,
+  "projectile": "arrow_archer",
+  "shot_speed": 350,
+  "shot_radius": 16,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 1500
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 560
+   },
+   "fight1": {
+    "ms": 720,
+    "hit": 420
+   },
+   "shoot": {
+    "ms": 1040,
+    "hit": 880
+   },
+   "die": {
+    "ms": 28358,
+    "hit": 1358
+   }
+  }
+ },
+ "turkic swordsman": {
+  "sheet": "swordsman",
+  "walk": 40,
+  "run": 60,
+  "charge": 60,
+  "mounted": 0,
+  "siege": 0,
+  "spacing": 28,
+  "form": 1,
+  "form_rnd": 4,
+  "battle_pos": 0,
+  "hashealth": 0,
+  "hp": 0,
+  "ranged": 0,
+  "min_range": 0,
+  "max_range": 0,
+  "dispersion": 0,
+  "projectile": null,
+  "shot_speed": 0,
+  "shot_radius": 0,
+  "shots": [
+   1,
+   1
+  ],
+  "anims": {
+   "idle": {
+    "ms": 1500,
+    "hit": 750
+   },
+   "walk": {
+    "ms": 1000,
+    "hit": 200
+   },
+   "run": {
+    "ms": 800,
+    "hit": 160
+   },
+   "charge": {
+    "ms": 700,
+    "hit": 350
+   },
+   "fight": {
+    "ms": 840,
+    "hit": 420
+   },
+   "fight1": {
+    "ms": 630,
+    "hit": 630
+   },
+   "die": {
+    "ms": 23448,
+    "hit": 1448
+   }
+  }
+ }
+}

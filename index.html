@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knights of Honor — ремейк</title>
+  <!-- favicon-заглушка: полный Chrome иначе запросит /favicon.ico → 404 в консоли и в смоуках -->
+  <link rel="icon" href="data:,">
   <!-- крейт в корне репозитория; бинарник koh → wasm; wasm-opt -Oz только в релизе (trunk build --release);
        фичи wasm — те, что rustc включает для wasm32-unknown-unknown по умолчанию -->
   
 <script type="module">
-import init, * as bindings from './koh-f753903256ad0700.js';
+import init, * as bindings from './koh-e94209c512cb480a.js';
 
-const wasm = await init({ module_or_path: './koh-613a18e0d2255f85_bg.wasm' });
+const wasm = await init({ module_or_path: './koh-9019b42fd24922c2_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -104,7 +106,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       });
     })();
   </script>
-<link rel="modulepreload" href="./koh-f753903256ad0700.js" crossorigin="anonymous" integrity="sha384-y3uMnlkuaYTBV5jb/IelRrhrhUavBoGF4XRSmfBd7S5iVI+GQx3gqfvGZhyfQQiI"><link rel="preload" href="./koh-613a18e0d2255f85_bg.wasm" crossorigin="anonymous" integrity="sha384-CLPwAdH6kZFhCXwx5zGz+opk006eknbIIGTbXxsBmiyrTDzh15SL4xfjSw/sNbmW" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./koh-e94209c512cb480a.js" crossorigin="anonymous" integrity="sha384-9Wlu4kr5ZlTa5UyW4wMA0P5HERimm0raSc+NyzXmjAJ7hn40wTzXKWCzxDNwD/Fp"><link rel="preload" href="./koh-9019b42fd24922c2_bg.wasm" crossorigin="anonymous" integrity="sha384-xtsmdQrrJ2VPgqLD1JI/6djc2bYOP+07F8qXFYhRwKTaRb6l2oJuvFgaZTxH/ABp" as="fetch" type="application/wasm"></head>
 <body>
   <div id="koh-title"><span id="koh-stage">Knights of Honor — загрузка…</span></div>
   <div id="koh-movie"><video playsinline preload="auto"></video>
