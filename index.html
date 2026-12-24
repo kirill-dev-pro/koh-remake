@@ -10,9 +10,9 @@
        фичи wasm — те, что rustc включает для wasm32-unknown-unknown по умолчанию -->
   
 <script type="module">
-import init, * as bindings from './koh-44a2c0a7e6d28ef4.js';
+import init, * as bindings from './koh-4c2852531b3caa7f.js';
 
-const wasm = await init({ module_or_path: './koh-5dcafee3b179a89e_bg.wasm' });
+const wasm = await init({ module_or_path: './koh-8809693332e3acfe_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -106,7 +106,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       });
     })();
   </script>
-<link rel="modulepreload" href="./koh-44a2c0a7e6d28ef4.js" crossorigin="anonymous" integrity="sha384-9IxfXWcVWbI/g+1Knl0mTvk2wNWrGPJwfZoAF61SidVkYxWJCeNYwOwteOwTojU4"><link rel="preload" href="./koh-5dcafee3b179a89e_bg.wasm" crossorigin="anonymous" integrity="sha384-1Huz1BmCuKI8cd6lMQlSx5VkAYckIiMCXK6WXddEjHDst2WXIJOKmOPoyscnhbtZ" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./koh-4c2852531b3caa7f.js" crossorigin="anonymous" integrity="sha384-5quBChr+NKQGeRyTLG58o7CDjp9nNHFdWKl1TPo0L+tzLQ76oRsfN1e+S2qv0gDl"><link rel="preload" href="./koh-8809693332e3acfe_bg.wasm" crossorigin="anonymous" integrity="sha384-bDjme0t60pW27ea0TQ3Ars2EsORZKoFw638b+rgW/FPcOutTGoiWHjQHlwfdqcfs" as="fetch" type="application/wasm"></head>
 <body>
   <div id="koh-title"><span id="koh-stage">Knights of Honor — загрузка…</span></div>
   <div id="koh-movie"><video playsinline preload="auto"></video>
